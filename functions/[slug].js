@@ -17,7 +17,7 @@ export async function onRequestGet(context) {
   const { params, next } = context;
   const slug = params.slug;
 
-  if (!slug || slug.includes('.') || slug === 'admin' || slug === 'login.html' || slug === 'moderar.html') {
+  if (!slug || slug.includes('.') || slug === 'admin' || slug === 'login.html') {
     return next();
   }
 
@@ -91,70 +91,6 @@ function videoEmbed(url) {
 <div class="video-wrapper fb-video-wrapper"><div class="fb-video" data-href="${escapeHtml(url)}" data-width="auto" data-show-text="false"></div></div>`;
   }
   return '';
-}
-
-function comentariosBlock(slug) {
-  return `<details class="comments-details">
-  <summary>Comentarios</summary>
-  <div class="comments-panel">
-  <div id="bmm-comentarios" data-slug="${escapeHtml(slug)}" style="font-family:-apple-system,sans-serif;color:var(--texto);">
-  <div id="comment-list" style="margin-bottom:1.75rem;"></div>
-  <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.2px;margin:.6rem 0 .3rem;color:var(--texto-suave);">Nombre (opcional)</label>
-  <input type="text" id="c-nombre" placeholder="Vecino" maxlength="60" style="width:100%;padding:11px 13px;font-size:15px;border:1.5px solid var(--borde);border-radius:6px;box-sizing:border-box;background:var(--bg-card);color:var(--texto);">
-  <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.2px;margin:1rem 0 .3rem;color:var(--texto-suave);">Comentario</label>
-  <textarea id="c-texto" placeholder="Escribí tu comentario" maxlength="1000" style="width:100%;min-height:90px;padding:11px 13px;font-size:15px;border:1.5px solid var(--borde);border-radius:6px;box-sizing:border-box;font-family:inherit;background:var(--bg-card);color:var(--texto);"></textarea>
-  <p id="err-texto" style="display:none;color:#A32D2D;font-size:13px;margin-top:.4rem;">Escribí algo antes de enviar.</p>
-  <button id="btn-comentar" style="margin-top:1rem;padding:12px 26px;font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:#fff;background:#ef4f1d;border:none;border-radius:6px;cursor:pointer;">Enviar comentario</button>
-  <p id="ok-msg" style="display:none;color:#2F6B4E;font-size:13.5px;margin-top:.8rem;font-weight:600;">Comentario enviado. Se publicará tras revisión.</p>
-</div>
-  </div>
-</details>
-<script type="module">
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
-  import { getFirestore, collection, addDoc, query, where, orderBy, onSnapshot, serverTimestamp }
-    from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
-  const app = initializeApp({
-    apiKey: "AIzaSyC1jgfupbu5YUvfSeMh5Je9DVExXNgYd1o",
-    authDomain: "bmm-comentarios.firebaseapp.com",
-    projectId: "bmm-comentarios",
-    storageBucket: "bmm-comentarios.firebasestorage.app",
-    messagingSenderId: "601712463771",
-    appId: "1:601712463771:web:60468f91d14b780aad9b3e"
-  });
-  const db = getFirestore(app);
-  function escapeHtml(v) {
-    return String(v ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
-  }
-  const slug = document.getElementById('bmm-comentarios').dataset.slug;
-  const q = query(collection(db, "comentarios"), where("postSlug", "==", slug), where("estado", "==", "aprobado"), orderBy("creado", "desc"));
-  onSnapshot(q, snap => {
-    const list = document.getElementById('comment-list');
-    if (snap.empty) {
-      list.innerHTML = '<div style="text-align:center;padding:2.2rem 1rem 1.6rem;"><img src="/images/icons/comments-icon.svg" alt="" style="display:block;width:64px;height:auto;margin:0 auto 1rem;"><p style="font-weight:700;font-size:19px;margin:0 0 .3rem;color:var(--texto);">Aún no hay comentarios</p><p style="color:var(--texto-mudo);font-size:15px;margin:0;">Sé la primera persona en comentar.</p></div>';
-      return;
-    }
-    list.innerHTML = snap.docs.map(d => {
-      const c = d.data();
-      return '<div style="border-bottom:1px solid var(--borde);padding:.9rem 0;"><strong style="font-family:\\'Barlow Condensed\\',sans-serif;font-weight:700;font-size:16px;letter-spacing:.2px;color:#ef4f1d;">' + escapeHtml(c.nombre || 'Vecino') + '</strong><p style="font-size:15px;margin:.35rem 0 0;line-height:1.5;color:var(--texto);">' + escapeHtml(c.texto) + '</p></div>';
-    }).join('');
-  }, err => console.error('Error leyendo comentarios:', err));
-  document.getElementById('btn-comentar').addEventListener('click', async () => {
-    const texto = document.getElementById('c-texto').value.trim();
-    const errEl = document.getElementById('err-texto');
-    if (!texto) { errEl.style.display = 'block'; return; }
-    errEl.style.display = 'none';
-    const nombre = document.getElementById('c-nombre').value.trim();
-    try {
-      await addDoc(collection(db, "comentarios"), { postSlug: slug, nombre: nombre || "Vecino", texto, estado: "pendiente", creado: serverTimestamp() });
-      document.getElementById('c-texto').value = '';
-      document.getElementById('ok-msg').style.display = 'block';
-      setTimeout(() => document.getElementById('ok-msg').style.display = 'none', 4000);
-    } catch (err) {
-      console.error('Error enviando comentario:', err);
-      alert('No se pudo enviar el comentario. Revisá la consola.');
-    }
-  });
-</script>`;
 }
 
 function renderPost(post, slug, related) {
@@ -281,7 +217,6 @@ ${headerHtml()}
     ${tagsHtml}
     <div class="cb-after"><strong>Barberena Mi Municipio</strong><br>Blog personal · Opiniones abiertas. Un espacio independiente para hablar de Barberena.</div>
     ${relatedHtml}
-    <div class="post-comments">${comentariosBlock(slug)}</div>
   </article>
 </main>
 <div class="site-back"><a href="" data-site-back aria-label="Volver a la página anterior">← Volver</a></div>
