@@ -803,3 +803,33 @@ a.cb-tag:hover, a.cb-tag:focus-visible { background: var(--rojo); color: #fff; }
 @media (min-width: 900px) {
   .cb-tag-page .cb-post-list { max-width: none; }
 }
+
+/* ---------- 13. Estilo app ---------- */
+:root { --bg: #f4f5f6; --bg-card: #fff; }
+:root[data-theme="dark"] { --bg: #101214; --bg-card: #1b1e21; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #101214; --bg-card: #1b1e21; } }
+body { background: var(--bg); padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+.cb-post-list .cb-post { position: relative; background: var(--bg-card); border: 0; border-radius: 16px; padding: 0; margin-bottom: 14px; overflow: hidden; }
+.cb-post-list .cb-post-image { overflow: hidden; }
+.app-tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; display: flex; justify-content: center; background: var(--bg-card); border-top: 1px solid var(--borde); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.app-tabs a { flex: 1; max-width: 10rem; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0; font: 500 .75rem var(--fuente-texto); color: var(--texto-mudo); text-decoration: none; }
+.app-tabs svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.app-tabs a[aria-current], .app-tabs a:hover { color: var(--rojo); }
+.app-chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px; scrollbar-width: none; justify-content: safe center; }
+.app-chips a { flex: none; padding: 7px 15px; border-radius: 99px; background: var(--bg-card); color: var(--texto); font: 500 .875rem var(--fuente-texto); text-decoration: none; }
+.app-chips a[aria-current] { background: var(--rojo); color: #fff; }
+.cb-post-page .cb-article { background: var(--bg-card); border-radius: 20px; max-width: 48rem; margin: 0 auto 1.5rem; padding: 20px 0; }
+.cb-post-page .cb-share-btn { border-radius: 50%; }
+@media (max-width: 700px) { .cb-post-page .cb-article { margin: 0 10px 1.5rem; } }
+@media (min-width: 701px) { .app-chips, .app-tabs { display: none; } body { padding-bottom: 0; } }
+@media (max-width: 700px) { .cb-menu-toggle { display: none !important; } }
+@media (max-width: 700px) { .cb-search-toggle { display: none !important; } }
+/* Lista compacta, como en el demo */
+.cb-post-list { display: block; width: min(100% - 32px, 42rem); margin-inline: auto; background: var(--bg-card); border-radius: 16px; overflow: hidden; }
+.cb-post-list .cb-post { display: grid; grid-template-columns: minmax(0, 1fr) 76px; grid-template-rows: auto auto; align-content: start; column-gap: 12px; margin: 0; padding: 14px; border-radius: 0; box-shadow: none; border-bottom: 1px solid var(--borde); text-align: left; }
+.cb-post-list .cb-post:last-child { border-bottom: 0; }
+.cb-post-list .cb-post[hidden] { display: none; }
+.cb-post-list .cb-post-image { grid-column: 2; grid-row: 1 / 3; width: 76px; height: 76px; aspect-ratio: 1; margin: 0; padding: 0; border-radius: 12px; }
+.cb-post-list .cb-post h2 { grid-column: 1; grid-row: 1; margin: 0; padding: 0; font-size: 1.05rem; line-height: 1.25; }
+.cb-post-list .cb-post-meta { grid-column: 1; grid-row: 2; margin: 6px 0 0; padding: 0; font-size: .8rem; }
+.cb-post-list .cb-post-meta span:last-child:not(.cat), .cb-post-list .cb-post-meta svg, .cb-post-list .cb-post-excerpt, .cb-post-list .cb-readmore { display: none; }
