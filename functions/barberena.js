@@ -34,7 +34,8 @@ function fechaCorta(iso) {
   return new Date(iso).toLocaleDateString('es-GT', { day: '2-digit', month: '2-digit', year: 'numeric' });
 }
 function headerHtml() {
-  return `<header class="cb-navbar">
+  return `<nav class="app-tabs" aria-label="Accesos"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Inicio</a><a href="/buscar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm9 16-4-4"/></svg>Buscar</a><a href="/archivo/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v4H4zM6 8v12h12V8M10 12h4"/></svg>Archivo</a><a href="/que-publicamos/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 8v5m0-9v.1"/></svg>Acerca</a></nav>
+<header class="cb-navbar">
   <div class="cb-container cb-navbar-inner">
     <a class="cb-brand" href="/">
       <img src="/images/bmm-orange-logo.svg" alt="" class="cb-brand-icon">
@@ -71,6 +72,8 @@ function headerHtml() {
     </div>
   </div>
 </header>
+<nav class="app-chips" aria-label="Secciones"><a href="/">Todo</a><a href="/barberena/">Barberena</a><a href="/santa-rosa/">Santa Rosa</a><a href="/opiniones/">Opiniones</a><a href="/historias/">Historias</a></nav>
+<script>document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.app-tabs a,.app-chips a').forEach(function(a){if(a.getAttribute('href')===location.pathname)a.setAttribute('aria-current','page')})})</script>
 <script>
 (function(){
   var b=document.querySelector('.cb-menu-toggle'),n=document.getElementById('mainNav');
