@@ -35,6 +35,5 @@ layout: default
     {% if related_posts.size > 1 %}<section class="cb-related"><h2>También puedes leer</h2><div class="cb-related-grid">
       {% for related in related_posts %}{% if related.url != page.url and related_count < 2 %}<a class="cb-related-card" href="{{ related.url | relative_url }}"><small>{{ related.date | date:'%d/%m/%Y' }}</small><h3>{{ related.title }}</h3></a>{% assign related_count=related_count | plus:1 %}{% endif %}{% endfor %}
     </div></section>{% endif %}
-    <div class="post-comments">{% include comentarios.html %}</div>
   </article>
 </main>
