@@ -14,7 +14,7 @@
    8. Post (artículo)
    9. Páginas internas (Lo que publicamos, Cómo participar, Manifiesto)
    10. Pie de página y enlace "Volver"
-   11. Video, comentarios y herramientas de edición
+   11. Video y herramientas de edición
    12. Móvil
    ========================================================= */
 
@@ -686,41 +686,10 @@ html[data-theme="dark"] .cb-share-x { background: #2c2b28; }
 .cb-footer nav a:hover { color: var(--rojo); }
 .cb-footer small { font-size: .8125rem; color: var(--texto-mudo); }
 
-/* ---------- 11. Video, comentarios y edición ---------- */
+/* ---------- 11. Video y edición ---------- */
 .video-wrapper { max-width: 500px; margin: 0 auto 2rem; }
 .youtube-wrapper { position: relative; height: 0; padding-bottom: 56.25%; overflow: hidden; }
 .youtube-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-
-/* Comentarios: plegados, con una sola línea arriba */
-.post-comments { width: var(--w); max-width: none; margin: 2.5rem auto 0; }
-.post-comments details { border: 0; border-top: 1px solid var(--borde); }
-.post-comments summary {
-  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  padding: 1rem 0; list-style: none; cursor: pointer;
-  font: 600 .75rem var(--fuente-texto);
-  letter-spacing: .0625em; text-transform: uppercase;
-  color: var(--texto);
-}
-.post-comments summary::-webkit-details-marker { display: none; }
-.post-comments summary::after { content: '+'; font-size: 1.25rem; font-weight: 400; color: var(--rojo); }
-.post-comments details[open] summary::after { content: '\2212'; }
-.post-comments .comments-panel { padding: 0 0 1.5rem; }
-/* El formulario trae estilos en línea: se igualan al formulario de Clean Blog (solo línea inferior) */
-#bmm-comentarios { font-family: var(--fuente-texto) !important; }
-#bmm-comentarios label,
-#bmm-comentarios strong { font-family: var(--fuente-titulo) !important; }
-#bmm-comentarios input,
-#bmm-comentarios textarea {
-  border: 0 !important; border-bottom: 1px solid var(--borde) !important; border-radius: 0 !important;
-  padding-left: 0 !important; padding-right: 0 !important;
-  background: transparent !important;
-}
-#bmm-comentarios input:focus,
-#bmm-comentarios textarea:focus { outline: none; border-bottom-color: var(--rojo) !important; box-shadow: 0 1px 0 var(--rojo); }
-#bmm-comentarios button {
-  padding: .75rem 1.5rem !important; border-radius: .375rem !important;
-  font: 600 .875rem var(--fuente-texto) !important; letter-spacing: .0625em !important;
-}
 
 /* Botón "Editar" (solo aparece con sesión iniciada) */
 .cb-edit {
