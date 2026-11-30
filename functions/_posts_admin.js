@@ -11,7 +11,7 @@ export const CATEGORIAS = ['barberena', 'santa-rosa', 'opiniones', 'historias'];
 const RESERVADOS = new Set([
   'admin', 'api', 'assets', 'images', 'functions', 'login', 'moderar', 'buscar', 'etiqueta',
   'archivo', 'barberena', 'santa-rosa', 'opiniones', 'historias', 'generador', 'que-publicamos',
-  'como-participar', 'manifiesto', 'sitemap', 'robots', 'llms', 'favicon', '404', 'index'
+  'como-participar', 'acerca', 'manifiesto', 'sitemap', 'robots', 'llms', 'favicon', '404', 'index'
 ]);
 
 export function slugify(value) {
