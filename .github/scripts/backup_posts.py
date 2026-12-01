@@ -42,20 +42,32 @@ def d1_query(sql, params):
     return data["result"][0].get("results", [])
 
 
+COLS_BASE = ("id,slug,title,excerpt,body,category,image_url,video_url,tags,published,featured,noindex,"
+             "published_at,updated_at")
+
+
+def fetch_page(where, offset):
+    sql = "SELECT {cols} FROM posts {where} ORDER BY published_at ASC, slug ASC LIMIT ? OFFSET ?"
+    try:
+        return d1_query(sql.format(cols=COLS_BASE + ",sources", where=where), [PAGE, offset])
+    except RuntimeError as e:
+        # Si la columna "sources" aún no existe (migración pendiente), se respalda sin ella.
+        if "sources" not in str(e):
+            raise
+        return d1_query(sql.format(cols=COLS_BASE, where=where), [PAGE, offset])
+
+
 def fetch_all():
     rows, offset = [], 0
-    where = "" if DRAFTS else "WHERE published = 1"
+    where = "" if DRAFTS else "WHERE published = 1 AND published_at <= strftime('%Y-%m-%dT%H:%M:%fZ','now')"
     while True:
-        batch = d1_query(
-            "SELECT id,slug,title,excerpt,body,category,image_url,video_url,tags,published,featured,"
-            f"published_at,updated_at FROM posts {where} ORDER BY published_at ASC, slug ASC LIMIT ? OFFSET ?",
-            [PAGE, offset],
-        )
+        batch = fetch_page(where, offset)
         for p in batch:
-            try:
-                p["tags"] = json.loads(p.get("tags") or "[]")
-            except ValueError:
-                p["tags"] = []
+            for campo in ("tags", "sources"):
+                try:
+                    p[campo] = json.loads(p.get(campo) or "[]")
+                except ValueError:
+                    p[campo] = []
         rows += batch
         if len(batch) < PAGE:
             return rows
@@ -81,6 +93,8 @@ def render(p):
         f"published: {jstr(bool(p.get('published')))}".lower(),
         f"excerpt: {jstr(p.get('excerpt'))}",
         f"tags: {jstr(p.get('tags') or [])}",
+        f"sources: {jstr(p.get('sources') or [])}",
+        f"noindex: {jstr(bool(p.get('noindex')))}".lower(),
         "---",
         "",
     ]
