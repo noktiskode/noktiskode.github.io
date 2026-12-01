@@ -1,7 +1,6 @@
 // functions/_header.js
 //
-// Barra superior del sitio: marca, menú, buscador, botón de modo claro/oscuro y los botones
-// de secciones (Barberena, Santa Rosa, Opiniones, Historias).
+// Barra superior del sitio: marca, menú, buscador y botón de modo claro/oscuro.
 //
 // Es el ÚNICO lugar donde se define. Lo usan todas las páginas que arma el sitio desde la base
 // de datos (portada, secciones, archivo, buscador, etiquetas y posts) y, para las páginas fijas
@@ -48,9 +47,7 @@ export function headerHtml() {
       </form>
     </div>
   </div>
-<nav class="app-chips" aria-label="Secciones"><a href="/barberena/">Barberena</a><a href="/santa-rosa/">Santa Rosa</a><a href="/opiniones/">Opiniones</a><a href="/historias/">Historias</a></nav>
 </header>
-<script>document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.app-chips a').forEach(function(a){if(a.getAttribute('href')===location.pathname)a.setAttribute('aria-current','page')})})</script>
 <script>
 (function(){
   var b=document.querySelector('.cb-menu-toggle'),n=document.getElementById('mainNav');

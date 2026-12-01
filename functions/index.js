@@ -11,8 +11,8 @@ import { footerHtml } from './_footer.js';
 
 const SITE_URL = 'https://barberenamimunicipio.top';
 const CATEGORY_LABELS = { opiniones: 'Opiniones', barberena: 'Barberena', historias: 'Historias', 'santa-rosa': 'Santa Rosa' };
-// Cuántas tarjetas lleva el carrusel de destacados (en computadora se ven 3 a la vez)
-const CAROUSEL_SIZE = 6;
+// La portada lleva una sola publicación destacada
+const CAROUSEL_SIZE = 1;
 // Publicaciones por página en "Las últimas"
 const PAGE_SIZE_DESKTOP = 12;
 const PAGE_SIZE_MOBILE = 12;
@@ -73,7 +73,7 @@ function readingMinutes(body) {
 }
 
 function fechaCorta(iso) {
-  return new Date(iso).toLocaleDateString('es-GT', { day: '2-digit', month: '2-digit', year: 'numeric' });
+  return new Date(iso).toLocaleDateString('es-GT', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'America/Guatemala' });
 }
 
 function mediaBlock(post, title) {
@@ -90,45 +90,26 @@ const ICON_CAL = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="t
 const ICON_CLOCK = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const ICON_ARROW = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
-function destacadoCard(post, i, total) {
-  const title = escapeHtml(post.title);
+function destacadoHtml(post) {
+  if (!post) return '';
   const cat = CATEGORY_LABELS[post.category] ? post.category : 'barberena';
-  const img = `<img src="${resolveImage(post)}" alt=""${i === 0 ? ' fetchpriority="high"' : (i < 3 ? '' : ' loading="lazy" decoding="async"')}>`;
-  return `<li class="dest-slide" role="group" aria-roledescription="publicación" aria-label="${i + 1} de ${total}">
-      <article class="dest-card">
-        <div class="dest-media">${img}<span class="dest-badge" data-cat="${cat}">${CATEGORY_LABELS[cat]}</span></div>
-        <div class="dest-body">
-          <p class="dest-meta"><span>${ICON_CAL}${fechaCorta(post.published_at)}</span><span>${ICON_CLOCK}${readingMinutes(post.body)} min de lectura</span></p>
-          <h3 class="dest-title"><a href="/${post.slug}/">${title}</a></h3>
-          ${post.excerpt ? `<p class="dest-excerpt">${escapeHtml(post.excerpt)}</p>` : ''}
-          <a class="dest-cta" href="/${post.slug}/" aria-label="Leer publicación: ${title}">Leer publicación ${ICON_ARROW}</a>
-        </div>
-      </article>
-    </li>`;
+  return `<a class="v3-feature" href="/${post.slug}/">
+  <img src="${resolveImage(post)}" alt="" fetchpriority="high">
+  <div class="v3-feature-body">
+    <span class="v3-tag">${CATEGORY_LABELS[cat]}</span>
+    <h2>${escapeHtml(post.title)}</h2>
+    ${post.excerpt ? `<p>${escapeHtml(post.excerpt)}</p>` : ''}
+    <span class="v3-by">${fechaCorta(post.published_at)} · ${readingMinutes(post.body)} min de lectura</span>
+  </div>
+</a>`;
 }
 
-function destacadosHtml(featuredPosts) {
-  if (!featuredPosts.length) return '';
-  const cards = featuredPosts.map((p, i) => destacadoCard(p, i, featuredPosts.length)).join('\n    ');
-  return `<section class="dest" id="destCarrusel" aria-roledescription="carrusel" aria-label="Publicaciones destacadas">
-  <div class="cb-container">
-    <header class="dest-head">
-      <span class="dest-chip">Destacados</span>
-      <h2>De tishudos para tishudos</h2>
-    </header>
-    <div class="dest-wrap">
-      <div class="dest-viewport">
-        <ul class="dest-track" aria-live="off">
-    ${cards}
-        </ul>
-      </div>
-      <button type="button" class="dest-arrow dest-prev" aria-label="Publicaciones anteriores"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <button type="button" class="dest-arrow dest-next" aria-label="Publicaciones siguientes"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    </div>
-    <div class="dest-dots" role="group" aria-label="Elegir posición del carrusel"></div>
-  </div>
+const HERO_HTML = `<section class="v3-hero">
+  <h1>Lo que pasa.<br>Lo que pensamos.<br><em>Lo que importa.</em></h1>
+  <aside class="v3-note"><b>Esto no es un noticiero.</b><p>Un blog independiente para compartir opiniones, acontecimientos, historias y esas cosas de Barberena que vale la pena comentar.</p></aside>
 </section>`;
-}
+
+const CHIPS_HTML = `<nav class="v3-chips" aria-label="Secciones"><a href="/" aria-current="page">Todas</a><a href="/barberena/">Barberena</a><a href="/santa-rosa/">Santa Rosa</a><a href="/opiniones/">Opiniones</a><a href="/historias/">Historias</a></nav>`;
 
 function postCard(post) {
   const title = escapeHtml(post.title);
@@ -159,7 +140,7 @@ function renderHome(featuredPosts, gridPosts, page, totalPages) {
   const desc = 'Blog personal sobre Barberena y El Cerinal. Opiniones, historias, acontecimientos y cosas que vale la pena comentar.';
   const og = featuredPosts[0];  // vacío en páginas > 1
 
-  const destHtml = destacadosHtml(featuredPosts);
+  const destHtml = destacadoHtml(featuredPosts[0]);
 
   const cardsHtml = gridPosts.length
     ? gridPosts.map(postCard).join('\n')
@@ -197,13 +178,11 @@ function renderHome(featuredPosts, gridPosts, page, totalPages) {
 </head>
 <body>
 ${headerHtml()}
-${destHtml}
-<main class="cb-page">
+<main class="cb-page v3-home">
   <div class="cb-container">
-    <header class="cb-page-header">
-      <h1>Las últimas</h1>
-      <p>Historias, opiniones y cosas que vale la pena comentar sobre Barberena.</p>
-    </header>
+    ${page === 1 ? HERO_HTML + '\n' + destHtml : ''}
+    <div class="v3-sec"><h2>En el blog</h2><form class="v3-search" action="/buscar/" method="get" role="search"><input type="search" name="q" placeholder="Buscar en el blog" aria-label="Buscar en el blog"></form></div>
+    ${CHIPS_HTML}
     <div class="cb-post-list">
       ${cardsHtml}
     </div>
@@ -211,181 +190,6 @@ ${destHtml}
   </div>
 </main>
 ${footerHtml()}
-<script>
-(function () {
-  var root = document.getElementById('destCarrusel');
-  if (!root) return;
-  var vp = root.querySelector('.dest-viewport');
-  var track = root.querySelector('.dest-track');
-  var originals = [].slice.call(track.children);
-  var n = originals.length;
-  var dotsBox = root.querySelector('.dest-dots');
-  var prevBtn = root.querySelector('.dest-prev');
-  var nextBtn = root.querySelector('.dest-next');
-  var per = 1, loop = false, idx = 0, dots = [];
-  var busy = false, busyTimer = null;
-  var DURATION = 6000, remaining = DURATION, startedAt = 0, timer = null;
-  var hovering = false, inView = true;
-  var reducido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // Bucle infinito: un juego de copias antes y otro después de las tarjetas reales
-  function clones() {
-    return originals.map(function (s) {
-      var c = s.cloneNode(true);
-      c.classList.add('dest-clone');
-      c.setAttribute('aria-hidden', 'true');
-      [].forEach.call(c.querySelectorAll('a,button'), function (el) { el.setAttribute('tabindex', '-1'); });
-      [].forEach.call(c.querySelectorAll('img'), function (im) { im.removeAttribute('fetchpriority'); im.loading = 'lazy'; });
-      return c;
-    });
-  }
-  clones().forEach(function (c) { track.insertBefore(c, originals[0]); });
-  clones().forEach(function (c) { track.appendChild(c); });
-
-  function mod(i) { return ((i % n) + n) % n; }
-  function step() {
-    var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
-    return originals[0].getBoundingClientRect().width + gap;
-  }
-  function pos(i) { return ((loop ? n : 0) + i) * step(); }
-  function place(i, animate) {
-    track.style.transition = animate ? '' : 'none';
-    track.style.transform = 'translate3d(' + (-pos(i)) + 'px,0,0)';
-    if (!animate) void track.offsetWidth;
-  }
-  function paintDots() {
-    var a = mod(idx);
-    dots.forEach(function (d, i) {
-      if (i === a) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
-    });
-  }
-  // Si quedó sobre una copia, vuelve a la tarjeta real equivalente sin animación (no se nota)
-  function normalize() {
-    if (loop && (idx < 0 || idx >= n)) { idx = mod(idx); place(idx, false); }
-  }
-  function settle() { busy = false; normalize(); }
-  function go(target) {
-    if (!loop || busy) return;
-    idx = target;
-    place(idx, true);
-    paintDots();
-    busy = true;
-    clearTimeout(busyTimer);
-    busyTimer = setTimeout(settle, reducido ? 0 : 560);
-  }
-  track.addEventListener('transitionend', function (e) {
-    if (e.target === track && e.propertyName === 'transform') { clearTimeout(busyTimer); settle(); }
-  });
-  function next() { go(idx + 1); }
-  function prev() { go(idx - 1); }
-
-  function buildDots() {
-    dotsBox.innerHTML = '';
-    dots = [];
-    for (var i = 0; i < n; i++) {
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'dest-dot';
-      b.setAttribute('aria-label', 'Ir a la publicación ' + (i + 1) + ' de ' + n);
-      b.appendChild(document.createElement('span'));
-      b.addEventListener('click', (function (k) { return function () { go(k); restart(); }; })(i));
-      dotsBox.appendChild(b);
-      dots.push(b);
-    }
-  }
-  function measure() {
-    per = parseInt(getComputedStyle(track).getPropertyValue('--per'), 10) || 1;
-    loop = n > per;
-    root.classList.toggle('sin-control', !loop);
-    if (dots.length !== n) buildDots();
-    busy = false;
-    idx = loop ? mod(idx) : 0;
-    place(idx, false);
-    paintDots();
-  }
-
-  // Deslizar con el dedo o el mouse
-  var dragging = false, moved = false, pid = null, startX = 0, dx = 0, startT = 0, suppress = false;
-  vp.addEventListener('pointerdown', function (e) {
-    if (!loop || busy || (e.pointerType === 'mouse' && e.button !== 0)) return;
-    dragging = true; moved = false; pid = e.pointerId; startX = e.clientX; dx = 0; startT = Date.now();
-    pauseAuto();
-  });
-  vp.addEventListener('pointermove', function (e) {
-    if (!dragging || e.pointerId !== pid) return;
-    dx = e.clientX - startX;
-    if (!moved) {
-      if (Math.abs(dx) < 6) return;
-      moved = true;
-      track.style.transition = 'none';
-      vp.classList.add('is-dragging');
-      try { vp.setPointerCapture(pid); } catch (err) {}
-    }
-    track.style.transform = 'translate3d(' + (-pos(idx) + dx) + 'px,0,0)';
-  });
-  function endDrag(e) {
-    if (!dragging || e.pointerId !== pid) return;
-    dragging = false;
-    vp.classList.remove('is-dragging');
-    try { vp.releasePointerCapture(pid); } catch (err) {}
-    if (moved) {
-      suppress = true;
-      setTimeout(function () { suppress = false; }, 60);
-      var v = dx / ((Date.now() - startT) || 1);
-      var th = Math.min(60, step() * 0.15);
-      if (dx < -th || (v < -0.5 && dx < -20)) go(idx + 1);
-      else if (dx > th || (v > 0.5 && dx > 20)) go(idx - 1);
-      else place(idx, true);
-    }
-    restart();
-  }
-  vp.addEventListener('pointerup', endDrag);
-  vp.addEventListener('pointercancel', endDrag);
-  // Tras arrastrar no debe activarse ningún enlace
-  track.addEventListener('click', function (e) { if (suppress) { e.preventDefault(); e.stopPropagation(); } }, true);
-  track.addEventListener('dragstart', function (e) { e.preventDefault(); });
-
-  // Avance automático con pausa: al reanudar continúa con el tiempo que faltaba
-  function schedule() {
-    clearTimeout(timer);
-    startedAt = Date.now();
-    timer = setTimeout(function () { next(); remaining = DURATION; schedule(); }, remaining);
-  }
-  function canRun() { return loop && !hovering && inView && !document.hidden && !dragging; }
-  function pauseAuto() {
-    if (!timer) return;
-    clearTimeout(timer); timer = null;
-    remaining = Math.max(400, remaining - (Date.now() - startedAt));
-  }
-  function resumeAuto() { if (!timer && canRun()) schedule(); }
-  function restart() { clearTimeout(timer); timer = null; remaining = DURATION; if (canRun()) schedule(); }
-
-  if (prevBtn) prevBtn.addEventListener('click', function () { prev(); restart(); });
-  if (nextBtn) nextBtn.addEventListener('click', function () { next(); restart(); });
-
-  // Pausa con el mouse (no con el dedo), con el foco de teclado y si el carrusel no se ve
-  root.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hovering = true; pauseAuto(); } });
-  root.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') { hovering = false; resumeAuto(); } });
-  root.addEventListener('focusin', function (e) { if (e.target.matches && e.target.matches(':focus-visible')) pauseAuto(); });
-  root.addEventListener('focusout', function (e) { if (!root.contains(e.relatedTarget)) resumeAuto(); });
-  document.addEventListener('visibilitychange', function () { document.hidden ? pauseAuto() : resumeAuto(); });
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      inView = entries[0].isIntersecting;
-      inView ? resumeAuto() : pauseAuto();
-    }, { threshold: 0.15 }).observe(root);
-  }
-
-  var rt = null;
-  window.addEventListener('resize', function () {
-    clearTimeout(rt);
-    rt = setTimeout(function () { measure(); restart(); }, 120);
-  });
-
-  measure();
-  restart();
-})();
-</script>
 </body>
 </html>`;
 }

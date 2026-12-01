@@ -166,7 +166,7 @@ function renderPost(post, slug, related) {
     ? (post.image_url.startsWith('http') ? post.image_url : `${SITE_URL}${post.image_url}`)
     : `${SITE_URL}/images/portada.webp`;
   const bodyHtml = markdownToHtml(post.body);
-  const fecha = new Date(post.published_at).toLocaleDateString('es-GT', { day: '2-digit', month: '2-digit', year: 'numeric' });
+  const fecha = new Date(post.published_at).toLocaleDateString('es-GT', { timeZone: 'America/Guatemala', day: 'numeric', month: 'long', year: 'numeric' });
   const publishedIso = new Date(post.published_at).toISOString();
   const categoryLabel = CATEGORY_LABELS[post.category] || 'Barberena';
   const words = (post.body || '').split(/\s+/).filter(Boolean).length;
@@ -188,7 +188,7 @@ ${fuentes.map((f) => f.u
 
   const relatedHtml = (related && related.length)
     ? `<section class="cb-related"><h2>También puedes leer</h2><div class="cb-related-grid">
-${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.slug}/"><small>${new Date(r.published_at).toLocaleDateString('es-GT', { day: '2-digit', month: '2-digit', year: 'numeric' })}</small><h3>${escapeHtml(r.title)}</h3></a>`).join('\n')}
+${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.slug}/"><small>${new Date(r.published_at).toLocaleDateString('es-GT', { timeZone: 'America/Guatemala', day: '2-digit', month: '2-digit', year: 'numeric' })}</small><h3>${escapeHtml(r.title)}</h3></a>`).join('\n')}
     </div></section>`
     : '';
 
