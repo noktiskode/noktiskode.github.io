@@ -7,7 +7,9 @@
 // Usa las mismas tarjetas (.cb-post) y el mismo encabezado (.category-masthead)
 // que las páginas de categoría, así que hereda el estilo de styles.css.
 
-import { SITE_URL, escapeHtml, slugify, headerHtml, footerHtml } from '../_shared.js';
+import { SITE_URL, escapeHtml, slugify } from '../_shared.js';
+import { headerHtml } from '../_header.js';
+import { footerHtml } from '../_footer.js';
 import { conEtiquetas } from '../_db.js';
 
 const CATEGORY_LABELS = { opiniones: 'Opiniones', barberena: 'Barberena', historias: 'Historias', 'santa-rosa': 'Santa Rosa' };
@@ -98,6 +100,7 @@ function renderTag(nombre, tagSlug, posts) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;600;700;800;900&family=Roboto:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;600;700;800;900&family=Roboto:wght@300;400;500;600&display=swap"></noscript>
+  <link rel="alternate" type="application/rss+xml" title="Barberena Mi Municipio" href="/feed.xml">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
