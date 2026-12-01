@@ -8,36 +8,14 @@ timezone: America/Guatemala
 future: true
 theme: null
 
-defaults:
-  - scope:
-      path: ""
-      type: "posts"
-    values:
-      layout: "post"
-      show_hero: false
-      hero_image: /images/portada.webp
-      hero_alt: Barberena Mi Municipio
-      hero_badge: Blog
-
 exclude:
-  - _posts   # los posts viven en D1; si se construyen aquí, un post borrado del panel sigue publicado como página estática
   - README.md
   - MIGRACION.md
   - d1
   - test
 
 plugins:
-  - jekyll-paginate-v2
   - jekyll-sitemap
-  - jekyll-feed
-
-pagination:
-  enabled: true
-  per_page: 7
-  permalink: '/page/:num/'
-  title: ':title - Página :num'
-  sort_field: 'date'
-  sort_reverse: true
 
 meses:
   - "Enero"
@@ -53,34 +31,6 @@ meses:
   - "Noviembre"
   - "Diciembre"
 
-categories:
-  - { label: "Opiniones", value: "opiniones" }
-  - { label: "Barberena", value: "barberena" }
-  - { label: "Santa Rosa", value: "santa-rosa" }
-  - { label: "Historias", value: "historias" }
-
-tags:
-  - Municipalidad
-  - Obras
-  - Agua
-  - Comunidad
-  - Política local
-  - Finanzas públicas
-  - Presupuesto
-  - Servicios públicos
-  - Historia
-  - Personajes
-  - Tradiciones
-  - Patrimonio
-  - Acontecimientos
-  - Transporte
-  - Seguridad
-  - Educación
-  - Santa Rosa
-  - Congreso
-  - Templo de Minerva
-  - Antorchas
-  
 include:
   - _redirects
   
