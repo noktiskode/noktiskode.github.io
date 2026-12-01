@@ -11,6 +11,7 @@ CREATE TABLE IF NOT EXISTS posts (
   image_url    TEXT,
   video_url    TEXT,
   tags         TEXT NOT NULL DEFAULT '[]',   -- arreglo JSON, ej. ["Agua","Obras"]
+  sources      TEXT NOT NULL DEFAULT '[]',   -- fuentes: arreglo JSON de {t: texto, u: enlace}
   published    INTEGER NOT NULL DEFAULT 1,   -- 1 = publicado, 0 = borrador
   noindex      INTEGER NOT NULL DEFAULT 0,
   featured     INTEGER NOT NULL DEFAULT 0,
