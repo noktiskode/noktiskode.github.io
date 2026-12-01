@@ -18,8 +18,11 @@ El contenido son artículos escritos desde una perspectiva local. Cada publicaci
 - [Lo que publicamos](https://barberenamimunicipio.top/que-publicamos/): Qué tipo de contenido se publica en el sitio.
 - [¿Cómo participar?](https://barberenamimunicipio.top/como-participar/): Formas de aportar información y opiniones.
 - [Manifiesto](https://barberenamimunicipio.top/manifiesto/): Por qué existe esta página.
+- [Correcciones y derecho de respuesta](https://barberenamimunicipio.top/correcciones/): Cómo se corrigen errores, cómo se citan las fuentes y cómo ejercer el derecho de respuesta.
+- [Política de privacidad](https://barberenamimunicipio.top/privacidad/): Qué datos se tratan al visitar el sitio y qué servicios de terceros intervienen.
 
 ## Opcional
 
 - [Mapa del sitio](https://barberenamimunicipio.top/sitemap.xml): Lista de todas las URL publicadas.
+- [Feed RSS](https://barberenamimunicipio.top/feed.xml): Las 30 publicaciones más recientes.
 - [Página de Facebook](https://www.facebook.com/BarberenaMiMunicipio/): Canal donde también se comparten las publicaciones.
