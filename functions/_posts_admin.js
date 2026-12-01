@@ -11,7 +11,7 @@ export const CATEGORIAS = ['barberena', 'santa-rosa', 'opiniones', 'historias'];
 const RESERVADOS = new Set([
   'admin', 'api', 'assets', 'images', 'functions', 'login', 'moderar', 'buscar', 'etiqueta',
   'archivo', 'barberena', 'santa-rosa', 'opiniones', 'historias', 'generador', 'que-publicamos',
-  'como-participar', 'acerca', 'manifiesto', 'sitemap', 'robots', 'llms', 'favicon', '404', 'index'
+  'como-participar', 'acerca', 'manifiesto', 'privacidad', 'correcciones', 'feed', 'sitemap', 'robots', 'llms', 'favicon', '404', 'index'
 ]);
 
 export function slugify(value) {
@@ -32,6 +32,26 @@ function urlOpcional(v, { permitirRuta = false } = {}) {
   if (/^https?:\/\//i.test(t)) return t.slice(0, 1000);
   if (permitirRuta && t.startsWith('/')) return t.slice(0, 1000);
   throw new Error('Una de las direcciones (imagen o video) no es válida.');
+}
+
+// Fuentes: arreglo de { t: texto, u: enlace }. Cada una necesita texto, enlace o ambos.
+// Los enlaces solo pueden ser http/https (nunca javascript: u otros).
+function validarFuentes(crudo) {
+  const lista = Array.isArray(crudo) ? crudo : [];
+  const fuentes = [];
+  for (const f of lista) {
+    let t = String((f && f.t) || '').trim().slice(0, 160);
+    let u = String((f && f.u) || '').trim();
+    if (!t && !u) continue;
+    if (u) {
+      if (!/^https?:\/\/[^\s]+$/i.test(u)) throw new Error('El enlace de una fuente no es válido: debe empezar con http:// o https://');
+      u = u.slice(0, 500);
+      if (!t) { try { t = new URL(u).hostname.replace(/^www\./, ''); } catch (e) { t = u; } }
+    }
+    fuentes.push({ t, u });
+  }
+  if (fuentes.length > 10) throw new Error('Máximo 10 fuentes por publicación.');
+  return fuentes;
 }
 
 // Convierte lo que manda el panel en una fila lista para guardar.
@@ -63,6 +83,7 @@ export function validarPost(d) {
     image_url: urlOpcional(d.image_url, { permitirRuta: true }),
     video_url: urlOpcional(d.video_url),
     tags,
+    sources: validarFuentes(d.sources),
     featured: d.featured ? 1 : 0,
     published: d.published === false ? 0 : 1,
     published_at: fecha.toISOString(),
@@ -78,21 +99,44 @@ export async function slugExiste(db, slug, exceptoId = null) {
   return !!fila && fila.id !== exceptoId;
 }
 
+const MSG_MIGRACION = 'Para guardar fuentes falta actualizar la base de datos (agregar la columna "sources"). Mira d1/migracion-fuentes.sql.';
+const faltaColumnaFuentes = (e) => {
+  const m = String((e && e.message) || '');
+  return /sources/i.test(m) && /no such column|no column named/i.test(m);
+};
+const valoresDe = (cols, p) => cols.map((c) => (c === 'tags' ? JSON.stringify(p.tags) : c === 'sources' ? JSON.stringify(p.sources || []) : p[c]));
+
+// Se intenta guardar con la columna "sources". Si la base aún no la tiene y el post no trae
+// fuentes, se guarda sin ella (el panel sigue funcionando antes de la migración).
 export async function insertarPost(db, p) {
   const ahora = new Date().toISOString();
   const id = crypto.randomUUID();
-  await db.prepare(
-    `INSERT INTO posts (id, ${COLUMNAS.join(', ')}, noindex, created_at, updated_at)
-     VALUES (?1, ${COLUMNAS.map((_, i) => '?' + (i + 2)).join(', ')}, 0, ?${COLUMNAS.length + 2}, ?${COLUMNAS.length + 2})`
-  ).bind(id, ...COLUMNAS.map((c) => (c === 'tags' ? JSON.stringify(p.tags) : p[c])), ahora).run();
+  const intentar = (cols) => db.prepare(
+    `INSERT INTO posts (id, ${cols.join(', ')}, noindex, created_at, updated_at)
+     VALUES (?1, ${cols.map((_, i) => '?' + (i + 2)).join(', ')}, 0, ?${cols.length + 2}, ?${cols.length + 2})`
+  ).bind(id, ...valoresDe(cols, p), ahora).run();
+  try {
+    await intentar([...COLUMNAS, 'sources']);
+  } catch (e) {
+    if (!faltaColumnaFuentes(e)) throw e;
+    if (p.sources && p.sources.length) throw new Error(MSG_MIGRACION);
+    await intentar(COLUMNAS);
+  }
   return id;
 }
 
 export async function actualizarPost(db, id, p) {
   const ahora = new Date().toISOString();
-  const sets = COLUMNAS.map((c, i) => `${c} = ?${i + 2}`).join(', ');
-  await db.prepare(`UPDATE posts SET ${sets}, updated_at = ?${COLUMNAS.length + 2} WHERE id = ?1`)
-    .bind(id, ...COLUMNAS.map((c) => (c === 'tags' ? JSON.stringify(p.tags) : p[c])), ahora).run();
+  const intentar = (cols) => db.prepare(
+    `UPDATE posts SET ${cols.map((c, i) => `${c} = ?${i + 2}`).join(', ')}, updated_at = ?${cols.length + 2} WHERE id = ?1`
+  ).bind(id, ...valoresDe(cols, p), ahora).run();
+  try {
+    await intentar([...COLUMNAS, 'sources']);
+  } catch (e) {
+    if (!faltaColumnaFuentes(e)) throw e;
+    if (p.sources && p.sources.length) throw new Error(MSG_MIGRACION);
+    await intentar(COLUMNAS);
+  }
 }
 
 // ---------- Imágenes en R2 ----------

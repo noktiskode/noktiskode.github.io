@@ -1,5 +1,11 @@
 // functions/_middleware.js
 //
+// Hace dos cosas con cada respuesta del sitio:
+//   1) Cabeceras de seguridad (al final del archivo: conSeguridad). Se ponen aquí y no en un
+//      archivo _headers porque Cloudflare Pages no aplica _headers a lo que arman las funciones
+//      (portada, posts, secciones). Nunca pisan una cabecera que la respuesta ya traiga.
+//   2) Caché en el borde, descrito a continuación.
+//
 // Caché en el borde de Cloudflare para las páginas públicas que se arman
 // leyendo D1: portada, secciones, archivo, posts, etiquetas y sitemap.
 //
@@ -23,6 +29,7 @@
 const TTL_PAGINA = 120;   // portada, secciones y posts
 const TTL_LARGA = 300;    // archivo y etiquetas
 const TTL_SITEMAP = 3600; // sitemap.xml
+const TTL_FEED = 600;     // feed.xml (RSS)
 
 // Rutas de una sola palabra que nunca se cachean.
 const RESERVADOS = new Set(['admin', 'login', 'buscar', 'api', 'assets', 'images', 'functions']);
@@ -35,6 +42,7 @@ const MOVIL = /Mobi|Android|iPhone|iPod/i;
 
 function ttlParaRuta(pathname) {
   if (pathname === '/sitemap.xml') return TTL_SITEMAP;
+  if (pathname === '/feed.xml') return TTL_FEED;
   if (pathname === '/') return TTL_PAGINA;
   const partes = pathname.split('/').filter(Boolean);
   if (partes.length === 1) {
@@ -67,7 +75,7 @@ function paraCliente(resp, estado) {
   return r;
 }
 
-export async function onRequest(context) {
+async function manejar(context) {
   const { request, next } = context;
   if (request.method !== 'GET') return next();
 
@@ -104,4 +112,46 @@ export async function onRequest(context) {
   } catch (e) { /* si no se pudo guardar, igual se responde la página */ }
 
   return paraCliente(resp, 'MISS');
+}
+
+// ---------- Cabeceras de seguridad ----------
+// No se incluye Content-Security-Policy completa a propósito: el sitio usa AdSense, videos de
+// YouTube y Facebook, Google Fonts y scripts propios, y una política estricta los rompería.
+// Sí se limita quién puede incrustar nuestras páginas (frame-ancestors).
+
+const CABECERAS_COMUNES = {
+  'X-Content-Type-Options': 'nosniff',
+  'Referrer-Policy': 'strict-origin-when-cross-origin',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=()'
+};
+
+// Panel del editor y sus APIs: nada de iframes, nada de buscadores, nada de caché.
+const esPrivada = (pathname) => /^\/(admin|api|login)(\/|$)/.test(pathname);
+
+function conSeguridad(resp, pathname) {
+  const r = new Response(resp.body, resp);
+  const h = r.headers;
+  const poner = (nombre, valor) => { if (!h.has(nombre)) h.set(nombre, valor); };
+
+  for (const [nombre, valor] of Object.entries(CABECERAS_COMUNES)) poner(nombre, valor);
+
+  if (esPrivada(pathname)) {
+    poner('X-Frame-Options', 'DENY');
+    poner('Content-Security-Policy', "frame-ancestors 'none'");
+    poner('X-Robots-Tag', 'noindex, nofollow');
+    h.set('Cache-Control', 'no-store');
+  } else {
+    poner('X-Frame-Options', 'SAMEORIGIN');
+    poner('Content-Security-Policy', "frame-ancestors 'self'");
+  }
+  return r;
+}
+
+export async function onRequest(context) {
+  const resp = await manejar(context);
+  try {
+    return conSeguridad(resp, new URL(context.request.url).pathname);
+  } catch (e) {
+    return resp; // si algo falla al agregar cabeceras, igual se responde la página
+  }
 }
