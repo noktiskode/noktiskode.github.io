@@ -46,7 +46,7 @@ for (const [archivo, ruta, params] of paginas) {
   const html = await (await m.onRequestGet({ env, request: new Request('https://barberenamimunicipio.top' + ruta), params, next, waitUntil() {} })).text();
   const n = (re) => (html.match(re) || []).length;
   const pie = html.match(/<footer class="cb-footer">[\s\S]*?<\/footer>/)?.[0] || '';
-  ok(n(/<header class="cb-navbar">/g) === 1 && n(/<footer class="cb-footer">/g) === 1 && n(/<nav class="app-tabs"/g) === 1, `${ruta}: un header, un pie y una barra inferior`);
+  ok(n(/<header class="cb-navbar">/g) === 1 && n(/<footer class="cb-footer">/g) === 1 && n(/<nav class="app-tabs"/g) === 0, `${ruta}: un header y un pie, sin barra inferior`);
   ok(['/correcciones/', '/privacidad/', '/feed.xml'].every((u) => pie.includes(`href="${u}"`)) && !/Qué publicamos|Cómo participar|Manifiesto|Facebook/.test(pie), `${ruta}: el pie solo trae los enlaces legales`);
 }
 console.log(fallos ? `\n${fallos} FALLOS` : '\nTODO BIEN');
