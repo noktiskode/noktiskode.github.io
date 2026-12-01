@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap');
 /* =========================================================
    Barberena Mi Municipio — styles.css
    Estilo "Clean Blog" (Start Bootstrap) con las fuentes de BMM
@@ -815,19 +816,9 @@ a.cb-tag:hover, a.cb-tag:focus-visible { background: var(--rojo); color: #fff; }
 body { background: var(--bg); padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
 .cb-post-list .cb-post { position: relative; background: var(--bg-card); border: 0; border-radius: 16px; padding: 0; margin-bottom: 14px; overflow: hidden; }
 .cb-post-list .cb-post-image { overflow: hidden; }
-.app-tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; display: flex; justify-content: center; background: var(--bg-card); border-top: 1px solid var(--borde); padding-bottom: env(safe-area-inset-bottom, 0px); }
-.app-tabs a { flex: 1; max-width: 10rem; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0; font: 500 .75rem var(--fuente-texto); color: var(--texto-mudo); text-decoration: none; }
-.app-tabs svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.app-tabs a[aria-current], .app-tabs a:hover { color: var(--rojo); }
-.app-chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px; scrollbar-width: none; justify-content: safe center; }
-.app-chips a { flex: none; padding: 7px 15px; border-radius: 99px; background: var(--bg-card); color: var(--texto); font: 500 .875rem var(--fuente-texto); text-decoration: none; }
-.app-chips a[aria-current] { background: var(--rojo); color: #fff; }
 .cb-post-page .cb-article { background: var(--bg-card); border-radius: 20px; max-width: 48rem; margin: 0 auto 1.5rem; padding: 20px 0; }
 .cb-post-page .cb-share-btn { border-radius: 50%; }
 @media (max-width: 700px) { .cb-post-page .cb-article { margin: 0 10px 1.5rem; } }
-@media (min-width: 701px) { .app-chips, .app-tabs { display: none; } body { padding-bottom: 0; } }
-@media (max-width: 700px) { .cb-menu-toggle { display: none !important; } }
-@media (max-width: 700px) { .cb-search-toggle { display: none !important; } }
 /* Lista compacta, como en el demo */
 .cb-post-list { display: block; width: min(100% - 32px, 42rem); margin-inline: auto; background: var(--bg-card); border-radius: 16px; overflow: hidden; }
 .cb-post-list .cb-post { display: grid; grid-template-columns: minmax(0, 1fr) 76px; grid-template-rows: auto auto; align-content: start; column-gap: 12px; margin: 0; padding: 14px; border-radius: 0; box-shadow: none; border-bottom: 1px solid var(--borde); text-align: left; }
@@ -838,10 +829,90 @@ body { background: var(--bg); padding-bottom: calc(64px + env(safe-area-inset-bo
 .cb-post-list .cb-post-meta { grid-column: 1; grid-row: 2; margin: 6px 0 0; padding: 0; font-size: .8rem; }
 .cb-post-list .cb-post-meta span:last-child:not(.cat), .cb-post-list .cb-post-meta svg, .cb-post-list .cb-post-excerpt, .cb-post-list .cb-readmore { display: none; }
 /* Secciones fijas y página Acerca */
-.app-chips { padding-top: 4px; }
-.app-about { width: min(100% - 32px, 42rem); margin: 20px auto 32px; }
-.app-about h1 { font-size: 1.4rem; margin: 0 0 12px; }
-.app-about ul { list-style: none; margin: 0 0 8px; padding: 0; background: var(--bg-card); border-radius: 16px; overflow: hidden; }
-.app-about li + li { border-top: 1px solid var(--borde); }
-.app-about a { display: block; padding: 16px; font: 700 1.05rem var(--fuente-titulo); color: var(--texto); text-decoration: none; }
-.app-about p { font-size: .85rem; color: var(--texto-mudo); }
+
+/* ---------- 13. Diseño v3: blog editorial ----------
+   Sustituye la paleta, las fuentes y las listas de las secciones 1 a 12.
+   Los .app-* ya no existen (se quitó la barra inferior y los chips). */
+:root {
+  --rojo: #c2411a; --rojo-hover: #a63414;
+  --bg: #f5f5f2; --bg-alt: #ecebe6; --bg-card: #ffffff;
+  --texto: #171916; --texto-suave: #3d413a; --texto-mudo: #5d6159; --borde: #e2e4df;
+  --masthead-bg: #323b34;
+  --fuente-titulo: 'Manrope', system-ui, sans-serif; --fuente-texto: 'Manrope', system-ui, sans-serif;
+  --serif: 'Newsreader', Georgia, serif; --peso-titulo: 800;
+}
+html[data-theme="dark"] {
+  --rojo: #ff7950; --rojo-hover: #ff9470;
+  --bg: #151714; --bg-alt: #1d201c; --bg-card: #1d201c;
+  --texto: #f0f0e9; --texto-suave: #cfd0c7; --texto-mudo: #a3a69d; --borde: #343831; --masthead-bg: #1d201c;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    --rojo: #ff7950; --rojo-hover: #ff9470;
+    --bg: #151714; --bg-alt: #1d201c; --bg-card: #1d201c;
+    --texto: #f0f0e9; --texto-suave: #cfd0c7; --texto-mudo: #a3a69d; --borde: #343831; --masthead-bg: #1d201c;
+  }
+}
+body { font-size: 1.0625rem; }
+h1, h2, h3 { letter-spacing: -.04em; }
+.cb-brand { font-weight: 800; letter-spacing: -.04em; }
+
+/* Portada */
+.v3-home { padding-top: 0; }
+.v3-hero { display: grid; grid-template-columns: 1.25fr .75fr; gap: 3rem; align-items: end; padding: 3.5rem 0 2.5rem; }
+.v3-hero h1 { font-size: clamp(2.9rem, 7vw, 5.5rem); line-height: .99; letter-spacing: -.075em; max-width: 50rem; }
+.v3-hero em { font-family: var(--serif); font-weight: 400; letter-spacing: -.055em; }
+.v3-note { border-left: 2px solid var(--rojo); padding: .25rem 0 .25rem 1.4rem; max-width: 20rem; }
+.v3-note b { font-size: .9rem; }
+.v3-note p { margin-top: .6rem; font-size: .9rem; line-height: 1.75; color: var(--texto-mudo); font-weight: 400; }
+.v3-feature { display: block; position: relative; min-height: min(70vw, 30rem); overflow: hidden; border-radius: .5rem; background: var(--masthead-bg); color: #fff; isolation: isolate; margin-bottom: 3rem; }
+.v3-feature img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: none; transition: transform .7s; }
+.v3-feature:hover img { transform: scale(1.03); }
+.v3-feature::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(17,17,17,.88), rgba(17,17,17,.5) 42%, transparent 80%); }
+.v3-feature-body { position: absolute; z-index: 1; inset: auto 2rem 2rem; }
+.v3-tag { font-size: .8125rem; font-weight: 700; color: #ffb49c; }
+.v3-feature h2 { font-size: clamp(1.75rem, 4vw, 3rem); line-height: 1.04; margin: .6rem 0; max-width: 44rem; color: #fff; }
+.v3-feature p { max-width: 36rem; color: #e8e8e2; font-size: .95rem; line-height: 1.6; font-weight: 400; }
+.v3-by { display: block; margin-top: 1rem; font-size: .8125rem; color: #d6d8d1; }
+.v3-sec { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; border-top: 1px solid var(--texto); padding: 1rem 0; margin-bottom: 1rem; }
+.v3-sec h2 { font-size: 1.25rem; }
+.v3-search input { border: 0; border-bottom: 1px solid var(--borde); background: transparent; padding: .4rem 0; width: 12rem; font-size: .9rem; outline: 0; }
+.v3-search input:focus { border-color: var(--rojo); }
+.v3-chips { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; margin-bottom: 1.75rem; }
+.v3-chips a { flex: none; padding: .5rem .95rem; border: 1px solid var(--borde); border-radius: 2rem; font-size: .8125rem; font-weight: 700; color: var(--texto-mudo); }
+.v3-chips a:hover, .v3-chips a[aria-current] { background: var(--texto); border-color: var(--texto); color: var(--bg); }
+
+/* Listas de publicaciones: portada, secciones, etiquetas y búsqueda */
+.cb-post-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.25rem 1.25rem; width: 100%; max-width: none; margin: 0; background: none; border-radius: 0; overflow: visible; }
+.cb-post-list .cb-post { display: block; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.cb-post-list .cb-post-image { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; margin: 0 0 1rem; border-radius: .25rem; }
+.cb-post-list .cb-post h2 { font-size: 1.3rem; line-height: 1.17; margin: .4rem 0 .6rem; }
+.cb-post-list .cb-post-meta { margin: 0; font-size: .8125rem; color: var(--texto-mudo); }
+.cb-post-list .cb-post-meta svg { display: none; }
+.cb-post-list .cb-post-meta span:last-child:not(.cat) { display: inline-flex; }
+.cb-post-list .cb-post-meta .cat { order: -1; color: var(--rojo); font-weight: 700; }
+.cb-post-list .cb-post-excerpt { margin: 0; padding: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font-size: .9rem; line-height: 1.7; color: var(--texto-mudo); font-weight: 400; }
+.cb-post-list .cb-readmore { display: none; }
+@media (max-width: 900px) { .cb-post-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } .v3-hero { grid-template-columns: 1fr; gap: 1.5rem; } }
+@media (max-width: 560px) { .cb-post-list { grid-template-columns: 1fr; } .v3-feature-body { inset: auto 1.25rem 1.25rem; } }
+
+/* ---------- 14. Publicación (v3) ----------
+   Cabecera clara en vez de la banda oscura, foto ancha y columna de lectura con letra serif. */
+.cb-post-page { --w: min(100% - 2rem, 43.75rem); padding-bottom: 4rem; }
+.cb-post-page .cb-article { background: none; border-radius: 0; max-width: none; margin: 0; padding: 0; }
+.cb-article-header { width: min(100% - 2rem, 53rem); margin: 0 auto; padding: 3rem 0 2rem; background: none; color: var(--texto); }
+.cb-article-header h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.02; letter-spacing: -.07em; color: var(--texto); }
+.cb-article-lead { max-width: 45rem; margin-top: 1.1rem; font: 400 clamp(1.2rem, 2.6vw, 1.5rem)/1.4 var(--serif); letter-spacing: 0; color: var(--texto-mudo); }
+.cb-article-header .meta { margin-top: 1.5rem; font-size: .8125rem; font-weight: 500; font-style: normal; color: var(--texto-mudo); }
+.cb-article-header .meta a { color: var(--rojo); font-weight: 700; text-decoration: none; }
+.cb-article-header .meta svg { display: none; }
+.cb-article-image { width: min(100% - 2rem, 75rem); margin: 0 auto 3rem; }
+.cb-article-image img { border-radius: .5rem; max-height: 570px; aspect-ratio: 16 / 9; object-fit: cover; }
+.cb-article-body { width: var(--w); font: 400 1.1875rem/1.85 var(--serif); letter-spacing: 0; }
+.cb-article-body p { margin: 0 0 1.5rem; }
+.cb-article-body h2 { margin: 2.6rem 0 1rem; font-size: 1.7rem; letter-spacing: -.05em; }
+.cb-article-body h3 { margin: 2.2rem 0 .8rem; font-size: 1.35rem; letter-spacing: -.04em; }
+.cb-article-body blockquote { margin: 2.2rem 0; padding: .3rem 0 .3rem 1.4rem; border-left: 3px solid var(--rojo); font: italic 1.5rem/1.45 var(--serif); color: var(--texto-mudo); }
+.cb-article-body img { border-radius: .25rem !important; }
+.cb-sources h2, .cb-tags-label, .cb-share-label { font-size: .875rem; letter-spacing: 0; text-transform: none; }
+.cb-related h2 { font-size: 1.4rem; }
