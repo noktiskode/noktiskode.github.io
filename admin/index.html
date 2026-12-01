@@ -106,6 +106,7 @@ sitemap: false
     .btn-icon svg{width:20px;height:20px;pointer-events:none}
     .btn-hide.on{background:var(--orange-soft);border-color:var(--orange);color:var(--orange-dark)}
     .post-item.is-hidden .post-title{opacity:.55}
+    .badge-sched{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--soft);border:1px solid var(--field-line);color:var(--ink);vertical-align:1px}
     .badge-hidden{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--orange-soft);color:var(--orange-dark);vertical-align:1px}
     .post-item input.sel,.bulk-bar input{width:22px;height:22px;padding:0;accent-color:var(--orange);cursor:pointer;flex:none}
 
@@ -200,6 +201,7 @@ sitemap: false
             <div>
               <label for="published-at">Fecha y hora *</label>
               <input id="published-at" type="datetime-local" required>
+              <p class="help">Si elegís una fecha y hora futuras, la publicación sale sola en ese momento (puede tardar un par de minutos en verse).</p>
             </div>
 
             <div>
@@ -266,11 +268,18 @@ sitemap: false
                 <input type="file" id="body-image-file" accept="image/*" style="flex:1">
                 <button type="button" id="body-image-upload-btn" class="btn btn-secondary">Insertar imagen aquí</button>
               </div>
+              <input id="body-image-alt" maxlength="150" autocomplete="off" style="margin-bottom:8px" placeholder="Descripción de la imagen (opcional): ayuda a lectores de pantalla y a Google">
               <textarea id="body" spellcheck="false" autocorrect="off" autocapitalize="off" data-gramm="false" required placeholder="Escribí aquí la publicación en Markdown..."></textarea>
               <p class="help" id="body-image-status">Se admite Markdown y HTML básico. La imagen se inserta donde esté el cursor.</p>
               <div id="body-images" class="body-images"></div>
               <p class="help" id="bi-pending" style="display:none"></p>
               <input type="file" id="body-replace-file" accept="image/*" style="display:none">
+            </div>
+
+            <div class="full">
+              <label for="sources">Fuentes (opcional)</label>
+              <textarea id="sources" spellcheck="false" autocorrect="off" autocapitalize="off" data-gramm="false" style="min-height:90px" placeholder="Guatecompras, NOG 26432951 | https://www.guatecompras.gt/&#10;SEGEPLAN, Ranking de la Gestión Municipal 2025"></textarea>
+              <p class="help">Una por línea, como <b>Texto | https://enlace</b>. Puede ir solo el texto o solo el enlace. Máximo 10. Se muestran al final de la publicación.</p>
             </div>
 
             <div class="full">
@@ -480,13 +489,15 @@ sitemap: false
       const ta = $('body');
       const start = ta.selectionStart ?? ta.value.length;
       const end = ta.selectionEnd ?? ta.value.length;
-      const snippet = '\n\n![](' + url + ')\n\n';
+      const alt = $('body-image-alt').value.replace(/[\[\]*_\r\n]+/g,' ').replace(/\s+/g,' ').trim();
+      const snippet = '\n\n![' + alt + '](' + url + ')\n\n';
       ta.value = ta.value.slice(0,start) + snippet + ta.value.slice(end);
       const newPos = start + snippet.length;
       ta.focus(); ta.setSelectionRange(newPos, newPos);
       renderBodyImages();
       status.textContent = 'Imagen insertada en el contenido.';
       $('body-image-file').value = '';
+      $('body-image-alt').value = '';
     }catch(err){
       console.error(err);
       status.textContent = 'No se pudo subir: ' + (err.message || 'Error desconocido');
@@ -715,6 +726,7 @@ sitemap: false
 
     $('video').value = data.video_url || '';
     $('tags').value = (data.tags||[]).join(', ');
+    $('sources').value = sourcesToText(data.sources);
     $('body').value = data.body || '';
     renderBodyImages();
     $('featured').checked = !!data.featured;
@@ -745,6 +757,7 @@ sitemap: false
         image_url:$('image').value.trim() || null,
         video_url:$('video').value.trim() || null,
         tags,
+        sources:parseSources($('sources').value),
         featured:$('featured').checked,
         published:isEditing ? editingPublished : true,
         published_at:new Date($('published-at').value).toISOString()
@@ -840,7 +853,7 @@ sitemap: false
       const slug = escapeHtml(p.slug);
       return '<div class="post-item'+(hid?' is-hidden':'')+'">'
         +'<input type="checkbox" class="sel" data-slug="'+slug+'" aria-label="Seleccionar publicación">'
-        +'<div><div class="post-title">'+escapeHtml(p.title)+'</div><div class="post-meta">'+escapeHtml(p.category||'')+' · '+d+(hid?'<span class="badge-hidden">Oculto</span>':'')+'</div></div>'
+        +'<div><div class="post-title">'+escapeHtml(p.title)+'</div><div class="post-meta">'+escapeHtml(p.category||'')+' · '+d+(hid?'<span class="badge-hidden">Oculto</span>':(new Date(p.published_at)>new Date()?'<span class="badge-sched">Programado</span>':''))+'</div></div>'
         +'<div class="post-btns">'
         +'<a class="btn btn-secondary btn-icon" href="/'+encodeURIComponent(p.slug)+'/" target="_blank" title="Ver" aria-label="Ver">'+ICON.eye+'</a>'
         +'<button type="button" class="btn btn-secondary btn-icon" data-act="edit" data-slug="'+slug+'" title="Editar" aria-label="Editar">'+ICON.pencil+'</button>'
@@ -988,6 +1001,17 @@ sitemap: false
   /* ---------- Sugerencias de SEO con IA (Cloudflare Function /api/sugerir-seo) ---------- */
   let seoResult = null;
 
+  function parseSources(txt){
+    return String(txt||'').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{
+      const m=l.match(/^(.*?)\s*\|\s*(https?:\/\/\S+)$/i);
+      if(m) return {t:m[1].trim(),u:m[2]};
+      if(/^https?:\/\/\S+$/i.test(l)) return {t:'',u:l};
+      return {t:l,u:''};
+    });
+  }
+  function sourcesToText(arr){
+    return (arr||[]).map(f=>f.u?(f.t&&f.t!==f.u?f.t+' | '+f.u:f.u):f.t).join('\n');
+  }
   function currentTags(){ return $('tags').value.split(',').map(x=>x.trim()).filter(Boolean); }
   function hasTag(list, t){ const k=slugify(t); return list.some(x=>slugify(x)===k); }
   function syncChips(){
