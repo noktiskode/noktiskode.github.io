@@ -148,6 +148,45 @@ const nuevo = { title: 'Prueba: "comillas" & ñandú', slug: 'Prueba Ñandú Nú
   const n = DB._raw.prepare("SELECT COUNT(*) n FROM posts WHERE slug LIKE 'con-imagen-%'").get().n;
   ok(n === 0, 'los posts quedaron eliminados');
 }
+// Fuentes de cada publicación
+{
+  const pub = await imp('[slug].js');
+  const nextTest = async () => new Response('NEXT', { status: 404 });
+  const verPost = async (slug) => { const r = await pub.onRequestGet({ params: { slug }, env, request: new Request(H + '/' + slug + '/'), next: nextTest }); return { status: r.status, html: await r.text() }; };
+  const base = { title: 'Prueba de fuentes', slug: 'prueba-de-fuentes', body: 'Texto de prueba con datos.', category: 'barberena', published_at: new Date(Date.now() - 60000).toISOString(), tags: [] };
+  const crear = (extra) => lista.onRequestPost({ request: mk('POST', '/api/admin/posts', { body: { ...base, ...extra }, cookie }), env });
+  const leer = async (slug) => (await (await uno.onRequestGet({ request: mk('GET', '/api/admin/posts/' + slug, { cookie }), env, params: { slug } })).json()).post;
+
+  const r = await crear({ sources: [{ t: 'Guatecompras, NOG 26432951', u: 'https://www.guatecompras.gt/' }, { t: 'Acta municipal', u: '' }, { t: '', u: 'https://www.segeplan.gob.gt/informe' }] });
+  ok(r.status === 201, 'crear post con fuentes → 201');
+  const adm = await leer('prueba-de-fuentes');
+  ok(adm.sources.length === 3 && adm.sources[0].u === 'https://www.guatecompras.gt/', 'el panel recibe las fuentes al editar');
+  ok(adm.sources[2].t === 'segeplan.gob.gt', 'una fuente solo con enlace usa el dominio como texto');
+  const { status, html } = await verPost('prueba-de-fuentes');
+  ok(status === 200 && html.includes('class="cb-sources"') && html.includes('Guatecompras, NOG 26432951'), 'la página muestra la caja de Fuentes');
+  ok(html.includes('rel="noopener noreferrer"') && html.includes('<li>Acta municipal</li>'), 'enlaces seguros y fuente sin enlace como texto');
+  ok(html.includes('"citation"') && html.includes('"@type":"CreativeWork"'), 'los datos estructurados incluyen citation');
+
+  ok((await crear({ slug: 'otra-prueba', sources: [{ t: 'x', u: 'javascript:alert(1)' }] })).status === 400, 'un enlace javascript: se rechaza');
+  ok((await crear({ slug: 'otra-prueba', sources: Array.from({ length: 11 }, (_, i) => ({ t: 'f' + i, u: '' })) })).status === 400, 'más de 10 fuentes se rechaza');
+
+  const put = (extra) => uno.onRequestPut({ request: mk('PUT', '/api/admin/posts/prueba-de-fuentes', { body: { ...base, ...extra }, cookie }), env, params: { slug: 'prueba-de-fuentes' } });
+  ok((await put({ sources: [] })).status === 200, 'editar y dejar sin fuentes → 200');
+  ok(!(await verPost('prueba-de-fuentes')).html.includes('cb-sources"'), 'sin fuentes no aparece la caja ni el JSON-LD citation');
+
+  // Despliegue antes de la migración: la columna "sources" todavía no existe
+  DB._raw.exec('ALTER TABLE posts DROP COLUMN sources');
+  ok((await verPost('prueba-de-fuentes')).status === 200, 'sin la columna, el post se sigue viendo');
+  ok((await leer('prueba-de-fuentes')).sources.length === 0, 'sin la columna, el panel abre el post');
+  ok((await put({ title: 'Prueba de fuentes (editada)' })).status === 200, 'sin la columna, se puede guardar un post sin fuentes');
+  const rf = await put({ sources: [{ t: 'a', u: '' }] });
+  ok(rf.status === 400 && /migracion-fuentes/.test((await rf.json()).error), 'sin la columna, guardar con fuentes da un aviso claro');
+  DB._raw.exec("ALTER TABLE posts ADD COLUMN sources TEXT NOT NULL DEFAULT '[]'");
+  ok((await put({ sources: [{ t: 'ya migrada', u: '' }] })).status === 200, 'tras la migración se guardan fuentes');
+
+  const del = await uno.onRequestDelete({ request: mk('DELETE', '/api/admin/posts/prueba-de-fuentes', { cookie }), env, params: { slug: 'prueba-de-fuentes' } });
+  ok(del.status === 200, 'se borra el post de prueba');
+}
 // Salir
 {
   const r = await logout.onRequestPost({ request: mk('POST', '/api/admin/logout', { cookie }), env });
