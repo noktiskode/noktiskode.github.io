@@ -18,6 +18,8 @@ const STATIC_PATHS = [
   '/que-publicamos/',
   '/como-participar/',
   '/manifiesto/',
+  '/correcciones/',
+  '/privacidad/',
 ];
 
 function xmlEscape(str) {
@@ -52,7 +54,8 @@ export async function onRequestGet(context) {
   const entries = [];
   for (const path of STATIC_PATHS) {
     // Portada y secciones cambian cuando se publica algo nuevo
-    const dynamic = path !== '/que-publicamos/' && path !== '/como-participar/' && path !== '/manifiesto/';
+    const estaticas = ['/que-publicamos/', '/como-participar/', '/manifiesto/', '/correcciones/', '/privacidad/'];
+    const dynamic = !estaticas.includes(path);
     entries.push(urlEntry(path, dynamic ? newest : null));
   }
   for (const p of posts) {

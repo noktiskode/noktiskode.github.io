@@ -6,7 +6,9 @@
 // Jekyll (context.next()) — así las páginas que no son posts (categorías,
 // historia, manifiesto...) siguen funcionando sin cambios.
 
-import { SITE_URL, escapeHtml, slugify, tagUrl, headerHtml, footerHtml } from './_shared.js';
+import { SITE_URL, escapeHtml, slugify, tagUrl } from './_shared.js';
+import { headerHtml } from './_header.js';
+import { footerHtml } from './_footer.js';
 import { postPorSlug, relacionados } from './_db.js';
 
 const ICON_CAL = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
@@ -36,6 +38,50 @@ export async function onRequestGet(context) {
   });
 }
 
+// ---------- Seguridad del contenido ----------
+// Solo el editor escribe posts, pero el texto igual se trata como no confiable: un enlace
+// "javascript:" o un atributo onclick en un post no debe poder ejecutarse en el navegador de nadie.
+
+// Enlaces e imágenes: lista blanca de esquemas (mejor que una lista negra, porque el navegador
+// ignora tabuladores y saltos de línea dentro de una URL y así se disfrazan los ataques).
+// La URL llega ya escapada con escapeHtml. Devuelve '' si no es segura.
+function urlSegura(url, esImagen) {
+  const t = String(url || '').trim();
+  if (/^https?:\/\//i.test(t)) return t;
+  if (/^\/(?!\/)/.test(t)) return t; // ruta del propio sitio
+  if (!esImagen && (t.startsWith('#') || /^mailto:/i.test(t))) return t;
+  return '';
+}
+
+function decodificarEntidades(v) {
+  return v
+    .replace(/&#x([0-9a-f]+);?/gi, (m, h) => String.fromCharCode(parseInt(h, 16)))
+    .replace(/&#(\d+);?/g, (m, d) => String.fromCharCode(Number(d)))
+    .replace(/&colon;/gi, ':').replace(/&(tab|newline);/gi, '');
+}
+
+// HTML escrito a mano (figure/div/img): se quitan scripts, atributos on*="..." y URLs
+// javascript:/vbscript:/data:text/html. Se agrega carga diferida a las imágenes.
+function sanearHtmlCrudo(html) {
+  let h = html
+    .replace(/<script\b[\s\S]*?<\/script\s*>/gi, '')
+    .replace(/<\/?script\b[^>]*>/gi, '');
+  h = h.replace(/<[a-z][^>]*>/gi, (etiqueta) => {
+    let t = etiqueta;
+    for (let i = 0; i < 6 && /[\s/]on[a-z]+\s*=/i.test(t); i++) {
+      t = t.replace(/[\s/]on[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, ' ');
+    }
+    return t.replace(/([\s/](?:href|src|xlink:href|action|formaction|poster|srcset)\s*=\s*)(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi,
+      (m, pre, a, b, c) => {
+        const limpio = decodificarEntidades(a ?? b ?? c ?? '').replace(/[\u0000-\u0020\u007f-\u009f]+/g, '').toLowerCase();
+        return /^(javascript|vbscript|data:text\/html)/.test(limpio) ? `${pre}"#"` : m;
+      });
+  });
+  return h
+    .replace(/<img\b(?![^>]*\sloading\s*=)/gi, '<img loading="lazy"')
+    .replace(/<img\b(?![^>]*\sdecoding\s*=)/gi, '<img decoding="async"');
+}
+
 function markdownToHtml(md) {
   if (!md) return '';
   // Separa el cuerpo en bloques de HTML crudo (figure/div/img sueltos, que
@@ -52,7 +98,7 @@ function markdownToHtml(md) {
   if (lastIndex < md.length) parts.push({ type: 'text', content: md.slice(lastIndex) });
 
   return parts
-    .map((part) => (part.type === 'html' ? part.content.trim() : textBlockToHtml(part.content)))
+    .map((part) => (part.type === 'html' ? sanearHtmlCrudo(part.content.trim()) : textBlockToHtml(part.content)))
     .filter(Boolean)
     .join('\n');
 }
@@ -61,16 +107,26 @@ function textBlockToHtml(text) {
   const blocks = text.trim().split(/\n\s*\n/).filter((b) => b.trim());
   return blocks
     .map((block) => {
-      let html = escapeHtml(block.trim());
+      // Las etiquetas de imágenes y enlaces se guardan aparte mientras se aplican negritas y
+      // cursivas, para que un * o un _ dentro de una URL o de un alt no rompa el HTML.
+      const piezas = [];
+      const guardar = (pieza) => { piezas.push(pieza); return `\u0000${piezas.length - 1}\u0000`; };
+      let html = escapeHtml(block.replace(/\u0000/g, '').trim());
       // Imagen markdown: ![alt](url)
-      html = html.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (m, alt, url) =>
-        `<img src="${url}" alt="${alt}" style="max-width:100%;border-radius:8px;">`);
-      // Enlace markdown: [texto](url)
-      html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, t, url) =>
-        `<a href="${url}" target="_blank" rel="noopener">${t}</a>`);
+      html = html.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (m, alt, url) => {
+        const u = urlSegura(url, true);
+        if (!u) return '';
+        return guardar(`<img src="${u}" alt="${alt.replace(/[*_]/g, '')}" loading="lazy" decoding="async" style="max-width:100%;border-radius:8px;">`);
+      });
+      // Enlace markdown: [texto](url). Si la URL no es segura queda solo el texto.
+      html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, t, url) => {
+        const u = urlSegura(url, false);
+        return u ? guardar(`<a href="${u}" target="_blank" rel="noopener">`) + t + guardar('</a>') : t;
+      });
       html = html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
       html = html.replace(/\*(.+?)\*/g, '<em>$1</em>');
       html = html.replace(/\n/g, '<br>');
+      html = html.replace(/\u0000(\d+)\u0000/g, (m, i) => piezas[Number(i)]);
       return `<p>${html}</p>`;
     })
     .join('\n');
@@ -93,6 +149,15 @@ function videoEmbed(url) {
   return '';
 }
 
+// Fuentes: solo enlaces http/https; las que no traen enlace se muestran como texto.
+function fuentesLimpias(lista) {
+  return (Array.isArray(lista) ? lista : []).map((f) => {
+    const t = String((f && f.t) || '').trim();
+    const u = String((f && f.u) || '').trim();
+    return { t, u: /^https?:\/\/\S+$/i.test(u) ? u : '' };
+  }).filter((f) => f.t || f.u).slice(0, 10);
+}
+
 function renderPost(post, slug, related) {
   const title = escapeHtml(post.title);
   const desc = escapeHtml((post.excerpt || '').slice(0, 155));
@@ -107,6 +172,15 @@ function renderPost(post, slug, related) {
   const words = (post.body || '').split(/\s+/).filter(Boolean).length;
   const minutes = Math.floor(words / 200) + 1;
   const robotsTag = post.noindex ? '<meta name="robots" content="noindex, follow">' : '';
+
+  const fuentes = fuentesLimpias(post.sources);
+  const fuentesHtml = fuentes.length
+    ? `<aside class="cb-sources" aria-labelledby="cb-sources-title"><h2 id="cb-sources-title">Fuentes</h2><ul>
+${fuentes.map((f) => f.u
+    ? `      <li><a href="${escapeHtml(f.u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(f.t || f.u)}</a></li>`
+    : `      <li>${escapeHtml(f.t)}</li>`).join('\n')}
+    </ul></aside>`
+    : '';
 
   const tagsHtml = (post.tags && post.tags.length)
     ? `<div class="cb-tags"><p class="cb-tags-label">Etiquetas</p>${post.tags.map((t) => `<a class="cb-tag" href="${tagUrl(t)}">${escapeHtml(t)}</a>`).join('')}</div>`
@@ -131,6 +205,7 @@ ${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.sl
     articleSection: categoryLabel,
     keywords: (post.tags || []).join(', '),
     wordCount: words,
+    ...(fuentes.length ? { citation: fuentes.map((f) => (f.u ? { '@type': 'CreativeWork', name: f.t || f.u, url: f.u } : f.t)) } : {}),
     author: { '@type': 'Organization', name: 'Barberena Mi Municipio', url: SITE_URL },
     publisher: {
       '@type': 'Organization',
@@ -144,7 +219,7 @@ ${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.sl
 
   const mediaHtml = post.video_url
     ? `<div class="cb-article-image">${videoEmbed(post.video_url)}</div>`
-    : (post.image_url ? `<figure class="cb-article-image"><img src="${image}" alt="${title}"></figure>` : '');
+    : (post.image_url ? `<figure class="cb-article-image"><img src="${image}" alt="${title}" fetchpriority="high" decoding="async"></figure>` : '');
 
   return `<!DOCTYPE html>
 <html lang="es">
@@ -174,6 +249,7 @@ ${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.sl
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;600;700;800;900&family=Roboto:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;600;700;800;900&family=Roboto:wght@300;400;500;600&display=swap"></noscript>
+  <link rel="alternate" type="application/rss+xml" title="Barberena Mi Municipio" href="/feed.xml">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -193,6 +269,7 @@ ${headerHtml()}
     </header>
     ${mediaHtml}
     <div class="cb-article-body">${bodyHtml}</div>
+    ${fuentesHtml}
     <div class="cb-share" data-share data-url="${escapeHtml(canonical)}" data-title="${title}">
       <span class="cb-share-label">Compartir:</span>
       <button type="button" class="cb-share-native" data-share-native hidden aria-label="Compartir publicación">
