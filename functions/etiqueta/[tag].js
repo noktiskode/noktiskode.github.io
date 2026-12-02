@@ -11,10 +11,7 @@ import { SITE_URL, escapeHtml, slugify } from '../_shared.js';
 import { headerHtml } from '../_header.js';
 import { footerHtml } from '../_footer.js';
 import { conEtiquetas } from '../_db.js';
-
-const CATEGORY_LABELS = { opiniones: 'Opiniones', barberena: 'Barberena', historias: 'Historias', 'santa-rosa': 'Santa Rosa' };
-
-const ICON_CAL = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+import { postCardHtml } from '../_cards.js';
 
 export async function onRequestGet({ params, next, env }) {
   const tagSlug = slugify(params.tag || '');
@@ -41,23 +38,6 @@ export async function onRequestGet({ params, next, env }) {
       'cache-control': 'public, max-age=300'
     }
   });
-}
-
-function cardHtml(p) {
-  const href = `/${encodeURIComponent(p.slug)}/`;
-  const fecha = new Date(p.published_at).toLocaleDateString('es-GT', { day: '2-digit', month: '2-digit', year: 'numeric' });
-  const cat = CATEGORY_LABELS[p.category] || '';
-  const title = escapeHtml(p.title);
-  const img = p.image_url
-    ? `<a class="cb-post-image" href="${href}" tabindex="-1" aria-hidden="true"><img class="cb-media-bg" src="${escapeHtml(p.image_url)}" alt="" loading="lazy"></a>`
-    : '';
-  return `<article class="cb-post">
-      ${img}
-      <p class="cb-post-meta">${cat ? `<span class="cat">${escapeHtml(cat)}</span>` : ''}<span>${ICON_CAL}${fecha}</span></p>
-      <h2><a href="${href}">${title}</a></h2>
-      ${p.excerpt ? `<p class="cb-post-excerpt">${escapeHtml(p.excerpt)}</p>` : ''}
-      <a class="cb-readmore" href="${href}" aria-label="Leer: ${title}">Leer más &rsaquo;</a>
-    </article>`;
 }
 
 function renderTag(nombre, tagSlug, posts) {
@@ -98,8 +78,8 @@ function renderTag(nombre, tagSlug, posts) {
   <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;600;700;800;900&family=Roboto:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;600;700;800;900&family=Roboto:wght@300;400;500;600&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"></noscript>
   <link rel="alternate" type="application/rss+xml" title="Barberena Mi Municipio" href="/feed.xml">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
@@ -114,11 +94,12 @@ ${headerHtml()}
 <main class="cb-page cb-tag-page">
   <div class="cb-container">
     <header class="category-masthead">
+      <div class="eyebrow mono"><i class="dot"></i> Etiqueta</div>
       <h1>${escapeHtml(nombre)}</h1>
-      <span class="category-intro">Etiqueta &middot; ${conteo}</span>
+      <p class="category-intro">${conteo}</p>
     </header>
     <div class="cb-post-list">
-    ${posts.map(cardHtml).join('\n    ')}
+    ${posts.map(postCardHtml).join('\n    ')}
     </div>
   </div>
 </main>
