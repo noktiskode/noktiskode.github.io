@@ -7,26 +7,42 @@ description: "Blog personal sobre Barberena y El Cerinal. Opiniones, historias, 
 {% assign featured_post = site.posts | where: "featured", true | first %}
 {% unless featured_post %}{% assign featured_post = site.posts.first %}{% endunless %}
 
-{% if featured_post %}
-<section class="cb-hero" style="--cb-hero-image:url('{{ featured_post.image | default: '/images/portada.webp' | relative_url }}')">
-  <div class="cb-container">
-    
-    {% assign mes_num = featured_post.date | date: "%-m" | minus: 1 %}
-<p class="cb-hero-kicker">{{ featured_post.date | date: "%-d" }} de {{ site.meses[mes_num] | downcase }} de {{ featured_post.date | date: "%Y" }}</p>
-    
-    <h1>{{ featured_post.title }}</h1>
-    <p>{{ featured_post.excerpt | default: site.description | strip_html | truncatewords: 35 }}</p>
-    <a class="cb-readmore" style="display:inline-block;margin-top:18px;color:#fff" href="{{ featured_post.url | relative_url }}">Leer publicación →</a>
-  </div>
-</section>
-{% endif %}
-
 <main class="cb-page">
   <div class="cb-container">
-    <header class="cb-page-header">
-      <h1>Las últimas</h1>
-      <p>De tishudos para tishudos. Historias, opiniones y cosas que vale la pena comentar sobre Barberena.</p>
-    </header>
+    <section class="hero">
+      <div>
+        <div class="eyebrow mono"><i class="dot"></i> Un espacio para mirar de cerca</div>
+        <h1>Lo que pasa.<br>Lo que pensamos.<br><em>Lo que importa.</em></h1>
+      </div>
+      <aside class="hero-note"><b>Esto no es un noticiero.</b><p>Un blog independiente para compartir opiniones, acontecimientos, historias y esas cosas de Barberena que vale la pena comentar.</p></aside>
+    </section>
+
+    {% if featured_post %}
+    <div class="sectionline"><h2>Para empezar</h2><span>01 — Destacados</span></div>
+    <section class="feature-layout feature-layout--single">
+      <a class="feature" href="{{ featured_post.url | relative_url }}">
+        <img src="{{ featured_post.image | default: '/images/portada.webp' | relative_url }}" alt="" fetchpriority="high">
+        <div class="feature-content">
+          <span class="tag">● Publicación destacada</span>
+          <h2>{{ featured_post.title }}</h2>
+          <p>{{ featured_post.excerpt | default: site.description | strip_html | truncatewords: 35 }}</p>
+          <span class="byline">{{ featured_post.date | date: "%d %b %Y" }}</span>
+        </div>
+      </a>
+    </section>
+    {% endif %}
+
+    <div class="sectionline" id="publicaciones"><h2>En el blog</h2><span>02 — Publicaciones</span></div>
+    <div class="filterbar">
+      <nav class="filters" aria-label="Secciones">
+        <a class="filter" aria-current="page" href="/">Todas</a>
+        <a class="filter" href="/barberena/">Barberena</a>
+        <a class="filter" href="/santa-rosa/">Santa Rosa</a>
+        <a class="filter" href="/opiniones/">Opiniones</a>
+        <a class="filter" href="/historias/">Historias</a>
+      </nav>
+      <form class="searchbox" action="/buscar/" method="get" role="search"><input type="search" name="q" placeholder="Buscar en el blog…" aria-label="Buscar en el blog" autocomplete="off"></form>
+    </div>
 
     <div class="cb-post-list">
       {% for post in site.posts %}
@@ -37,23 +53,14 @@ description: "Blog personal sobre Barberena y El Cerinal. Opiniones, historias, 
       {% if site.posts.size == 0 %}<p class="cb-empty">Todavía no hay más publicaciones.</p>{% endif %}
     </div>
 
-<div class="cb-more-wrap">
-      <button type="button" class="cb-more" id="cbMore" hidden>Ver más publicaciones</button>
-    </div>
+    <section class="split-feature" id="acerca">
+      <div class="visual"><img src="/images/portada.webp" alt="" loading="lazy"></div>
+      <div>
+        <span class="tag">Acerca del blog</span>
+        <h2>Un espacio independiente. Una mirada local.</h2>
+        <p>Barberena Mi Municipio es un blog personal. No es un medio oficial ni habla en nombre de la Municipalidad o de ningún político. Aquí caben las opiniones, las historias y los mensajes que ayudan a poner temas sobre la mesa.</p>
+        <a class="readlink" href="/acerca/">Conocer el blog ↗</a>
+      </div>
+    </section>
   </div>
 </main>
-
-<script>
-(function () {
-  var step = 7, shown = step;
-  var items = [].slice.call(document.querySelectorAll('.cb-post-list .cb-post'));
-  var btn = document.getElementById('cbMore');
-  if (!btn) return;
-  function render() {
-    items.forEach(function (el, i) { el.hidden = i >= shown; });
-    btn.hidden = shown >= items.length;
-  }
-  btn.addEventListener('click', function () { shown += step; render(); });
-  render();
-})();
-</script>
