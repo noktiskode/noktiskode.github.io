@@ -48,6 +48,7 @@ export function headerHtml() {
     </div>
   </div>
 </header>
+<div class="cb-topline"><div class="cb-container"><span class="mono"><strong>Independiente</strong> · Blog personal</span><span class="mono">Barberena, Santa Rosa · Guatemala</span></div></div>
 <script>
 (function(){
   var b=document.querySelector('.cb-menu-toggle'),n=document.getElementById('mainNav');
@@ -68,6 +69,12 @@ export function headerHtml() {
     document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(!p.hidden)closeSearch();if(n&&n.classList.contains('is-open'))closeMenu();}});
     document.addEventListener('click',function(e){if(!p.hidden&&!p.contains(e.target)&&!s.contains(e.target))closeSearch();});
   }
+})();
+(function(){
+  var path=location.pathname.replace(/index\\.html$/,'');
+  var links=document.querySelectorAll('#mainNav a');
+  for(var k=0;k<links.length;k++){var h=links[k].getAttribute('href');
+    if(h==='/'?path==='/':path.indexOf(h)===0){links[k].classList.add('active');links[k].setAttribute('aria-current','page');}}
 })();
 (function(){
   var STORAGE_KEY='bmm-theme',btn=document.querySelector('.cb-theme-toggle');

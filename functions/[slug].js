@@ -11,8 +11,6 @@ import { headerHtml } from './_header.js';
 import { footerHtml } from './_footer.js';
 import { postPorSlug, relacionados } from './_db.js';
 
-const ICON_CAL = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
-const ICON_CLOCK = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const CATEGORY_LABELS = { opiniones: 'Opiniones', barberena: 'Barberena', historias: 'Historias', 'santa-rosa': 'Santa Rosa' };
 
 export async function onRequestGet(context) {
@@ -218,8 +216,8 @@ ${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.sl
   const jsonLdHtml = `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>`;
 
   const mediaHtml = post.video_url
-    ? `<div class="cb-article-image">${videoEmbed(post.video_url)}</div>`
-    : (post.image_url ? `<figure class="cb-article-image"><img src="${image}" alt="${title}" fetchpriority="high" decoding="async"></figure>` : '');
+    ? `<div class="cb-container article-video">${videoEmbed(post.video_url)}</div>`
+    : (post.image_url ? `<figure class="article-hero cb-article-image"><img src="${image}" alt="${title}" fetchpriority="high" decoding="async"></figure>` : '');
 
   return `<!DOCTYPE html>
 <html lang="es">
@@ -247,8 +245,8 @@ ${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.sl
   ${jsonLdHtml}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;600;700;800;900&family=Roboto:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;600;700;800;900&family=Roboto:wght@300;400;500;600&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"></noscript>
   <link rel="alternate" type="application/rss+xml" title="Barberena Mi Municipio" href="/feed.xml">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
@@ -261,42 +259,51 @@ ${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.sl
 <body>
 ${headerHtml()}
 <main class="cb-post-page">
-  <article class="cb-article">
-    <header class="cb-article-header">
-      <div class="meta"><a href="/${post.category}/">${categoryLabel}</a><span>${ICON_CAL}${fecha}</span><span>${ICON_CLOCK}${minutes} min de lectura</span></div>
-      <h1>${title}</h1>
-      ${post.excerpt ? `<p class="cb-article-lead">${escapeHtml(post.excerpt)}</p>` : ''}
-    </header>
-    ${mediaHtml}
-    <div class="cb-article-body">${bodyHtml}</div>
-    ${fuentesHtml}
-    <div class="cb-share" data-share data-url="${escapeHtml(canonical)}" data-title="${title}">
-      <span class="cb-share-label">Compartir:</span>
-      <button type="button" class="cb-share-native" data-share-native hidden aria-label="Compartir publicación">
-        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
-        <span>Compartir</span>
-      </button>
-      <div class="cb-share-fallback" data-share-fallback hidden aria-label="Opciones para compartir">
-        <a class="cb-share-btn cb-share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(canonical)}" target="_blank" rel="noopener" aria-label="Compartir en Facebook" title="Facebook">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-        </a>
-        <a class="cb-share-btn cb-share-x" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(canonical)}" target="_blank" rel="noopener" aria-label="Compartir en X" title="X">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        </a>
-        <a class="cb-share-btn cb-share-whatsapp" href="https://api.whatsapp.com/send?text=${encodeURIComponent(post.title)}%20${encodeURIComponent(canonical)}" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp" title="WhatsApp">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        </a>
-        <button type="button" class="cb-share-btn cb-share-copy" data-share-copy aria-label="Copiar enlace" title="Copiar enlace">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-        </button>
-      </div>
+  <section class="article-top">
+    <div class="cb-container">
+      <a class="back" href="/">← Volver al blog</a>
+      <header class="article-head${title.length > 70 ? ' is-long' : ''}">
+        <span class="tag"><a href="/${post.category}/">${categoryLabel}</a></span>
+        <h1>${title}</h1>
+        ${post.excerpt ? `<p class="article-deck">${escapeHtml(post.excerpt)}</p>` : ''}
+        <div class="article-meta"><span>${fecha}</span><span>·</span><span>${minutes} min de lectura</span><span>·</span><span>Barberena, Guatemala</span></div>
+      </header>
     </div>
-    ${tagsHtml}
-    <div class="cb-after"><strong>Barberena Mi Municipio</strong><br>Blog personal · Opiniones abiertas. Un espacio independiente para hablar de Barberena.</div>
-    ${relatedHtml}
-  </article>
+  </section>
+  ${mediaHtml}
+  <div class="cb-container article-body">
+    <aside class="article-tools">
+      <div class="cb-share" data-share data-url="${escapeHtml(canonical)}" data-title="${title}">
+        <span class="cb-share-label">Compartir:</span>
+        <button type="button" class="cb-share-native" data-share-native hidden aria-label="Compartir publicación">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+          <span>Compartir</span>
+        </button>
+        <div class="cb-share-fallback" data-share-fallback hidden aria-label="Opciones para compartir">
+          <a class="cb-share-btn cb-share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(canonical)}" target="_blank" rel="noopener" aria-label="Compartir en Facebook" title="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a class="cb-share-btn cb-share-x" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(canonical)}" target="_blank" rel="noopener" aria-label="Compartir en X" title="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a class="cb-share-btn cb-share-whatsapp" href="https://api.whatsapp.com/send?text=${encodeURIComponent(post.title)}%20${encodeURIComponent(canonical)}" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <button type="button" class="cb-share-btn cb-share-copy" data-share-copy aria-label="Copiar enlace" title="Copiar enlace">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+    <div class="article-col">
+      <article class="cb-article-body">${bodyHtml}</article>
+      ${fuentesHtml}
+      ${tagsHtml}
+      <div class="article-end">Fin de la publicación · Barberena Mi Municipio</div>
+      ${relatedHtml}
+    </div>
+  </div>
 </main>
-<div class="site-back"><a href="" data-site-back aria-label="Volver a la página anterior">← Volver</a></div>
 ${footerHtml()}
 <script src="/assets/js/site-ui.js" defer></script>
 </body>

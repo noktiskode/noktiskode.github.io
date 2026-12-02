@@ -12,18 +12,19 @@
 
 export function footerHtml({ anio = new Date().getFullYear() } = {}) {
   return `<footer class="cb-footer">
-  <div class="cb-container">
-    <a href="/" class="cb-footer-brand">
-      <img src="/images/bmm-black-logo.svg" alt="">
-      <span>Barberena Mi Municipio</span>
-    </a>
-    <p>Blog personal · Opiniones abiertas · Página independiente</p>
+  <div class="cb-container cb-foot">
+    <div>
+      <a href="/" class="cb-footer-brand">Barberena Mi Municipio</a>
+      <p>Blog personal · Opiniones abiertas · Barberena, Santa Rosa</p>
+    </div>
     <nav aria-label="Información legal">
+      <a href="/acerca/">Acerca</a>
+      <a href="/archivo/">Archivo</a>
       <a href="/correcciones/">Correcciones</a>
       <a href="/privacidad/">Privacidad</a>
       <a href="/feed.xml">RSS</a>
+      <small>© ${anio}</small>
     </nav>
-    <small>© ${anio} Barberena Mi Municipio</small>
   </div>
 </footer>`;
 }
