@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Muchos diputados saltan de un partido a otro, pero sus votos siempre dejan huella."
 tags: ["Inés Castillo", "Napo Rojas", "Ricardo Alarcón", "Congreso de Guatemala", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 Muchos diputados saltan de un partido a otro, pero sus votos siempre dejan huella.
 

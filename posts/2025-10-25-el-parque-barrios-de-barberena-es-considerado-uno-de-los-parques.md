@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El Parque Barrios de Barberena es considerado uno de los parques más antiguos de Santa Rosa, Guatemala. Acompáñanos en este recorrido especial para conocer un poco la historia y la belleza de este icónico lugar."
 tags: ["Parque Barrios", "Historia local", "Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 El Parque Barrios de Barberena es considerado uno de los parques más antiguos de Santa Rosa, Guatemala. Acompáñanos en este recorrido especial para conocer un poco la historia y la belleza de este icónico lugar.
 

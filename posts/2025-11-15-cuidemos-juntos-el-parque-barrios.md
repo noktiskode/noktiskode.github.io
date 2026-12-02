@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡Cuidemos juntos el Parque Barrios!"
 tags: ["Parque Barrios", "Seguridad", "Servicios municipales", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 ¡Cuidemos juntos el Parque Barrios!
 

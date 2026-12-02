@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Ayer martes 6 de octubre, Federico \"Lico\" Cruz publicó en Facebook un video en el que responde a declaraciones del alcalde de Barberena, José \"Pepe\" Rueda, hechas durante la celebración del Día del Niño."
 tags: ["Pepe Rueda", "PolÃ­tica local", "Mercado y comercio", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 Ayer martes 6 de octubre, Federico "Lico" Cruz publicó en Facebook un video en el que responde a declaraciones del alcalde de Barberena, José "Pepe" Rueda, hechas durante la celebración del Día del Niño.
 

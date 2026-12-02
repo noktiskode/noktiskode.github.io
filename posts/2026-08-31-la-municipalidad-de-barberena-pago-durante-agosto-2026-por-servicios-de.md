@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La Municipalidad de Barberena pagó durante agosto 2026 por servicios de divulgación a dos medios locales:"
 tags: ["Municipalidad de Barberena", "Transparencia", "FiscalizaciĂ³n ciudadana"]
+sources: []
+noindex: false
 ---
 La Municipalidad de Barberena pagó durante agosto 2026 por servicios de divulgación a dos medios locales:
 

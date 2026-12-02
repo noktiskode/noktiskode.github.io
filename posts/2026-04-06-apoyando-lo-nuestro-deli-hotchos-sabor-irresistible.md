@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡APOYANDO LO NUESTRO!"
 tags: ["Mercado y comercio", "El Cerinal"]
+sources: []
+noindex: false
 ---
 ¡APOYANDO LO NUESTRO!
 

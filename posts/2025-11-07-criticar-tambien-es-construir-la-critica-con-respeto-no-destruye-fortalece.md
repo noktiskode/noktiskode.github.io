@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Criticar también es construir\nLa crítica con respeto no destruye, fortalece.\nCada voz que busca mejorar, ayuda a su país a crecer.\nCuando se critica con amor, se avanza con esperanza."
 tags: ["PolĂ­tica local", "FiscalizaciĂ³n ciudadana"]
+sources: []
+noindex: false
 ---
 Criticar también es construir
 La crítica con respeto no destruye, fortalece.

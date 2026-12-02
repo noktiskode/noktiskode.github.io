@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA  Sector La Cuchilla"
 tags: ["Servicios municipales", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 BARBERENA  Sector La Cuchilla
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Amigo barberenense:"
 tags: ["Cultura y tradiciones", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 Amigo barberenense:
 

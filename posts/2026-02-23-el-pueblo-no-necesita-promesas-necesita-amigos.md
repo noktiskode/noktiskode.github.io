@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "“El pueblo no necesita promesas, necesita amigos.”"
 tags: ["Sátira política", "Política local", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 “El pueblo no necesita promesas, necesita amigos.”
 

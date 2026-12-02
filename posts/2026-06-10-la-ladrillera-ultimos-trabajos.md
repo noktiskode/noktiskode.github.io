@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA LADRILLERA: ÚLTIMOS TRABAJOS"
 tags: ["La Ladrillera", "CODEDE", "Obras públicas", "Guatecompras"]
+sources: []
+noindex: false
 ---
 LA LADRILLERA: ÚLTIMOS TRABAJOS
 

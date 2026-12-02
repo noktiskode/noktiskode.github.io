@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "RUBELIO RECINOS LLEGÓ CON EL CAMIÓN SOCADO DE VERDURAS"
 tags: ["Rubelio Recinos", "Ayuda social", "Política local"]
+sources: []
+noindex: false
 ---
 RUBELIO RECINOS LLEGÓ CON EL CAMIÓN SOCADO DE VERDURAS
 

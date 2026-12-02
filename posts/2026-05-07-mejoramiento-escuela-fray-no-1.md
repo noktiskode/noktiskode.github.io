@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "MEJORAMIENTO ESCUELA FRAY NO. 1"
 tags: ["EducaciÃ³n", "El Cerinal", "Obras pÃºblicas", "Guatecompras"]
+sources: []
+noindex: false
 ---
 MEJORAMIENTO ESCUELA FRAY NO. 1
 

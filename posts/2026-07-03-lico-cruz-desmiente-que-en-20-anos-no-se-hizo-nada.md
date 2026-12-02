@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LICO CRUZ desmiente que en 20 años \"no se hizo nada\""
 tags: ["Política local", "Obras públicas", "Agua potable", "Historia local", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 LICO CRUZ desmiente que en 20 años "no se hizo nada"
 

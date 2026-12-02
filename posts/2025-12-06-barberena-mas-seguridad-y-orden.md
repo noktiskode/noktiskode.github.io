@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA: MÁS SEGURIDAD Y ORDEN"
 tags: ["Seguridad", "Transporte", "Servicios municipales", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 BARBERENA: MÁS SEGURIDAD Y ORDEN
 

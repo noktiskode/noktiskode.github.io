@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Rubelio Recinos denuncia engaño en obra inaugurada en Barberena"
 tags: ["Rubelio Recinos", "El Cerinal", "Municipalidad de Barberena", "Obras públicas", "Política local", "Barberena"]
+sources: []
+noindex: false
 ---
 El exalcalde Rubelio Recinos publicó un video en Facebook, grabado frente a una calle que, según recordó, fue inaugurada y presentada como una obra terminada. Por el lugar, parece tratarse del sector de la Entrada a la Laguna del Pino. En el video muestra baches y deterioro.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA LLANTA QUE SIGUE SALVANDO VEHÍCULOS, MOTOCICLISTAS Y PEATONES"
 tags: ["El Cerinal", "Denuncia ciudadana", "Servicios municipales", "Seguridad"]
+sources: []
+noindex: false
 ---
 LA LLANTA QUE SIGUE SALVANDO VEHÍCULOS, MOTOCICLISTAS Y PEATONES
 

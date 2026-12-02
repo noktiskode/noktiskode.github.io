@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Según el Ministerio de Finanzas, en junio de 2026 Barberena recibió Q4,228,775.35 de aporte constitucional. Solo en ese mes."
 tags: ["Transparencia", "Municipalidad de Barberena", "Fiscalización ciudadana", "Obras públicas"]
+sources: []
+noindex: false
 ---
 Según el Ministerio de Finanzas, en junio de 2026 Barberena recibió Q4,228,775.35 de aporte constitucional. Solo en ese mes.
 

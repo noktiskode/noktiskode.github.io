@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "MUJERES QUE ROBARON EN UN LOCAL DE ELCERINAL TAMBIÉN HABRÍAN ROBADO EN SANJUANCOMALAPA"
 tags: ["Seguridad", "El Cerinal", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 MUJERES QUE ROBARON EN UN LOCAL DE ELCERINAL TAMBIÉN HABRÍAN ROBADO EN SANJUANCOMALAPA
 

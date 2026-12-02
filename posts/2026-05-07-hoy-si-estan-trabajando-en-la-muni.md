@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡HOY SÍ ESTÁN TRABAJANDO EN LA MUNI!"
 tags: ["Pepe Rueda", "El Pino", "Ayuda social"]
+sources: []
+noindex: false
 ---
 ¡HOY SÍ ESTÁN TRABAJANDO EN LA MUNI!
 

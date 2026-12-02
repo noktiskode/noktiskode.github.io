@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "AVANZAN TRABAJOS EN SECTOR LA LLAMARADA, EL CERINAL"
 tags: ["El Cerinal", "COCODE", "Obras públicas", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 AVANZAN TRABAJOS EN SECTOR LA LLAMARADA, EL CERINAL
 

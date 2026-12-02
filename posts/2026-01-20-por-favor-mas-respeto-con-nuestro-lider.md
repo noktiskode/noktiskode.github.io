@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Por favor, más respeto con nuestro líder. Ustedes criticando la falta de agua y él aquí, debatiéndose entre construir el futuro o conquistar el viejo oeste.\n¡Un hombre que lo hace todo!"
 tags: ["Pepe Rueda", "SÃ¡tira polÃ­tica", "Agua potable"]
+sources: []
+noindex: false
 ---
 Por favor, más respeto con nuestro líder. Ustedes criticando la falta de agua y él aquí, debatiéndose entre construir el futuro o conquistar el viejo oeste.
 ¡Un hombre que lo hace todo!

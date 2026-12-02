@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Consulta ciudadana"
 tags: ["Obras públicas", "Denuncia ciudadana", "Municipalidad de Barberena", "Fiscalización ciudadana"]
+sources: []
+noindex: false
 ---
 Consulta ciudadana
 

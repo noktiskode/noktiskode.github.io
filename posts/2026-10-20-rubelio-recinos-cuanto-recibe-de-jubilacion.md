@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Hace aproximadamente dos meses, durante una transmisión en vivo, le preguntaron al alcalde PP si él era «Pistolita», un apodo o broma que el tío Rube menciona en sus videos."
 tags: ["Rubelio Recinos", "Pepe Rueda", "Transparencia", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Hace aproximadamente dos meses, durante una transmisión en vivo, le preguntaron al alcalde PP si él era «Pistolita», un apodo o broma que el tío Rube menciona en sus videos.
 

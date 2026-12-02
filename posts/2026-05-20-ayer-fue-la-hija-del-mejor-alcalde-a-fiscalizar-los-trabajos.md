@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "AYER FUE LA HIJA DEL “MEJOR ALCALDE” A FISCALIZAR LOS TRABAJOS EN LA LADRILLERA"
 tags: ["La Ladrillera", "Rubelio Recinos", "Pepe Rueda", "Obras públicas", "Sátira política"]
+sources: []
+noindex: false
 ---
 AYER FUE LA HIJA DEL “MEJOR ALCALDE” A FISCALIZAR LOS TRABAJOS EN LA LADRILLERA
 

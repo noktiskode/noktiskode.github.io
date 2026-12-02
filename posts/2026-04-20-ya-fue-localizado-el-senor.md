@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "YA FUE LOCALIZADO EL SEÑOR"
 tags: ["La Ladrillera", "Obras pÃºblicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 YA FUE LOCALIZADO EL SEÑOR
 

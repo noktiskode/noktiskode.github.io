@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA MUNICIPALIDAD DE BARBERENA CONTINÚA CON LA CONEXIÓN DE UNA NUEVA RED DE DISTRIBUCIÓN DE AGUA"
 tags: ["Agua potable", "La Joya", "El Cerinal", "Obras públicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 LA MUNICIPALIDAD DE BARBERENA CONTINÚA CON LA CONEXIÓN DE UNA NUEVA RED DE DISTRIBUCIÓN DE AGUA
 

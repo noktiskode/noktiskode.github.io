@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "MP recurrirá contra absolución de exdiputada Aracely Chavarría"
 tags: ["PolĂ­tica nacional", "Congreso de Guatemala"]
+sources: []
+noindex: false
 ---
 La exdiputada Aracely Chavarría, junto a Ronald Arango y Humberto Leonel Sosa, será objeto de un recurso del MP: pedirá revisar su absolución
 

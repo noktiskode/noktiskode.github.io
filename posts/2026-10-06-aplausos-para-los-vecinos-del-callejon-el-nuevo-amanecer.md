@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "En el callejón El Nuevo Amanecer, en El Cerinal, tres vecinos, dos señoras y un señor, han estado con pala y carretilla trabajando duro para terminar la obra."
 tags: ["El Cerinal", "Obras pÃºblicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 En el callejón El Nuevo Amanecer, en El Cerinal, tres vecinos, dos señoras y un señor, han estado con pala y carretilla trabajando duro para terminar la obra.
 

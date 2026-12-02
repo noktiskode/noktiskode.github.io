@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "El Cocode de El Cerinal informa que la Municipalidad cumplió hoy con llevar agua en pipas a algunos vecinos del Amatillo. Así debe ser: llevar agua no es un favor, es una obligación municipal."
 tags: ["COCODE", "El Cerinal", "Agua potable", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 El Cocode de El Cerinal informa que la Municipalidad cumplió hoy con llevar agua en pipas a algunos vecinos del Amatillo. Así debe ser: llevar agua no es un favor, es una obligación municipal.

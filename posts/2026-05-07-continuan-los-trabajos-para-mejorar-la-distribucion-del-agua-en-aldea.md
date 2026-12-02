@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "CONTINÚAN LOS TRABAJOS PARA MEJORAR LA DISTRIBUCIÓN DEL AGUA EN ALDEA EL CERINAL"
 tags: ["Agua potable", "El Cerinal", "El BoquerÃ³n", "Obras pÃºblicas"]
+sources: []
+noindex: false
 ---
 CONTINÚAN LOS TRABAJOS PARA MEJORAR LA DISTRIBUCIÓN DEL AGUA EN ALDEA EL CERINAL
 

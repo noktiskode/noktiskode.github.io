@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"SEÑOR ALCALDE PEPE RUEDA VALLEJO Y COCODE DE EL CERINAL:"
 tags: ["Pepe Rueda", "COCODE", "El Cerinal", "Obras pĂºblicas", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 "SEÑOR ALCALDE PEPE RUEDA VALLEJO Y COCODE DE EL CERINAL:
 

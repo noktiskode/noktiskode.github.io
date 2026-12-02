@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Si hay un lugar que conoce de memoria a Barberena, ese es el Parque Barrios. Ahí se han sentado abuelos, se han dado el sí varias parejas, y hasta hoy sigue siendo el punto de reunión de siempre. Pero pocos…"
 tags: ["Parque Barrios", "Historia local", "Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 Si hay un lugar que conoce de memoria a Barberena, ese es el Parque Barrios. Ahí se han sentado abuelos, se han dado el sí varias parejas, y hasta hoy sigue siendo el punto de reunión de siempre. Pero pocos saben todo lo que ese parquecito ha visto pasar.
 

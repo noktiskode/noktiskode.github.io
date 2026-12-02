@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Pepe Rueda “NO TIENE UNA VARITA MÁGICA\""
 tags: ["Pepe Rueda", "Agua potable", "Obras públicas", "Guatecompras", "El Cerinal"]
+sources: []
+noindex: false
 ---
 Pepe Rueda “NO TIENE UNA VARITA MÁGICA"
 

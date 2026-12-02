@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Un perfil con solo dos amigos publicó, en el grupo de Comercio El Cerinal, un texto y un video en los que se agradece al alcalde Pepe Rueda por \"una bolsa de víveres\". El texto abre con \"NO SOY POLITICA\",…"
 tags: ["Ayuda social", "Guatecompras", "Pepe Rueda", "El Cerinal", "Transparencia"]
+sources: []
+noindex: false
 ---
 Un perfil con solo dos amigos publicó, en el grupo de Comercio El Cerinal, un texto y un video en los que se agradece al alcalde Pepe Rueda por "una bolsa de víveres". El texto abre con "NO SOY POLITICA", pero enseguida elogia la gestión del alcalde, que "es obras, no solo palabras". También dice que apenas lleva 2 años y 8 meses y que recibió la municipalidad en una triste situación económica, por lo que no puede atender todas las necesidades del municipio.
 

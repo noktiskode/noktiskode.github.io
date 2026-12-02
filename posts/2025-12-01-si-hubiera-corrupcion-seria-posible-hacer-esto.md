@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: ": Si hubiera corrupción, ¿sería posible hacer esto?"
 tags: ["SĂ¡tira polĂ­tica", "Transparencia"]
+sources: []
+noindex: false
 ---
 : Si hubiera corrupción, ¿sería posible hacer esto?

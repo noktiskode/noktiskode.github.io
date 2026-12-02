@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El chisme se considera una parte universal de la naturaleza humana y la mayoría de las personas lo practican en cierta medida. Desde una perspectiva psicológica y antropológica, no solo es una conducta común, sino que también tiene funciones sociales…"
 tags: ["Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 El chisme se considera una parte universal de la naturaleza humana y la mayoría de las personas lo practican en cierta medida. Desde una perspectiva psicológica y antropológica, no solo es una conducta común, sino que también tiene funciones sociales y evolutivas importantes.
 

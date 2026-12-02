@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "FALTA DE AGUA EN EL CERINAL"
 tags: ["El Cerinal", "Agua potable", "Denuncia ciudadana", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 FALTA DE AGUA EN EL CERINAL
 

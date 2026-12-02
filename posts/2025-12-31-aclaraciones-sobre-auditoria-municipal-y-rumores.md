@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "ACLARACIONES SOBRE AUDITORÍA MUNICIPAL Y RUMORES"
 tags: ["Pepe Rueda", "Rubelio Recinos", "Transparencia", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 ACLARACIONES SOBRE AUDITORÍA MUNICIPAL Y RUMORES
 

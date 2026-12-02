@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Continúan los trabajos de pavimentación en la calle Los Girasoles , en el sector de Arimany, con la colaboración de la municipalidad de Barberena y los vecinos."
 tags: ["Obras públicas", "Denuncia ciudadana", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Continúan los trabajos de pavimentación en la calle Los Girasoles , en el sector de Arimany, con la colaboración de la municipalidad de Barberena y los vecinos.
 

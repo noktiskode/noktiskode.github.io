@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Con profundo dolor comunicamos el sensible fallecimiento de la señora"
 tags: ["Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 Con profundo dolor comunicamos el sensible fallecimiento de la señora
 

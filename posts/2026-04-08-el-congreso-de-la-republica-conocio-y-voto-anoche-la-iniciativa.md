@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El Congreso de la República conoció y votó anoche la iniciativa 6742, la cual buscaba otorgar un subsidio a los combustibles para aliviar el impacto económico en las familias."
 tags: ["Congreso de Guatemala", "Inés Castillo", "Ricardo Alarcón", "Política nacional"]
+sources: []
+noindex: false
 ---
 El Congreso de la República conoció y votó anoche la iniciativa 6742, la cual buscaba otorgar un subsidio a los combustibles para aliviar el impacto económico en las familias.
 

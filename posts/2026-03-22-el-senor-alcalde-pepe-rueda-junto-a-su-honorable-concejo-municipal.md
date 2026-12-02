@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El señor alcalde Pepe Rueda, junto a su Honorable Concejo Municipal, expresan sus más sinceras condolencias a su familia y seres queridos, elevando oraciones para que encuentren fortaleza, consuelo y resignación ante esta irreparable pérdida."
 tags: ["Municipalidad de Barberena", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 El señor alcalde Pepe Rueda, junto a su Honorable Concejo Municipal, expresan sus más sinceras condolencias a su familia y seres queridos, elevando oraciones para que encuentren fortaleza, consuelo y resignación ante esta irreparable pérdida.
 

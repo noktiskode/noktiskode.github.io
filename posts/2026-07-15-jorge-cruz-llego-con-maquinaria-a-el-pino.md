@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "JORGE CRUZ LLEGÓ CON MAQUINARIA A EL PINO"
 tags: ["Jorge Cruz", "El Pino", "PolĂ­tica local", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 JORGE CRUZ LLEGÓ CON MAQUINARIA A EL PINO
 

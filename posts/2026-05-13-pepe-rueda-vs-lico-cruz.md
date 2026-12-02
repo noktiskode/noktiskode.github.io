@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PEPE RUEDA VS. LICO CRUZ"
 tags: ["Pepe Rueda", "Sátira política", "Política local", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 PEPE RUEDA VS. LICO CRUZ
 

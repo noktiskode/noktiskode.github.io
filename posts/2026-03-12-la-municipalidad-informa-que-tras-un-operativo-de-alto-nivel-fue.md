@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La Municipalidad informa que, tras un operativo de alto nivel, fue capturado alias “El Therian”, principal responsable de criticar la gestión municipal... y de ofrecer pipas de agua a cambio de quesos para 2027 . Las autoridades aseguran que el…"
 tags: ["Sátira política", "Municipalidad de Barberena", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 La Municipalidad informa que, tras un operativo de alto nivel, fue capturado alias “El Therian”, principal responsable de criticar la gestión municipal... y de ofrecer pipas de agua a cambio de quesos para 2027 .
 Las autoridades aseguran que el peligro ha sido neutralizado.

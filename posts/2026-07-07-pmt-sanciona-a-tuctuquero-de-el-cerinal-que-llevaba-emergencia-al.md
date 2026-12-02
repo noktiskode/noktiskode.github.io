@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PMT SANCIONA A TUCTUQUERO DE EL CERINAL QUE LLEVABA EMERGENCIA AL HOSPITAL"
 tags: ["PMT", "Transporte", "El Cerinal", "Denuncia ciudadana", "Salud"]
+sources: []
+noindex: false
 ---
 PMT SANCIONA A TUCTUQUERO DE EL CERINAL QUE LLEVABA EMERGENCIA AL HOSPITAL
 

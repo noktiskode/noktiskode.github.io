@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA PRECARIEDAD COMO CONTROL POLITICO"
 tags: ["Política local", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 LA PRECARIEDAD COMO CONTROL POLITICO
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El exalcalde Rubelio Recinos aparece en un video, grabado ayer durante una entrega de verduras, diciendo: \"Díganle a Pistolita que si tiene miedo, yo le regalo un chucho\"."
 tags: ["Rubelio Recinos", "PolÃ­tica local", "SÃ¡tira polÃ­tica"]
+sources: []
+noindex: false
 ---
 El exalcalde Rubelio Recinos aparece en un video, grabado ayer durante una entrega de verduras, diciendo: "Díganle a Pistolita que si tiene miedo, yo le regalo un chucho".
 

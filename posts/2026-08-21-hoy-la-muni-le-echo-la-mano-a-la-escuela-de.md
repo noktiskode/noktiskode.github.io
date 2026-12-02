@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Hoy la Muni le echó la mano a la Escuela de Párvulos de El Cerinal con el servicio de pipas, llevándoles agua para que el centro se mantenga limpio y en condiciones."
 tags: ["El Cerinal", "Agua potable", "COCODE", "Servicios municipales", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Hoy la Muni le echó la mano a la Escuela de Párvulos de El Cerinal con el servicio de pipas, llevándoles agua para que el centro se mantenga limpio y en condiciones.
 

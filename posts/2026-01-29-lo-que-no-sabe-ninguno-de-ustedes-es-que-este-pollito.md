@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Lo que no sabe ninguno de ustedes es que este pollito tiene genes de gavilán. Mientras el Gallo sigue cacareando por costumbre, el Pollo está esperando el momento justo para elevarse. ¡Se los va a comer de un bocado! Al…"
 tags: ["SÃ¡tira polÃ­tica", "Elecciones 2027", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 Lo que no sabe ninguno de ustedes es que este pollito tiene genes de gavilán.
 Mientras el Gallo sigue cacareando por costumbre, el Pollo está esperando el momento justo para elevarse. ¡Se los va a comer de un bocado! Al Gallo por correoso y a la Mojarra por escurridiza.

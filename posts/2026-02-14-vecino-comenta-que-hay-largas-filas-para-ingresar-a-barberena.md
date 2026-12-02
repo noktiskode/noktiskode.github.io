@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Vecino comenta que hay largas filas para ingresar a Barberena:"
 tags: ["La Ladrillera", "Obras públicas", "Transporte", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Vecino comenta que hay largas filas para ingresar a Barberena:
 

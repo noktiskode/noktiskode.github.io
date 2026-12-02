@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "UTZUMAZATE LE MANDA UN MENSAJE CLARO AL ALCALDE"
 tags: ["Utzumazate", "Pepe Rueda", "Jorge Cruz", "Denuncia ciudadana", "Obras públicas"]
+sources: []
+noindex: false
 ---
 UTZUMAZATE LE MANDA UN MENSAJE CLARO AL ALCALDE
 

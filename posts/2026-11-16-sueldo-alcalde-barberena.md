@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Se cuestiona si el próximo alcalde de Barberena estará dispuesto a reducir su salario"
 tags: ["Pepe Rueda", "Rubelio Recinos", "Transparencia", "Congreso de Guatemala", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 ¿Estará dispuesto el próximo alcalde de Barberena, quien sea, a bajarse el salario, él y su concejo municipal?
 

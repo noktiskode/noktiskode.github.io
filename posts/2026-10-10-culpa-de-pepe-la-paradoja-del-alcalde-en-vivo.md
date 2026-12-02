@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "En la inauguración de la Calle sector La Joyita, en El Junquillo, el alcalde se quejó de que le echan la culpa de todo..."
 tags: ["Pepe Rueda", "El Junquillo", "SÃ¡tira polÃ­tica", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 En la inauguración de la Calle sector La Joyita, en El Junquillo, el alcalde se quejó de que le echan la culpa de todo y hasta puso ejemplos:
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Regalar una silla de ruedas está bien. Es un gesto noble, necesario y humano."
 tags: ["SĂ¡tira polĂ­tica", "Ayuda social", "PolĂ­tica local", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 Regalar una silla de ruedas está bien. Es un gesto noble, necesario y humano.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "CUANDO INVERTIR EN EQUIPO PROPIO RINDE MÁS"
 tags: ["Municipalidad de Barberena", "Servicios municipales", "Agua potable", "Transparencia"]
+sources: []
+noindex: false
 ---
 CUANDO INVERTIR EN EQUIPO PROPIO RINDE MÁS
 

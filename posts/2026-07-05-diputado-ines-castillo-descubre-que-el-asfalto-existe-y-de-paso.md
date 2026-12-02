@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "DIPUTADO INÉS CASTILLO DESCUBRE QUE EL ASFALTO EXISTE, Y DE PASO SE ACUERDA QUE HAY ELECCIONES EN 2027"
 tags: ["Inés Castillo", "Política nacional", "Sátira política", "Fiscalización ciudadana", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 DIPUTADO INÉS CASTILLO DESCUBRE QUE EL ASFALTO EXISTE, Y DE PASO SE ACUERDA QUE HAY ELECCIONES EN 2027
 

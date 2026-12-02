@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "\"¿Cuántos años más tenemos que esperar para que nos arreglen el callejón que está enfrente de canchas D'volea y conduce a la calle principal que va para el cementerio?\", pregunta un vecino."
 tags: ["Denuncia ciudadana", "Obras públicas"]
+sources: []
+noindex: false
 ---
 "¿Cuántos años más tenemos que esperar para que nos arreglen el callejón que está enfrente de canchas D'volea y conduce a la calle principal que va para el cementerio?", pregunta un vecino.

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Diputados por Santa Rosa: la verdad que nadie quiere decir"
 tags: ["Congreso de Guatemala", "InĂ©s Castillo", "Ricardo AlarcĂ³n", "Napo Rojas", "FiscalizaciĂ³n ciudadana"]
+sources: []
+noindex: false
 ---
 Diputados por Santa Rosa: la verdad que nadie quiere decir
 

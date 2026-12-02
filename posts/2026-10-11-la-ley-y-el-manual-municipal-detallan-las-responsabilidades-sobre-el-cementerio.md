@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La administración y el mantenimiento del cementerio municipal forman parte de las responsabilidades que los documentos oficiales asignan a la Municipalidad de Barberena."
 tags: ["Servicios municipales", "Municipalidad de Barberena", "Transparencia"]
+sources: []
+noindex: false
 ---
 La administración y el mantenimiento del cementerio municipal forman parte de las responsabilidades que los documentos oficiales asignan a la Municipalidad de Barberena.
 

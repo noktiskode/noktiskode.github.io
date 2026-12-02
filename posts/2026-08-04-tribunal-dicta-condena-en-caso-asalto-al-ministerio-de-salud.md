@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Tribunal dicta condena en caso \"Asalto al Ministerio de Salud\""
 tags: ["PolĂ­tica nacional", "Congreso de Guatemala", "Transparencia"]
+sources: []
+noindex: false
 ---
 Tribunal dicta condena en caso "Asalto al Ministerio de Salud"
 

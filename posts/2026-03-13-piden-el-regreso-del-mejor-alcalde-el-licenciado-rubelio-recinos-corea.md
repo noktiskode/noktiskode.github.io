@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PIDEN EL REGRESO DEL MEJOR ALCALDE: el licenciado RUBELIO RECINOS COREA.\nBarberena, BuenaVista, Bijagues, ElCerinal y LosHornitos le piden que se postule en 2027."
 tags: ["Rubelio Recinos", "Elecciones 2027", "Política local", "Buena Vista", "Bijagues"]
+sources: []
+noindex: false
 ---
 PIDEN EL REGRESO DEL MEJOR ALCALDE: el licenciado RUBELIO RECINOS COREA.
 Barberena, BuenaVista, Bijagues, ElCerinal y LosHornitos le piden que se postule en 2027.

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Jonathan José Antonio Rueda Vallejo es el alcalde de Barberena y apenas va por la mitad de su período."
 tags: ["Pepe Rueda", "Elecciones 2027", "Política local", "Rubelio Recinos"]
+sources: []
+noindex: false
 ---
 Jonathan José Antonio Rueda Vallejo es el alcalde de Barberena y apenas va por la mitad de su período.
 

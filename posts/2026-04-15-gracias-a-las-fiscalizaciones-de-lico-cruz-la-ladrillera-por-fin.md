@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "GRACIAS A LAS FISCALIZACIONES DE LICO CRUZ, LA LADRILLERA POR FIN ES PAVIMENTADA"
 tags: ["La Ladrillera", "Obras pÃºblicas", "FiscalizaciÃ³n ciudadana", "PolÃ­tica local", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 GRACIAS A LAS FISCALIZACIONES DE LICO CRUZ, LA LADRILLERA POR FIN ES PAVIMENTADA
 

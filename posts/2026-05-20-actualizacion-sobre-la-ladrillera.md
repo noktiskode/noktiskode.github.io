@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Actualización sobre La Ladrillera"
 tags: ["La Ladrillera", "CODEDE", "Obras públicas", "Guatecompras", "Fiscalización ciudadana"]
+sources: []
+noindex: false
 ---
 Actualización sobre La Ladrillera
 

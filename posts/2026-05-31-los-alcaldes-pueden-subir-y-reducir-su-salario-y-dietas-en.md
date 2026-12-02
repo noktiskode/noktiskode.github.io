@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "Los alcaldes pueden subir y reducir su salario y dietas en una sesión municipal; lo pueden hacer esta misma semana si quisieran."
 tags: ["Municipalidad de Barberena", "Transparencia"]
+sources: []
+noindex: false
 ---
 Los alcaldes pueden subir y reducir su salario y dietas en una sesión municipal; lo pueden hacer esta misma semana si quisieran.

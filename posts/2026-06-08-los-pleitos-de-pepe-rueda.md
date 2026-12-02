@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Pepe Rueda en apenas dos años se ha peleado con medio municipio: tuctuqueros, diputados, ex alcaldes, periodistas, ex concejales y hasta la iglesia."
 tags: ["Pepe Rueda", "Política local"]
+sources: []
+noindex: false
 ---
 Pepe Rueda en apenas dos años se ha peleado con medio municipio: tuctuqueros, diputados, ex alcaldes, periodistas, ex concejales y hasta la iglesia.
 

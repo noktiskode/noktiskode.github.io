@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿CÓMO VA EL CHANCE EN LOS HORNITOS?"
 tags: ["Los Hornitos", "CODEDE", "Obras públicas", "Guatecompras", "Transparencia"]
+sources: []
+noindex: false
 ---
 ¿CÓMO VA EL CHANCE EN LOS HORNITOS?
 

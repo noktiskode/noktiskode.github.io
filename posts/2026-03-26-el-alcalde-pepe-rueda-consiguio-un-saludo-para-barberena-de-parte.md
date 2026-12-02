@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El alcalde Pepe Rueda consiguió un saludo para Barberena de parte de la Banda MS. ¿Cuál habrá sido el costo? ¿Lo pagó con su sueldo o con el dinero del pueblo? ¿Será acaso un \"detalle\" por una futura contratación?"
 tags: ["Pepe Rueda", "Agua potable", "La Ladrillera", "Sátira política", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 El alcalde Pepe Rueda consiguió un saludo para Barberena de parte de la Banda MS. ¿Cuál habrá sido el costo? ¿Lo pagó con su sueldo o con el dinero del pueblo? ¿Será acaso un "detalle" por una futura contratación?
 

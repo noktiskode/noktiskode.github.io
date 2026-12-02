@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "NO SON Q5 MILLONES Y MEDIO"
 tags: ["Guatecompras", "Transparencia", "Ayuda social", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 NO SON Q5 MILLONES Y MEDIO
 

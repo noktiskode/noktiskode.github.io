@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Se hace un llamado a la Municipalidad de Barberena:"
 tags: ["Educación", "Pepe Rueda", "El Cerinal", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Se hace un llamado a la Municipalidad de Barberena:
 

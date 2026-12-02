@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"LA LADRILLERA EN EL AIRE\""
 tags: ["La Ladrillera", "Obras pÃºblicas", "Denuncia ciudadana", "Mercado y comercio"]
+sources: []
+noindex: false
 ---
 "LA LADRILLERA EN EL AIRE"
 

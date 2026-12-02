@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "A un año de su partida, recordamos con cariño a:"
 tags: ["Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 A un año de su partida, recordamos con cariño a:
 

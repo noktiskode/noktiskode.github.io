@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "El \"mejor alcalde de Nueva Santa Rosa\" y el \"diputado del pueblo\" ya no disimulan."
 tags: ["InÃ©s Castillo", "Nueva Santa Rosa", "PolÃ­tica local", "Transparencia"]
+sources: []
+noindex: false
 ---
 El "mejor alcalde de Nueva Santa Rosa" y el "diputado del pueblo" ya no disimulan.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Lico Cruz se pronunció sobre el ordenamiento vial en Barberena"
 tags: ["PMT", "PolĂ­tica local", "Seguridad", "Servicios municipales", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 Lico Cruz se pronunció sobre el ordenamiento vial en Barberena
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "TALLER DE BICICLETAS \"EL PATOJO\""
 tags: ["Historia local", "Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 TALLER DE BICICLETAS "EL PATOJO"
 

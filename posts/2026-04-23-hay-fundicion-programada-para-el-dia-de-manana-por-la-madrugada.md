@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Hay fundición programada para el día de mañana por la madrugada en el sector de la panadería “La Dulce Abuelita”."
 tags: ["Obras pÃºblicas", "La Ladrillera"]
+sources: []
+noindex: false
 ---
 Hay fundición programada para el día de mañana por la madrugada en el sector de la panadería “La Dulce Abuelita”.
 

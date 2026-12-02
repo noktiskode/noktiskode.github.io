@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Alcalde de Barberena informa que se inició la limpieza del nuevo sector del cementerio"
 tags: ["Servicios municipales", "Municipalidad de Barberena", "Transparencia"]
+sources: []
+noindex: false
 ---
 Casi dos meses después de anunciar la ampliación del Cementerio Municipal del casco urbano, el alcalde de Barberena, tío Chepe, informó este viernes que la Municipalidad ya trabaja en la limpieza del nuevo sector.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Mal País depende de pipas de agua pese a abastecer al casco urbano"
 tags: ["Agua potable", "Servicios municipales", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Por ahí anda circulando en varios grupos una publicación agradeciendo a la Municipalidad de Barberena por llevar una pipa de agua a la aldea Mal País. Un agradecimiento que, por supuesto, parece muy espontáneo y genuino.
 

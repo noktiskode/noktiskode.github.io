@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "Para los que vienen de la capital hacia Barberena, tomar precauciones antes de llegar a La Vega. (Información compartida por un vecino)."
 tags: ["Seguridad", "Transporte"]
+sources: []
+noindex: false
 ---
 Para los que vienen de la capital hacia Barberena, tomar precauciones antes de llegar a La Vega. (Información compartida por un vecino).

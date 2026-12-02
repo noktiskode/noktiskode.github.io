@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El Congreso aprobó la Iniciativa 6844 (Decreto 21-2026) que otorga más de Q2,500 millones para el subsidio a los combustibles. La medida mantiene el debate entre quienes buscan un freno al alza y quienes consideran que los subsidios son temporales…"
 tags: ["Napo Rojas", "InĂ©s Castillo", "Ricardo AlarcĂ³n", "Congreso de Guatemala", "PolĂ­tica nacional"]
+sources: []
+noindex: false
 ---
 El Congreso aprobó la Iniciativa 6844 (Decreto 21-2026) que otorga más de Q2,500 millones para el subsidio a los combustibles. La medida mantiene el debate entre quienes buscan un freno al alza y quienes consideran que los subsidios son temporales y que la solución real era suspender el Impuesto a la Distribución de Petróleo (IDP).
 

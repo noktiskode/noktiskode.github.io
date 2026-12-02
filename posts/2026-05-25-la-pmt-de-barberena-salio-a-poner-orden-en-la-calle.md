@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La PMT de Barberena salió a poner orden en la calle principal de la aldea El Cerinal, notificando a los vendedores que tienen que dejar libre el paso, tanto para carros como para peatones. Y ojo, que no es broma:…"
 tags: ["PMT", "El Cerinal", "Servicios municipales", "Mercado y comercio"]
+sources: []
+noindex: false
 ---
 La PMT de Barberena salió a poner orden en la calle principal de la aldea El Cerinal, notificando a los vendedores que tienen que dejar libre el paso, tanto para carros como para peatones. Y ojo, que no es broma: si no hacen caso, les van a consignar sus ventas.
 

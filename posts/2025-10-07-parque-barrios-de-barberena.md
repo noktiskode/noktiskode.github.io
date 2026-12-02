@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "Parque Barrios de Barberena"
 tags: ["Parque Barrios", "Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 Parque Barrios de Barberena

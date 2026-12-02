@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Minfin informa traslado de aportes a municipalidades"
 tags: ["Municipalidad de Barberena", "Transparencia"]
+sources: []
+noindex: false
 ---
 El Minfin informó hoy el traslado a las municipalidades de todo el país del aporte constitucional, IVA-PAZ, vehículos y petróleo correspondiente a noviembre de 2026.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Este viernes 4 de septiembre se liberó un bloqueo de transportistas en El Cerinal, Barberena, que se mantenía desde la madrugada como protesta por el alza a los combustibles."
 tags: ["Transporte", "PolĂ­tica local", "El Cerinal", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 Este viernes 4 de septiembre se liberó un bloqueo de transportistas en El Cerinal, Barberena, que se mantenía desde la madrugada como protesta por el alza a los combustibles.
 

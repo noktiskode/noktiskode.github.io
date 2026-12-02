@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL ÚLTIMO PERÍODO DE PEPE RUEDA COMO ALCALDE DE BARBERENA"
 tags: ["Lico Cruz", "Pepe Rueda", "La Ladrillera", "Política local", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 EL ÚLTIMO PERÍODO DE PEPE RUEDA COMO ALCALDE DE BARBERENA
 

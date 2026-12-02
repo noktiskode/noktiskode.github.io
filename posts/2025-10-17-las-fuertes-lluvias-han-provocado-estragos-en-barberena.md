@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Las fuertes lluvias han provocado estragos en Barberena. ¿Y los culpables?"
 tags: ["Servicios municipales", "Obras pĂºblicas"]
+sources: []
+noindex: false
 ---
 Los culpables somos nosotros los vecinos por no cuidar las calles y ensuciarlas.
 

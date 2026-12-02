@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "TRISTE NOTICIA ENLUTA A UNA FAMILIA DE NUESTRO MUNICIPIO"
 tags: ["Seguridad", "Cuilapa"]
+sources: []
+noindex: false
 ---
 TRISTE NOTICIA ENLUTA A UNA FAMILIA DE NUESTRO MUNICIPIO
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Alcalde de Nueva Santa Rosa cuestiona a diputados sobre presupuesto"
 tags: ["Nueva Santa Rosa", "Enrique Arredondo", "Napo Rojas", "Inés Castillo", "Presupuesto 2027"]
+sources: []
+noindex: false
 ---
 El alcalde de Nueva Santa Rosa, Enrique Arredondo, compartió una publicación de Ivan Morales Jr., alcalde de Santa Cruz Naranjo, sobre los aportes extraordinarios para 2027, y escribió: "Dele amigo se lo merece pero aquí nuestros caminos se separarán".
 

@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "No son fantasmas ni espíritus chocarreros... son los mimados de Santa Rosa: jóvenes ilustres, influyentes e intelectuales."
 tags: ["SÃ¡tira polÃ­tica", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 No son fantasmas ni espíritus chocarreros... son los mimados de Santa Rosa: jóvenes ilustres, influyentes e intelectuales.

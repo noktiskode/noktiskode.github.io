@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LICO CRUZ SIGUE FISCALIZANDO: ESTA VEZ EN LOS HORNITOS"
 tags: ["Los Hornitos", "La Ladrillera", "Pepe Rueda", "Fiscalización ciudadana", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 LICO CRUZ SIGUE FISCALIZANDO: ESTA VEZ EN LOS HORNITOS
 

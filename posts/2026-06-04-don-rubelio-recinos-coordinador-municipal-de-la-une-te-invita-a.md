@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Don Rubelio Recinos, Coordinador Municipal de la UNE, te invita a la Jornada de Afiliación y Capacitación."
 tags: ["Rubelio Recinos", "Política local", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 Don Rubelio Recinos, Coordinador Municipal de la UNE, te invita a la Jornada de Afiliación y Capacitación.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿CÓMO VA A CUBRIR LA MUNI EL HUECO QUE DEJA LA ELIMINACIÓN DEL IUSI?"
 tags: ["Municipalidad de Barberena", "Transparencia", "Servicios municipales", "Elecciones 2027", "FiscalizaciĂ³n ciudadana"]
+sources: []
+noindex: false
 ---
 ¿CÓMO VA A CUBRIR LA MUNI EL HUECO QUE DEJA LA ELIMINACIÓN DEL IUSI?
 

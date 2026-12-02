@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Falta de agua afecta a los vecinos de Utzumazate"
 tags: ["Utzumazate", "Agua potable", "Servicios municipales", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Falta de agua afecta a los vecinos de Utzumazate
 

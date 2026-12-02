@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Tío Rube compartió un video en el que muestra la entrega de cemento para apoyar trabajos que realizan vecinos de la aldea Buena Vista, en Barberena."
 tags: ["Rubelio Recinos", "Buena Vista", "Ayuda social", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 Tío Rube compartió un video en el que muestra la entrega de cemento para apoyar trabajos que realizan vecinos de la aldea Buena Vista, en Barberena.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Inauguración del nuevo pozo mecánico para la aldea"
 tags: ["Guatecompras", "El Cerinal", "La Joya", "Agua potable", "Obras pĂºblicas"]
+sources: []
+noindex: false
 ---
 Inauguración del nuevo pozo mecánico para la aldea
 

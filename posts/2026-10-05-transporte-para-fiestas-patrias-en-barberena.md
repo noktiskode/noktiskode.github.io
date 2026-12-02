@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Diez pagos a un mismo proveedor, según Guatecompras."
 tags: ["Guatecompras", "Municipalidad de Barberena", "Transparencia", "Transporte", "FiscalizaciÃ³n ciudadana"]
+sources: []
+noindex: false
 ---
 Actualizado el 03/11/2026: se agregan 6 pagos.
 

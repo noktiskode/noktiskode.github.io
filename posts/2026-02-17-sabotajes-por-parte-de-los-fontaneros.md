@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"¿SABOTAJES POR PARTE DE LOS FONTANEROS?\""
 tags: ["Agua potable", "Servicios municipales", "Denuncia ciudadana", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 "¿SABOTAJES POR PARTE DE LOS FONTANEROS?"
 

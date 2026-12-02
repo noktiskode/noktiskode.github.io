@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Rubelio Recinos entregó pipa de agua"
 tags: ["Rubelio Recinos", "Agua potable", "Ayuda social", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 Rubelio Recinos entregó pipa de agua
 

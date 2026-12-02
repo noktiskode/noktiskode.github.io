@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿YA CERRARON EL CHORRO?"
 tags: ["Agua potable", "Municipalidad de Barberena", "Elecciones 2027", "Sátira política"]
+sources: []
+noindex: false
 ---
 ¿YA CERRARON EL CHORRO?
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "ALDEA SAN NICOLÁS: OBRA TERMINADA AL 100%"
 tags: ["San Nicolás", "CODEDE", "Obras públicas", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 ALDEA SAN NICOLÁS: OBRA TERMINADA AL 100%
 

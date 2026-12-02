@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "OBRA TERMINADA... ¿Y LA INAUGURACIÓN?"
 tags: ["Obras pÃºblicas", "CODEDE", "Transparencia"]
+sources: []
+noindex: false
 ---
 OBRA TERMINADA... ¿Y LA INAUGURACIÓN?
 

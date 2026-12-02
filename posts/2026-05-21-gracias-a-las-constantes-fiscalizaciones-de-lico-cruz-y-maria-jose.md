@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Gracias a las constantes fiscalizaciones de Lico Cruz y María José Recinos, el paso en el sector de la Panadería La Dulce Abuelita estará completamente habilitado para la circulación de vehículos livianos a partir de este viernes a las 12:00…"
 tags: ["Obras públicas", "Fiscalización ciudadana", "Agua potable", "Servicios municipales", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 Gracias a las constantes fiscalizaciones de Lico Cruz y María José Recinos, el paso en el sector de la Panadería La Dulce Abuelita estará completamente habilitado para la circulación de vehículos livianos a partir de este viernes a las 12:00 del mediodía.
 

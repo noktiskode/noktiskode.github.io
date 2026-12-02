@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "TODOS QUIEREN IR A VER AL VIEJÓN"
 tags: ["Rubelio Recinos", "Elecciones 2027", "Política local", "Monterroso", "El Cerinal"]
+sources: []
+noindex: false
 ---
 TODOS QUIEREN IR A VER AL VIEJÓN
 

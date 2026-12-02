@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Esto de las antorchas debería estar regulado, porque cada año es un caos: el bullicio y la contaminación ambiental que dejan a su paso, más aún por las personas que se prestan también a lanzar bolsas de agua, caca, orines…"
 tags: ["Cultura y tradiciones", "Elecciones 2027", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 Esto de las antorchas debería estar regulado, porque cada año es un caos: el bullicio y la contaminación ambiental que dejan a su paso, más aún por las personas que se prestan también a lanzar bolsas de agua, caca, orines y piedras.
 

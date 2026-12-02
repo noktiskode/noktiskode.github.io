@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "VECINOS DENUNCIAN PROBLEMAS DE AGUAS NEGRAS EN LA JOYA Y SAN JORGE 3"
 tags: ["La Joya", "Denuncia ciudadana", "Servicios municipales", "Salud", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 VECINOS DENUNCIAN PROBLEMAS DE AGUAS NEGRAS EN LA JOYA Y SAN JORGE 3
 

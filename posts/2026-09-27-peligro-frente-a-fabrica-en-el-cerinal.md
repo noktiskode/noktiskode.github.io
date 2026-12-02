@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Ojo si van a pasar por la fábrica de El Cerinal. Durante el día hay bastante tráfico por ese sector y, cuando llueve, la calle se pone bastante lisa."
 tags: ["El Cerinal", "Seguridad"]
+sources: []
+noindex: false
 ---
 Ojo si van a pasar por la fábrica de El Cerinal. Durante el día hay bastante tráfico por ese sector y, cuando llueve, la calle se pone bastante lisa.
 

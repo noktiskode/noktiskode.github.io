@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Así se encuentra Barberena: un completo caos, por donde lo mires."
 tags: ["Mercado y comercio", "Servicios municipales", "Obras públicas", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Así se encuentra Barberena: un completo caos, por donde lo mires.
 

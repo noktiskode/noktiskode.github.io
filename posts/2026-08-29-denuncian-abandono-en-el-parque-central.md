@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Denuncian abandono en el parque central"
 tags: ["Municipalidad de Barberena", "Servicios municipales", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Denuncian abandono en el parque central
 

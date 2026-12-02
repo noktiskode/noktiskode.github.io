@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Lico Cruz denuncia la falta de planificación en Barberena y asegura que la pavimentación de La Ladrillera lleva demasiado tiempo, lo que tiene a la gente ya desesperada."
 tags: ["Lico Cruz", "Pepe Rueda", "La Ladrillera", "Agua potable", "Política local"]
+sources: []
+noindex: false
 ---
 Lico Cruz denuncia la falta de planificación en Barberena y asegura que la pavimentación de La Ladrillera lleva demasiado tiempo, lo que tiene a la gente ya desesperada.
 

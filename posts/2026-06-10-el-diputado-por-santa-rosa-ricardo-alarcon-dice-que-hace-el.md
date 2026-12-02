@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El diputado por Santa Rosa, Ricardo Alarcón, dice que hace el videíto para que lo empecemos a conocer un poquito más."
 tags: ["Ricardo Alarcón", "Congreso de Guatemala", "Política nacional", "Fiscalización ciudadana"]
+sources: []
+noindex: false
 ---
 El diputado por Santa Rosa, Ricardo Alarcón, dice que hace el videíto para que lo empecemos a conocer un poquito más.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL AÑO DEL AGUA EN BARBERENA"
 tags: ["Agua potable", "Pepe Rueda", "Obras públicas", "El Cerinal", "Fiscalización ciudadana"]
+sources: []
+noindex: false
 ---
 EL AÑO DEL AGUA EN BARBERENA
 

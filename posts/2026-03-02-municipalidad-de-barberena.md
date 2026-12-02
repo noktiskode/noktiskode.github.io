@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Municipalidad de Barberena"
 tags: ["Municipalidad de Barberena", "Mercado y comercio", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 Municipalidad de Barberena
 

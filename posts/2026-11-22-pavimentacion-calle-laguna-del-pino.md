@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Se licita proyecto para pavimentar calle en Laguna del Pino"
 tags: ["Calle Laguna Del Pino", "Municipalidad De Barberena", "Pepe Rueda", "Guatecompras", "CODEDE", "Barberena"]
+sources: []
+noindex: false
 ---
 En mayo de 2025, el alcalde Pepe Rueda publicó que se asfaltó el sector de la entrada a la Laguna del Pino hacia Condado Santa Rosa, gracias a gestiones con la iniciativa privada.
 

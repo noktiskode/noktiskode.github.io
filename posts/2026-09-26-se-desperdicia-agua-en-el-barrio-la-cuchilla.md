@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Barberena: Vecinos del Barrio La Cuchilla reportan que el fontanero encargado dejó abierta la llave de paso, lo que habría provocado que en varias viviendas del sector el agua se esté desperdiciando desde la madrugada."
 tags: ["Agua potable", "Servicios municipales", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Barberena: Vecinos del Barrio La Cuchilla reportan que el fontanero encargado dejó abierta la llave de paso, lo que habría provocado que en varias viviendas del sector el agua se esté desperdiciando desde la madrugada.
 

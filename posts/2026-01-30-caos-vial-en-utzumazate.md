@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA\nCaos Vial En Utzumazate: Vecinos exigen acción a autoridades"
 tags: ["Utzumazate", "PMT", "Denuncia ciudadana", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 BARBERENA
 Caos Vial En Utzumazate: Vecinos exigen acción a autoridades

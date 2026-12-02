@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "El alcalde ha confirmado que, en los próximos días, comenzará el proyecto anunciado meses atrás. Finalmente, se dará solución a la problemática de ese tramo."
 tags: ["Pepe Rueda", "Obras pĂºblicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 El alcalde ha confirmado que, en los próximos días, comenzará el proyecto anunciado meses atrás. Finalmente, se dará solución a la problemática de ese tramo.

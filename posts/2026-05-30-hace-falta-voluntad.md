@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "HACE FALTA VOLUNTAD"
 tags: ["Pepe Rueda", "Rubelio Recinos", "Municipalidad de Barberena", "Transparencia", "El Cerinal"]
+sources: []
+noindex: false
 ---
 HACE FALTA VOLUNTAD
 

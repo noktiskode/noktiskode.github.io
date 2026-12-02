@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Vecinos de Buena Vista sin transporte interno: su malestar crece"
 tags: ["Buena Vista", "Transporte", "COCODE", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Vecinos de Buena Vista sin transporte interno: su malestar crece
 

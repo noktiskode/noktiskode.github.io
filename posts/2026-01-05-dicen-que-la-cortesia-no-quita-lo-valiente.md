@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "Dicen que la cortesía no quita lo valiente, pero aquí parece que los buenos modales vienen con un curso intensivo de atletismo. ¡Nada como una invitación cordial a retirarse para empezar bien el año!"
 tags: ["SÃ¡tira polÃ­tica", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 Dicen que la cortesía no quita lo valiente, pero aquí parece que los buenos modales vienen con un curso intensivo de atletismo. ¡Nada como una invitación cordial a retirarse para empezar bien el año!

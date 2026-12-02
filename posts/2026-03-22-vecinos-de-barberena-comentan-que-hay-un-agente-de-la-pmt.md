@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Vecinos de Barberena comentan que hay un agente de la PMT que, al parecer, confunde la calle con un ring de boxeo... por la forma en que trata a la gente."
 tags: ["PMT", "Denuncia ciudadana", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 Vecinos de Barberena comentan que hay un agente de la PMT que, al parecer, confunde la calle con un ring de boxeo... por la forma en que trata a la gente.
 

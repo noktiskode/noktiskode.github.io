@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Municipalidad de Barberena inicia obras de mejoramiento en Calle Coguasa"
 tags: ["Obras públicas", "Calle Coguasa", "El Cerinal", "Barberena", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 La Municipalidad adjudicó a la empresa COINCIS el proyecto de mejoramiento de la calle Coguasa, en aldea El Cerinal, por un monto de Q2,849,364.00.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL TREN DE ASEO MUNICIPAL"
 tags: ["Servicios municipales", "Pepe Rueda", "Municipalidad de Barberena", "El Cerinal"]
+sources: []
+noindex: false
 ---
 EL TREN DE ASEO MUNICIPAL
 

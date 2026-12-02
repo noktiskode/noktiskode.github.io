@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Comienza perforación de pozo en Buena Vista para resolver problema de agua"
 tags: ["Barberena", "Buena Vista", "Pepe Rueda", "COCODE", "Guatecompras", "Agua Potable", "Obras Públicas"]
+sources: []
+noindex: false
 ---
 Este jueves 19 de noviembre de 2026 comenzó la perforación de un nuevo pozo mecánico en la aldea Buena Vista, Barberena. Al acto asistieron miembros del Concejo Municipal, el COCODE y vecinos de la comunidad, y el alcalde Pepe Rueda dio inicio simbólico a los trabajos.
 

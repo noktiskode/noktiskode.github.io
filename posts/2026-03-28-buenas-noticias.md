@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡BUENAS NOTICIAS!\nLos trabajos municipales en el sector El Jocote, El Cerinal, se han retomado tras dos semanas de espera, tal como lo confirmaron los vecinos."
 tags: ["El Cerinal", "Agua potable", "Obras públicas", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 ¡BUENAS NOTICIAS!
 Los trabajos municipales en el sector El Jocote, El Cerinal, se han retomado tras dos semanas de espera, tal como lo confirmaron los vecinos.

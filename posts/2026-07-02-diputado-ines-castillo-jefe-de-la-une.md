@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "DIPUTADO INÉS CASTILLO (jefe de la UNE) le metió papel al Congreso este 1 de julio pidiendo que ya fijen fecha para interpelar a la ministra de Ambiente, Patricia Orantes. Quiere que la señora venga a explicar los desmadres ambientales…"
 tags: ["Inés Castillo", "Congreso de Guatemala", "Política nacional", "Fiscalización ciudadana"]
+sources: []
+noindex: false
 ---
 DIPUTADO INÉS CASTILLO (jefe de la UNE) le metió papel al Congreso este 1 de julio pidiendo que ya fijen fecha para interpelar a la ministra de Ambiente, Patricia Orantes. Quiere que la señora venga a explicar los desmadres ambientales del país y qué ha hecho el ministerio al respecto — todo bien fundamentado con sus artículos constitucionales y su ley orgánica, para que no le digan que anda inventando.
 

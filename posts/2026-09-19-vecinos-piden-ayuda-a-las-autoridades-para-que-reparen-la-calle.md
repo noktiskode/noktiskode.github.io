@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Vecinos piden ayuda a las autoridades para que reparen la calle"
 tags: ["El Pino", "Denuncia ciudadana", "Obras pÃºblicas", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 Vecinos piden ayuda a las autoridades para que reparen la calle
 

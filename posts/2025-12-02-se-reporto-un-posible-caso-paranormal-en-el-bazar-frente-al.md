@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Se reportó un posible caso paranormal en el bazar frente al Parque Barrios en Barberena..."
 tags: ["Parque Barrios", "Mercado y comercio"]
+sources: []
+noindex: false
 ---
 Se reportó un posible caso paranormal en el bazar frente al Parque Barrios en Barberena...
 

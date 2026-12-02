@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡SE LES ACABÓ EL TIEMPO Y LA CALLE SIGUE A MEDIAS!"
 tags: ["El Cerinal", "Obras públicas", "Guatecompras", "Fiscalización ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 ¡SE LES ACABÓ EL TIEMPO Y LA CALLE SIGUE A MEDIAS!
 

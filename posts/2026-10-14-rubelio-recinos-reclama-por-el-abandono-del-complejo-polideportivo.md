@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Así es, amigos: el ex alcalde publicó en sus redes sociales un video en el que cuestiona el estado actual de las instalaciones y critica a las autoridades municipales."
 tags: ["Rubelio Recinos", "Servicios municipales", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 Así es, amigos: el ex alcalde publicó en sus redes sociales un video en el que cuestiona el estado actual de las instalaciones y critica a las autoridades municipales.
 

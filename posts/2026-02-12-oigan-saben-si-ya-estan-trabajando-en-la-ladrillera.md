@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Oigan, ¿saben si ya están trabajando en La Ladrillera?"
 tags: ["La Ladrillera", "Obras públicas", "Fiscalización ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 Oigan, ¿saben si ya están trabajando en La Ladrillera?
 

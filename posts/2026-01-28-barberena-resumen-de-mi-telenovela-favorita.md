@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA  Resumen de mi telenovela favorita"
 tags: ["PolÃ­tica local", "Pepe Rueda", "Lico Cruz", "Transporte", "Transparencia"]
+sources: []
+noindex: false
 ---
 BARBERENA  Resumen de mi telenovela favorita
 

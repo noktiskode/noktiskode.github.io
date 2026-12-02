@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "ANAM reconoce buenas prácticas municipales"
 tags: ["Municipalidad de Barberena", "Agua potable", "Obras pĂºblicas", "EducaciĂ³n"]
+sources: []
+noindex: false
 ---
 ANAM reconoce buenas prácticas municipales
 

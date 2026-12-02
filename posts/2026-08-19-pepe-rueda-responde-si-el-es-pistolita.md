@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PEPE RUEDA RESPONDE SI ÉL ES \"PISTOLITA\""
 tags: ["Pepe Rueda", "Rubelio Recinos", "PolĂ­tica local", "Elecciones 2027", "SĂ¡tira polĂ­tica"]
+sources: []
+noindex: false
 ---
 PEPE RUEDA RESPONDE SI ÉL ES "PISTOLITA"
 

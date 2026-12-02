@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "HOY LLOVIÓ GRACIAS AL ALCALDE"
 tags: ["Pepe Rueda", "Napo Rojas", "Ricardo Alarcón", "Sátira política", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 HOY LLOVIÓ GRACIAS AL ALCALDE
 

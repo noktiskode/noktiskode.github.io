@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Resulta que la gente de Nueva Santa Rosa está de fiesta porque por fin inauguraron su pozo mecánico y toda la tubería para que el agua llegue a las casas. El mejor alcalde, Enrique Arredondo, se puso las pilas junto…"
 tags: ["Nueva Santa Rosa", "Agua potable", "Obras públicas", "COCODE"]
+sources: []
+noindex: false
 ---
 Resulta que la gente de Nueva Santa Rosa está de fiesta porque por fin inauguraron su pozo mecánico y toda la tubería para que el agua llegue a las casas. El mejor alcalde, Enrique Arredondo, se puso las pilas junto con su equipo, porque sabían que la patojada estaba sufriendo por la falta de agua.
 

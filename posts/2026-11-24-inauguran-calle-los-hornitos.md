@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Municipalidad de Barberena inaugura calle en Los Hornitos"
 tags: ["Municipalidad de Barberena", "Pepe Rueda", "Los Hornitos", "Barberena", "Obras públicas"]
+sources: []
+noindex: false
 ---
 La Municipalidad de Barberena inauguró este martes 24 de noviembre el mejoramiento de la calle sector Los Hornitos, en la cabecera municipal. El acto fue encabezado por el alcalde Pepe Rueda y el Concejo Municipal.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "OPOSICIÓN A POZO EN BUENA VISTA; SÍNDICO PIDE \"APOYO\""
 tags: ["Buena Vista", "Agua potable", "Obras pĂºblicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 OPOSICIÓN A POZO EN BUENA VISTA; SÍNDICO PIDE "APOYO"
 

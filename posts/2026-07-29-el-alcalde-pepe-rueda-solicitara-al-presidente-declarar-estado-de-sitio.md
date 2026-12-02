@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL ALCALDE PEPE RUEDA SOLICITARÁ AL PRESIDENTE DECLARAR ESTADO DE SITIO EN BARBERENA"
 tags: ["Pepe Rueda", "Seguridad", "PolĂ­tica local", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 EL ALCALDE PEPE RUEDA SOLICITARÁ AL PRESIDENTE DECLARAR ESTADO DE SITIO EN BARBERENA
 

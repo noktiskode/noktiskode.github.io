@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Multan a repartidor en ELCERINAL mientras la comunidad denuncia meses sin agua"
 tags: ["El Cerinal", "PMT", "Agua potable", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Multan a repartidor en ELCERINAL mientras la comunidad denuncia meses sin agua
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA MUNI FIRMA DOS CONVENIOS DE PAVIMENTACIÓN"
 tags: ["Pepe Rueda", "CODEDE", "El Cerinal", "Obras pĂºblicas", "Transparencia"]
+sources: []
+noindex: false
 ---
 LA MUNI FIRMA DOS CONVENIOS DE PAVIMENTACIÓN
 

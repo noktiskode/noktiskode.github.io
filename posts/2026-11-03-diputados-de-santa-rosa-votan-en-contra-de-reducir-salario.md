@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Diputados de Santa Rosa votan en contra de reducir su salario"
 tags: ["Napo Rojas", "InĂ©s Castillo", "Ricardo AlarcĂ³n", "Congreso de Guatemala", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 Sesión Ordinaria 56 del 3 de noviembre de 2026.
 

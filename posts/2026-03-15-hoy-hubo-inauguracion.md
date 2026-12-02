@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "HOY HUBO INAUGURACIÓN"
 tags: ["Cuilapa", "Obras públicas", "Fiscalización ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 HOY HUBO INAUGURACIÓN
 

@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Santa Rosa ya tiene nuevo comediante. Lo vimos nacer en vivo durante la inauguración de la Calle sector Cruce Boquerón a Cruce Mal País y Laguna, en El Cerinal."
 tags: ["Napo Rojas", "SÃ¡tira polÃ­tica", "El Cerinal", "Congreso de Guatemala", "Obras pÃºblicas"]
+sources: []
+noindex: false
 ---
 Santa Rosa ya tiene nuevo comediante. Lo vimos nacer en vivo durante la inauguración de la Calle sector Cruce Boquerón a Cruce Mal País y Laguna, en El Cerinal.
 

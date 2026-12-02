@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "En la aldea San Juan de Arana se lleva a cabo hoy el caldo de patas con motivo del Día de Verano 2026."
 tags: ["Cuilapa", "Agua potable", "Sátira política"]
+sources: []
+noindex: false
 ---
 En la aldea San Juan de Arana se lleva a cabo hoy el caldo de patas con motivo del Día de Verano 2026.
 

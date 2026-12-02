@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "NUEVO POZO EN SECTOR LA JOYA"
 tags: ["La Joya", "El Cerinal", "Agua potable", "CODEDE", "Guatecompras"]
+sources: []
+noindex: false
 ---
 NUEVO POZO EN SECTOR LA JOYA
 

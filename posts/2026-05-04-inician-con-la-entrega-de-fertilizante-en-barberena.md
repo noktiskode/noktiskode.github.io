@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "INICIAN CON LA ENTREGA DE FERTILIZANTE EN BARBERENA"
 tags: ["Ayuda social", "Guatecompras", "Buena Vista", "Utzumazate", "Transparencia"]
+sources: []
+noindex: false
 ---
 INICIAN CON LA ENTREGA DE FERTILIZANTE EN BARBERENA
 

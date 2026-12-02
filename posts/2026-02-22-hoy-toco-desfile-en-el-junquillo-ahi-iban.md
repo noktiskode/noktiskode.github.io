@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Hoy tocó desfile en El Junquillo."
 tags: ["El Junquillo", "Sátira política", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 Hoy tocó desfile en El Junquillo.
 

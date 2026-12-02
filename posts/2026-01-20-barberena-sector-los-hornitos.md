@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA  Sector Los Hornitos"
 tags: ["Los Hornitos", "Pepe Rueda", "Obras pÃºblicas", "Transparencia"]
+sources: []
+noindex: false
 ---
 BARBERENA  Sector Los Hornitos
 

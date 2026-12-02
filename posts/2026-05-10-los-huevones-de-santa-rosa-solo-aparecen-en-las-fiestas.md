@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LOS HUEVONES DE SANTA ROSA SOLO APARECEN EN LAS FIESTAS"
 tags: ["Napo Rojas", "Ricardo AlarcÃ³n", "Elecciones 2027", "FiscalizaciÃ³n ciudadana", "Obras pÃºblicas"]
+sources: []
+noindex: false
 ---
 LOS HUEVONES DE SANTA ROSA SOLO APARECEN EN LAS FIESTAS
 

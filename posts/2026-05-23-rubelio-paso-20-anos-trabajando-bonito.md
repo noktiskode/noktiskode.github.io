@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "“RUBELIO PASÓ 20 AÑOS TRABAJANDO BONITO”"
 tags: ["Rubelio Recinos", "Sátira política", "Política local"]
+sources: []
+noindex: false
 ---
 “RUBELIO PASÓ 20 AÑOS TRABAJANDO BONITO”
 

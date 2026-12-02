@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "CONTINÚA LA ENTREGA DE FERTILIZANTE"
 tags: ["Ayuda social", "El Cerinal", "Guatecompras", "Transparencia", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 CONTINÚA LA ENTREGA DE FERTILIZANTE
 

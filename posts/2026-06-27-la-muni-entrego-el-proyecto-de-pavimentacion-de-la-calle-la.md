@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La Muni entregó el proyecto de pavimentación de la Calle La Bendición, Sector 4, aldea BuenaVista. Un proyecto hecho en conjunto con los vecinos de esta comunidad."
 tags: ["Pepe Rueda", "Buena Vista", "Obras públicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 La Muni entregó el proyecto de pavimentación de la Calle La Bendición, Sector 4, aldea BuenaVista. Un proyecto hecho en conjunto con los vecinos de esta comunidad.
 

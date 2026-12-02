@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "El Comité de Aldea ElQuebracho, con el apoyo de la municipalidad, trabajaron en el campo de fútbol de la comunidad. También hacen un llamado a no dejar basura en el lugar y a mantenerlo limpio."
 tags: ["El Quebracho", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 El Comité de Aldea ElQuebracho, con el apoyo de la municipalidad, trabajaron en el campo de fútbol de la comunidad. También hacen un llamado a no dejar basura en el lugar y a mantenerlo limpio.

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Ayuda alimentaria en Barberena: ¿quién la recibe y por qué?"
 tags: ["Ayuda social", "COCODE", "Transparencia", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Ayuda alimentaria en Barberena: ¿quién la recibe y por qué?
 

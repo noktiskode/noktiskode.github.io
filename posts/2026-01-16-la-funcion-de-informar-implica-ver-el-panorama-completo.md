@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La función de informar implica ver el panorama completo. Aquí los hechos de la gestión actual, para que el análisis sea basado en datos y no en percepciones."
 tags: ["Obras pÃºblicas", "Agua potable", "Servicios municipales", "Municipalidad de Barberena", "El Cerinal"]
+sources: []
+noindex: false
 ---
 La función de informar implica ver el panorama completo. Aquí los hechos de la gestión actual, para que el análisis sea basado en datos y no en percepciones.
 

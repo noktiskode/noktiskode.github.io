@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Vecinos del Callejón El Amatillo piden túmulos y alumbrado"
 tags: ["El Cerinal", "Pepe Rueda", "Seguridad", "Servicios municipales", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Vecinos del Callejón El Amatillo piden túmulos y alumbrado
 

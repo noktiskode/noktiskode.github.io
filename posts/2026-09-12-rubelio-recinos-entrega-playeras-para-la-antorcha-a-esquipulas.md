@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Hace un par de días, Rubelio Recinos publicó un video a través de su cuenta de Facebook en el que cuenta que estuvo entregando unos escritorios en una comunidad que, según él, vive en situaciones un poco complicadas."
 tags: ["Rubelio Recinos", "Cultura y tradiciones", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 Hace un par de días, Rubelio Recinos publicó un video a través de su cuenta de Facebook en el que cuenta que estuvo entregando unos escritorios en una comunidad que, según él, vive en situaciones un poco complicadas.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "ALDEA EL CERINAL CONTARÁ CON UN TOTAL DE 5 POZOS"
 tags: ["El Cerinal", "Agua potable", "Obras pĂºblicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 ALDEA EL CERINAL CONTARÁ CON UN TOTAL DE 5 POZOS
 

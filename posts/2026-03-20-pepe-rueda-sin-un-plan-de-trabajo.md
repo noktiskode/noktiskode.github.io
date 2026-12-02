@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"PEPE RUEDA, SIN UN PLAN DE TRABAJO\""
 tags: ["Pepe Rueda", "Obras públicas", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 "PEPE RUEDA, SIN UN PLAN DE TRABAJO"
 

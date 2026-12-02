@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿Cuál es tu evaluación general del desempeño de Pepe Rueda Vallejo como alcalde hasta ahora..."
 tags: ["Pepe Rueda", "Transparencia", "FiscalizaciĂ³n ciudadana", "Guatecompras"]
+sources: []
+noindex: false
 ---
 ¿Cuál es tu evaluación general del desempeño de Pepe Rueda Vallejo como alcalde hasta ahora, en particular en lo que respecta a la gestión e inversión de los recursos económicos del municipio?
 

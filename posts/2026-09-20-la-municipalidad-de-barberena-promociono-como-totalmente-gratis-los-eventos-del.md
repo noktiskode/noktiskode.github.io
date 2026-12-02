@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La Municipalidad de Barberena promocionó como “TOTALMENTE GRATIS” los eventos del 13 y 19 de septiembre."
 tags: ["Guatecompras", "Municipalidad de Barberena", "Transparencia", "FiscalizaciÃ³n ciudadana"]
+sources: []
+noindex: false
 ---
 La Municipalidad de Barberena promocionó como “TOTALMENTE GRATIS” los eventos del 13 y 19 de septiembre.
 

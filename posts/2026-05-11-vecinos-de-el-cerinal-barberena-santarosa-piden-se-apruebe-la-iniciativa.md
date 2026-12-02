@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "Vecinos de El Cerinal, Barberena, SantaRosa, piden se apruebe la iniciativa 5558 para convertir la aldea en municipio. El proyecto de ley entró a segundo debate en 2023, la presentó el Ejecutivo al mando de Jimmy Morales en 2019."
 tags: ["El Cerinal", "Congreso de Guatemala", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 Vecinos de El Cerinal, Barberena, SantaRosa, piden se apruebe la iniciativa 5558 para convertir la aldea en municipio. El proyecto de ley entró a segundo debate en 2023, la presentó el Ejecutivo al mando de Jimmy Morales en 2019.

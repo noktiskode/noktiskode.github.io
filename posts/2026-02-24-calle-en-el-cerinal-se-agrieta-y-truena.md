@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Calle en El Cerinal se agrieta y truena"
 tags: ["El Cerinal", "Obras públicas", "CODEDE", "SCEP", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 Calle en El Cerinal se agrieta y truena
 

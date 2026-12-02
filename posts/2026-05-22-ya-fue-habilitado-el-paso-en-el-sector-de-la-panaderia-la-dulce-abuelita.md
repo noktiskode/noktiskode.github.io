@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "YA FUE HABILITADO EL PASO EN EL SECTOR DE LA PANADERÍA LA DULCE ABUELITA"
 tags: ["Pepe Rueda", "Obras públicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 YA FUE HABILITADO EL PASO EN EL SECTOR DE LA PANADERÍA LA DULCE ABUELITA
 

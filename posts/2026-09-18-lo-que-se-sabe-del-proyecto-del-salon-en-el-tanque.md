@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La cosa empezó en octubre de 2025, cuando la Muni de Barberena y el CODEDE de Santa Rosa acordaron construir un nuevo edificio en el lugar donde estaba el anterior. El contrato salió por Q5.25 millones con la empresa Suministro…"
 tags: ["Obras pÃºblicas", "CODEDE", "Municipalidad de Barberena", "Guatecompras", "Transparencia"]
+sources: []
+noindex: false
 ---
 La cosa empezó en octubre de 2025, cuando la Muni de Barberena y el CODEDE de Santa Rosa acordaron construir un nuevo edificio en el lugar donde estaba el anterior. El contrato salió por Q5.25 millones con la empresa Suministro Zurdo, S.A.
 <figure style="margin-bottom:1.5rem;">

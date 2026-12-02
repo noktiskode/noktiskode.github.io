@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Amigo barberenense y santaroseño:"
 tags: ["FiscalizaciĂ³n ciudadana", "Congreso de Guatemala", "Transparencia", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 Amigo barberenense y santaroseño:
 

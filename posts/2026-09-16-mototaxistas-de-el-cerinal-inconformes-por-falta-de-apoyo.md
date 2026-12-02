@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "Mototaxistas de El Cerinal inconformes por falta de apoyo por parte de la Municipalidad de Barberena."
 tags: ["El Cerinal", "Transporte", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Mototaxistas de El Cerinal inconformes por falta de apoyo por parte de la Municipalidad de Barberena.

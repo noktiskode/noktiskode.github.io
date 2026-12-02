@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "RUBELIO RECINOS LLEGÓ A LA ESCUELITA DE EL PINO"
 tags: ["Rubelio Recinos", "Pepe Rueda", "El Pino", "EducaciĂ³n", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 RUBELIO RECINOS LLEGÓ A LA ESCUELITA DE EL PINO
 

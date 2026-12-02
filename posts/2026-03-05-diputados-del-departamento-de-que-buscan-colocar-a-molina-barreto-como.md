@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"Diputados del departamento de SantaRosa que buscan colocar a Molina Barreto como magistrado de la CC a pesar de constantemente demostrar que esta del lado de narcotraficantes, crimen organizado y grandes corruptos."
 tags: ["Inés Castillo", "Napo Rojas", "Ricardo Alarcón", "Congreso de Guatemala", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 "Diputados del departamento de SantaRosa que buscan colocar a Molina Barreto como magistrado de la CC a pesar de constantemente demostrar que esta del lado de narcotraficantes, crimen organizado y grandes corruptos.
 

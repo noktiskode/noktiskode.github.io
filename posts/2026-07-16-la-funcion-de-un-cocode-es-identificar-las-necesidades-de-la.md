@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La función de un COCODE es identificar las necesidades de la comunidad, proponer soluciones y gestionar proyectos de desarrollo social, económico y cultural ante la municipalidad."
 tags: ["COCODE", "Servicios municipales", "FiscalizaciĂ³n ciudadana", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 La función de un COCODE es identificar las necesidades de la comunidad, proponer soluciones y gestionar proyectos de desarrollo social, económico y cultural ante la municipalidad.
 

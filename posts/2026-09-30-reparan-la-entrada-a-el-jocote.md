@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Apareció el COCODE de El Cerinal y dice que los muchachos de la Muni están reparando la entrada a El Jocote."
 tags: ["Ayuda social", "Guatecompras", "COCODE", "El Cerinal", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Apareció el COCODE de El Cerinal y dice que los muchachos de la Muni están reparando la entrada a El Jocote.
 

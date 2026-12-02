@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Barberena está de fiesta, ¡sí señor! Y no es para menos."
 tags: ["Rubelio Recinos", "SĂ¡tira polĂ­tica", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 Barberena está de fiesta, ¡sí señor! Y no es para menos.
 

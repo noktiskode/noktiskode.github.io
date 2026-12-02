@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿PEPE RUEDA CAE MAL?"
 tags: ["Pepe Rueda", "Agua potable", "El Cerinal", "Elecciones 2027", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 ¿PEPE RUEDA CAE MAL?
 

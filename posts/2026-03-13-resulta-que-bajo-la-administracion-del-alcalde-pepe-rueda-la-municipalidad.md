@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Resulta que bajo la administración del Alcalde Pepe Rueda, la Municipalidad de Barberena compró 500 chuchitos a Q6.00 cada uno para el Día de la Mujer. Estamos de acuerdo: para la mujer, lo mejor; pero tampoco es de pasarse de…"
 tags: ["Pepe Rueda", "Fiscalización ciudadana", "Transparencia", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Resulta que bajo la administración del Alcalde Pepe Rueda, la Municipalidad de Barberena compró 500 chuchitos a Q6.00 cada uno para el Día de la Mujer. Estamos de acuerdo: para la mujer, lo mejor; pero tampoco es de pasarse de "generosos" con el pisto del pueblo.
 

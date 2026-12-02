@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Se inauguró la pavimentación de la Calle San Jorge 2 en El Cerinal"
 tags: ["Barberena", "El Cerinal", "Pepe Rueda", "Municipalidad de Barberena", "Obras públicas", "Agua potable"]
+sources: []
+noindex: false
 ---
 Durante la inauguración de la pavimentación de la Calle San Jorge 2, realizada este jueves 26 de noviembre en la aldea El Cerinal, el alcalde de Barberena, Pepe Rueda, dijo que la obra fue posible por la unión del esfuerzo de los vecinos, organizados en una directiva, y el apoyo de la Municipalidad, que aportó materiales y el convoy municipal.
 

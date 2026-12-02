@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PERFORACIÓN DE POZO ALDEAS MONTERROSO Y EL CERINAL"
 tags: ["Monterroso", "El Cerinal", "Agua potable", "CODEDE", "Guatecompras"]
+sources: []
+noindex: false
 ---
 PERFORACIÓN DE POZO ALDEAS MONTERROSO Y EL CERINAL
 

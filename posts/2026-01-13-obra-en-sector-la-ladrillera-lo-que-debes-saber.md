@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "OBRA EN SECTOR LA LADRILLERA – LO QUE DEBES SABER"
 tags: ["La Ladrillera", "Obras pÃºblicas", "FiscalizaciÃ³n ciudadana", "Transparencia", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 OBRA EN SECTOR LA LADRILLERA – LO QUE DEBES SABER
 

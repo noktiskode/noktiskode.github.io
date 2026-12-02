@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Llega ayuda humanitaria a Barberena para familias afectadas por sequía"
 tags: ["Barberena", "Gobernación Departamental", "Pepe Rueda", "Coe Municipal", "Ayuda Humanitaria"]
+sources: []
+noindex: false
 ---
 La Gobernación Departamental de Santa Rosa, junto al COE Municipal, recepcionó la ayuda humanitaria del Gobierno Central en el municipio.
 

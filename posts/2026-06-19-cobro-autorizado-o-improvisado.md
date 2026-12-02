@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿Cobro autorizado o improvisado?"
 tags: ["Mercado y comercio", "Denuncia ciudadana", "Servicios municipales", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 ¿Cobro autorizado o improvisado?
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Napo Rojas solo asistió a alrededor del 40 % de las sesiones del Congreso en 2025"
 tags: ["Napo Rojas", "Congreso de Guatemala", "FiscalizaciÃ³n ciudadana", "PolÃ­tica nacional"]
+sources: []
+noindex: false
 ---
 Napo Rojas solo asistió a alrededor del 40 % de las sesiones del Congreso en 2025
 

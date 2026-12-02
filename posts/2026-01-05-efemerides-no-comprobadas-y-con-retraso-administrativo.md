@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EFEMÉRIDES (No comprobadas y con retraso administrativo)"
 tags: ["Napo Rojas", "Congreso de Guatemala", "SÃ¡tira polÃ­tica", "FiscalizaciÃ³n ciudadana"]
+sources: []
+noindex: false
 ---
 EFEMÉRIDES (No comprobadas y con retraso administrativo)
 

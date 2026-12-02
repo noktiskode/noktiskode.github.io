@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA ESCUELA QUE \"ESPERÓ\" 10 AÑOS Y SE PAGÓ CON TUS IMPUESTOS"
 tags: ["El Junquillo", "CODEDE", "Educación", "Fiscalización ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 LA ESCUELA QUE "ESPERÓ" 10 AÑOS Y SE PAGÓ CON TUS IMPUESTOS
 

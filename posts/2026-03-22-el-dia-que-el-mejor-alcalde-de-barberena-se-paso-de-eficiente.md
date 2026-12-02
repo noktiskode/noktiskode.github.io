@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL DÍA QUE EL MEJOR ALCALDE DE BARBERENA SE PASÓ (DE EFICIENTE)"
 tags: ["Pepe Rueda", "Sátira política", "Transparencia", "Agua potable"]
+sources: []
+noindex: false
 ---
 EL DÍA QUE EL MEJOR ALCALDE DE BARBERENA SE PASÓ (DE EFICIENTE)
 

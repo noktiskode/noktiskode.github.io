@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Así es, amigos, los mejores alcaldes y el futuro alcalde se fueron a celebrar con la patojada. A través de sus redes sociales dejaron un par de mensajes muy emotivos que hasta hicieron que se me salieran los mocos."
 tags: ["Jorge Cruz", "Pepe Rueda", "Rubelio Recinos", "SÃ¡tira polÃ­tica"]
+sources: []
+noindex: false
 ---
 Así es, amigos, los tres se fueron a celebrar con la patojada. A través de sus redes sociales dejaron un par de mensajes muy emotivos que hasta hicieron que se me salieran los mocos.
 

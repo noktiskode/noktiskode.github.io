@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Barberena: Los muchachos de la Muni salieron desde tempranito a echar punta. ¿El motivo? Tapar un par de hoyos por la entrada al pueblo."
 tags: ["Obras pĂºblicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Barberena: Los muchachos de la Muni salieron desde tempranito a echar punta. ¿El motivo? Tapar un par de hoyos por la entrada al pueblo.
 

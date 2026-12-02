@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Barberena  Robo en el parqueo de La Maxi Despensa en Plaza Barberena"
 tags: ["Seguridad", "Denuncia ciudadana", "Mercado y comercio"]
+sources: []
+noindex: false
 ---
 Barberena  Robo en el parqueo de La Maxi Despensa en Plaza Barberena
 

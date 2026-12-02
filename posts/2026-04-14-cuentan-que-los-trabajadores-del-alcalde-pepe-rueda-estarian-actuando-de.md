@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Cuentan que los trabajadores del alcalde Pepe Rueda estarían actuando de forma desordenada en la distribución de agua en el callejón Los Morenos, dejando algunas casas abastecidas y otras no, además de dar distintas excusas para no completar el recorrido."
 tags: ["Agua potable", "Servicios municipales", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Cuentan que los trabajadores del alcalde Pepe Rueda estarían actuando de forma desordenada en la distribución de agua en el callejón Los Morenos, dejando algunas casas abastecidas y otras no, además de dar distintas excusas para no completar el recorrido.
 

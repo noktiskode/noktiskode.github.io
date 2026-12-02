@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "HACEN UN LLAMADO AL ALCALDE PEPE RUEDA"
 tags: ["El Boquerón", "Pepe Rueda", "Denuncia ciudadana", "Obras públicas"]
+sources: []
+noindex: false
 ---
 HACEN UN LLAMADO AL ALCALDE PEPE RUEDA
 

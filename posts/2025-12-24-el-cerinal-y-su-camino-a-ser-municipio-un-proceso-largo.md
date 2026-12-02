@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL CERINAL Y SU CAMINO A SER MUNICIPIO: UN PROCESO LARGO, CUESTIONADO Y AÚN SIN RESPUESTAS"
 tags: ["El Cerinal", "Congreso de Guatemala", "PolĂ­tica local", "Transparencia"]
+sources: []
+noindex: false
 ---
 EL CERINAL Y SU CAMINO A SER MUNICIPIO: UN PROCESO LARGO, CUESTIONADO Y AÚN SIN RESPUESTAS
 

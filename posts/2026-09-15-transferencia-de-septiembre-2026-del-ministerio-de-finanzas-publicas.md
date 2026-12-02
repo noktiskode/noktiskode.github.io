@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La Municipalidad de Barberena recibió Q4,187,251.21 en la transferencia de septiembre 2026 del Ministerio de Finanzas Públicas, efectiva desde el 11 de septiembre."
 tags: ["Municipalidad de Barberena", "Transparencia"]
+sources: []
+noindex: false
 ---
 La Municipalidad de Barberena recibió Q4,187,251.21 en la transferencia de septiembre 2026 del Ministerio de Finanzas Públicas, efectiva desde el 11 de septiembre.
 

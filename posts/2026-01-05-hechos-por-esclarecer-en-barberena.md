@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Hechos por esclarecer en Barberena"
 tags: ["Pepe Rueda", "Municipalidad de Barberena", "Seguridad", "Transparencia"]
+sources: []
+noindex: false
 ---
 Hechos por esclarecer en Barberena
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿LA CALLE LA TORRE, PARA CUÁNDO?"
 tags: ["El Pino", "Pepe Rueda", "Obras públicas", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 ¿LA CALLE LA TORRE, PARA CUÁNDO?
 

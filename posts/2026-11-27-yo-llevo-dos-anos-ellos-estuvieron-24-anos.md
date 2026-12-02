@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Alcalde Pepe Rueda responde a críticas sobre agua en Barberena"
 tags: ["Pepe Rueda", "Municipalidad de Barberena", "La Llamarada", "Agua Potable", "Política local", "Barberena"]
+sources: []
+noindex: false
 ---
 "Yo llevo dos años. Ellos estuvieron 24 años"
 

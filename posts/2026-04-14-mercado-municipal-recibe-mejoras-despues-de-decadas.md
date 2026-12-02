@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "MERCADO MUNICIPAL RECIBE MEJORAS DESPUÉS DE DÉCADAS"
 tags: ["Mercado y comercio", "Obras pÃºblicas", "Pepe Rueda", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 MERCADO MUNICIPAL RECIBE MEJORAS DESPUÉS DE DÉCADAS
 

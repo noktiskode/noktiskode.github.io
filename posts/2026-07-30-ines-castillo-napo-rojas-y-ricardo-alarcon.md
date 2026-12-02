@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "INÉS CASTILLO, NAPO ROJAS Y RICARDO ALARCÓN: siguen demostrando que quieren vivir del pueblo de Guatemala a toda costa"
 tags: ["InĂ©s Castillo", "Napo Rojas", "Ricardo AlarcĂ³n", "Congreso de Guatemala", "PolĂ­tica nacional"]
+sources: []
+noindex: false
 ---
 INÉS CASTILLO, NAPO ROJAS Y RICARDO ALARCÓN: siguen demostrando que quieren vivir del pueblo de Guatemala a toda costa
 

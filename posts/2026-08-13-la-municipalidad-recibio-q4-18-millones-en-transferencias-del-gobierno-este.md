@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA MUNICIPALIDAD RECIBIÓ Q4.18 MILLONES EN TRANSFERENCIAS DEL GOBIERNO ESTE 13 DE AGOSTO"
 tags: ["Municipalidad de Barberena", "Transparencia"]
+sources: []
+noindex: false
 ---
 LA MUNICIPALIDAD RECIBIÓ Q4.18 MILLONES EN TRANSFERENCIAS DEL GOBIERNO ESTE 13 DE AGOSTO
 

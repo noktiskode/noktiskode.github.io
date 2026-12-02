@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Municipalidad de Barberena entrega pavimentación del callejón El Nuevo Amanecer"
 tags: ["Municipalidad de Barberena", "El Cerinal", "Pepe Rueda", "Obras públicas", "Agua potable", "Barberena"]
+sources: []
+noindex: false
 ---
 El domingo 29 de noviembre, la municipalidad de Barberena y vecinos entregaron la pavimentación del callejón El Nuevo Amanecer en aldea El Cerinal, junto con un nuevo sistema de conducción de agua.
 

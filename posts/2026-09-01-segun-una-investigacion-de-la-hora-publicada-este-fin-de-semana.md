@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Según una investigación de La Hora publicada este fin de semana, Santa Rosa aparece como \"el caso más visible\" de la nueva estrategia de fichajes del Partido Unionista rumbo a 2027. Y Barberena aparece nombrado directamente."
 tags: ["Pepe Rueda", "Napo Rojas", "Ricardo AlarcĂ³n", "Elecciones 2027", "PolĂ­tica nacional"]
+sources: []
+noindex: false
 ---
 Según una investigación de La Hora publicada este fin de semana, Santa Rosa aparece como "el caso más visible" de la nueva estrategia de fichajes del Partido Unionista rumbo a 2027. Y Barberena aparece nombrado directamente.
 

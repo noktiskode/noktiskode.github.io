@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "VUELVE EL FERTILIZANTE 2026"
 tags: ["Ayuda social", "Transparencia", "Guatecompras", "COCODE", "FiscalizaciÃ³n ciudadana"]
+sources: []
+noindex: false
 ---
 VUELVE EL FERTILIZANTE 2026
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Entregan pavimentación y nueva red de agua en el Callejón San Antonio, El Jocote (El Cerinal)"
 tags: ["Pepe Rueda", "El Cerinal", "Agua potable", "Obras pĂºblicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Entregan pavimentación y nueva red de agua en el Callejón San Antonio, El Jocote (El Cerinal)
 

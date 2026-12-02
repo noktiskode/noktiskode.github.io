@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El pasado, presente y el futuro de Barberena en el día del cariño.\nRubelito, Pepito y Jorgito."
 tags: ["Sátira política", "Elecciones 2027", "Rubelio Recinos", "Pepe Rueda", "Jorge Cruz"]
+sources: []
+noindex: false
 ---
 El pasado, presente y el futuro de Barberena en el día del cariño.
 Rubelito, Pepito y Jorgito.

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡Esto ya es el colmo!\nUn poco de respeto para nuestra autoridad municipal. No puedo creer que la gente sea tan fijada... ¿Acaso no ven que la papa tiene las manchas del lado izquierdo y el señor no?"
 tags: ["SÃ¡tira polÃ­tica", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 ¡Esto ya es el colmo!
 Un poco de respeto para nuestra autoridad municipal. No puedo creer que la gente sea tan fijada... ¿Acaso no ven que la papa tiene las manchas del lado izquierdo y el señor no?

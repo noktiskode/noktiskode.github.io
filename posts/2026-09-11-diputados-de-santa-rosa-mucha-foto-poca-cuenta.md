@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "DIPUTADOS DE SANTA ROSA: MUCHA FOTO, POCA CUENTA"
 tags: ["InĂ©s Castillo", "Napo Rojas", "Ricardo AlarcĂ³n", "Congreso de Guatemala", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 DIPUTADOS DE SANTA ROSA: MUCHA FOTO, POCA CUENTA
 

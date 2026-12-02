@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Napo Rojas pide más seguridad en Santa Rosa"
 tags: ["Napo Rojas", "Seguridad", "Congreso de Guatemala"]
+sources: []
+noindex: false
 ---
 El diputado por Santa Rosa, Napo Rojas, dijo que citó este martes en el Congreso a autoridades de Gobernación, del Ministerio de la Defensa, del INACIF y al director de la PNC, Erick Osoy, por el aumento de la inseguridad en el departamento. Según su publicación, contó con la presencia del alcalde de Barberena, el tío Chepe.
 

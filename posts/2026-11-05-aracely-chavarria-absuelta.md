@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Exdiputada Aracely Chavarría queda absuelta de condena"
 tags: ["PolĂ­tica nacional", "Congreso de Guatemala"]
+sources: []
+noindex: false
 ---
 La Sala Primera de Apelaciones dejó sin efecto la condena contra tres exdiputados guatemaltecos (Ronald Arango, Aracely Chavarría y Humberto Sosa).
 

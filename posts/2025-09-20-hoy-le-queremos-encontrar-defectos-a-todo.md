@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "HOY LE QUEREMOS ENCONTRAR DEFECTOS A TODO"
 tags: ["Mercado y comercio", "Transporte", "Denuncia ciudadana", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 HOY LE QUEREMOS ENCONTRAR DEFECTOS A TODO
 

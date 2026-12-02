@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿Y LA RETROEXCAVADORA TAMBIÉN APLICA?"
 tags: ["Utzumazate", "La Ladrillera", "Obras pÃºblicas", "Municipalidad de Barberena", "FiscalizaciÃ³n ciudadana"]
+sources: []
+noindex: false
 ---
 ¿Y LA RETROEXCAVADORA TAMBIÉN APLICA?
 

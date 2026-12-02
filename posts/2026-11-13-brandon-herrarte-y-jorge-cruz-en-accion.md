@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Brandon Herrarte y Jorge Cruz en acción"
 tags: ["Jorge Cruz", "SĂ¡tira polĂ­tica", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 "No todos los superhéroes llevan capa ni tienen superpoderes; algunos simplemente tienen un corazón enorme y ayudan sin esperar nada a cambio."
 

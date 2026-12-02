@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El amigo de todos, hace no mucho, llevó bolsas de verduras a los vecinos de aldea El Junquillo."
 tags: ["Rubelio Recinos", "El Junquillo", "Monterroso", "Ayuda social", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 El amigo de todos, hace no mucho, llevó bolsas de verduras a los vecinos de aldea El Junquillo.
 

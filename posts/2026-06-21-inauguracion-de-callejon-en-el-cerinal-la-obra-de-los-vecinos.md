@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "INAUGURACIÓN DE CALLEJÓN EN EL CERINAL: LA OBRA, DE LOS VECINOS. LAS FOTOS, DE NAPO ROJAS."
 tags: ["Napo Rojas", "El Cerinal", "Obras públicas", "Elecciones 2027", "Sátira política"]
+sources: []
+noindex: false
 ---
 INAUGURACIÓN DE CALLEJÓN EN EL CERINAL: LA OBRA, DE LOS VECINOS. LAS FOTOS, DE NAPO ROJAS.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "En las siguientes capturas pueden consultar los proyectos registrados en el portal del SISCODE correspondientes a los años 2024, 2025 y 2026."
 tags: ["Transparencia", "FiscalizaciÃ³n ciudadana", "Obras pÃºblicas", "CODEDE"]
+sources: []
+noindex: false
 ---
 En las siguientes capturas pueden consultar los proyectos registrados en el portal del SISCODE correspondientes a los años 2024, 2025 y 2026.
 

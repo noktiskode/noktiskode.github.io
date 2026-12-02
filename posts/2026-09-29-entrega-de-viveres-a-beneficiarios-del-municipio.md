@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿Cómo les está yendo con la entrega de víveres que según dicen los beneficiarios, está siendo coordinada por la Muni y los COCODE?"
 tags: ["Ayuda social", "Municipalidad de Barberena", "COCODE", "FiscalizaciÃ³n ciudadana"]
+sources: []
+noindex: false
 ---
 ¿Cómo les está yendo con la entrega de víveres que según dicen los beneficiarios, está siendo coordinada por la Muni y los COCODE?
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Mientras otros solo hablan y se lanzan indirectas, el viejón —el mejor alcalde de Barberena— guarda silencio, como todo un caballero, y se mantiene alejado de los chismes que puedan ensuciar su imagen. Porque es lo que un hombre hace."
 tags: ["Rubelio Recinos", "Pepe Rueda", "Jorge Cruz", "Elecciones 2027", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 Mientras otros solo hablan y se lanzan indirectas, el viejón —el mejor alcalde de Barberena— guarda silencio, como todo un caballero, y se mantiene alejado de los chismes que puedan ensuciar su imagen. Porque es lo que un hombre hace.
 

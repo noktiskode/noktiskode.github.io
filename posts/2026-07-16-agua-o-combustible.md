@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿Agua o combustible? Vecinos reportan diésel saliendo del chorro"
 tags: ["Agua potable", "Denuncia ciudadana", "Salud", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 ¿Agua o combustible? Vecinos reportan diésel saliendo del chorro
 

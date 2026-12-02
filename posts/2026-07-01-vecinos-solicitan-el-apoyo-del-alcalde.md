@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "VECINOS SOLICITAN EL APOYO DEL ALCALDE"
 tags: ["El Pino", "Pepe Rueda", "Denuncia ciudadana", "Servicios municipales", "Obras públicas"]
+sources: []
+noindex: false
 ---
 VECINOS SOLICITAN EL APOYO DEL ALCALDE
 

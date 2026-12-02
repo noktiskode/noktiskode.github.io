@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "Por fin pusieron a trabajar a Koki Melgar... hoy sí que se está ganando el sueldo... ¡y eso que parecía misión imposible!"
 tags: ["SĂ¡tira polĂ­tica", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Por fin pusieron a trabajar a Koki Melgar... hoy sí que se está ganando el sueldo... ¡y eso que parecía misión imposible!

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡Vaya relajo con lo del pasaje, los bloqueos y la subida de los combustibles! La mera verdad es que la situación está fregada."
 tags: ["PolĂ­tica nacional", "Congreso de Guatemala", "Transporte"]
+sources: []
+noindex: false
 ---
 ¡Vaya relajo con lo del pasaje, los bloqueos y la subida de los combustibles! La mera verdad es que la situación está fregada.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "A través de sus redes sociales, el exalcalde compartió una publicación: \"Hoy estuvimos cerca de las familias para conocer de primera mano lo que están viviendo y brindarles un poco de apoyo ante esta necesidad. Una realidad que merece ser…"
 tags: ["Rubelio Recinos", "Agua potable", "Denuncia ciudadana", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 A través de sus redes sociales, el exalcalde compartió una publicación:
 "Hoy estuvimos cerca de las familias para conocer de primera mano lo que están viviendo y brindarles un poco de apoyo ante esta necesidad. Una realidad que merece ser escuchada."

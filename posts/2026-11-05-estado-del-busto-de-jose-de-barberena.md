@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Busto del licenciado José de Barberena en mal estado"
 tags: ["Historia local", "Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 El busto del licenciado José de Barberena, personaje del que el municipio toma su nombre, se encuentra en la entrada de Barberena y presenta un notable deterioro: grietas que alcanzan la parte superior de la cabeza, fractura en el cuello, desprendimiento de yeso y pérdida de pintura.
 

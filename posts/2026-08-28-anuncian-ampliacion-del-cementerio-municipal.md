@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El alcalde de Barberena informó sobre trabajos de mantenimiento en el Cementerio Municipal del casco urbano y anunció la habilitación de un nuevo espacio para ampliar el área disponible."
 tags: ["Municipalidad de Barberena", "Pepe Rueda", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 El alcalde de Barberena informó sobre trabajos de mantenimiento en el Cementerio Municipal del casco urbano y anunció la habilitación de un nuevo espacio para ampliar el área disponible.
 

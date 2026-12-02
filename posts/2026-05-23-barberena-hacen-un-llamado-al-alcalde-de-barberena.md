@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Barberena  HACEN UN LLAMADO AL ALCALDE DE BARBERENA"
 tags: ["Denuncia ciudadana", "Servicios municipales", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Barberena  HACEN UN LLAMADO AL ALCALDE DE BARBERENA
 

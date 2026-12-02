@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Rubelio Recinos, exalcalde de Barberena, acompañado de su hija, entregó hoy una libra de pescado a personas que se encontraban en el sector conocido como \"Las Chileras\", lugar de vendedoras de chiles y comida en general."
 tags: ["Rubelio Recinos", "Ayuda social", "Mercado y comercio", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 Rubelio Recinos, exalcalde de Barberena, acompañado de su hija, entregó hoy una libra de pescado a personas que se encontraban en el sector conocido como "Las Chileras", lugar de vendedoras de chiles y comida en general.
 

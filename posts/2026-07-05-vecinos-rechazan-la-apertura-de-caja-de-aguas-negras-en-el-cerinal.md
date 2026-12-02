@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "VECINOS RECHAZAN LA APERTURA DE CAJA DE AGUAS NEGRAS EN EL CERINAL"
 tags: ["El Cerinal", "Denuncia ciudadana", "Servicios municipales", "Salud"]
+sources: []
+noindex: false
 ---
 VECINOS RECHAZAN LA APERTURA DE CAJA DE AGUAS NEGRAS EN EL CERINAL
 

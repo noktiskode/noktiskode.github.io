@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA CARRERA MÁS CARA DE BARBERENA"
 tags: ["Transparencia", "FiscalizaciÃ³n ciudadana", "Agua potable", "Pepe Rueda", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 LA CARRERA MÁS CARA DE BARBERENA
 

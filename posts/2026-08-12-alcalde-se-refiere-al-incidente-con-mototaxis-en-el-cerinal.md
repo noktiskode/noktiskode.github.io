@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Alcalde se refiere al incidente con mototaxis en El Cerinal"
 tags: ["Pepe Rueda", "PMT", "El Cerinal", "Seguridad", "Transporte"]
+sources: []
+noindex: false
 ---
 Alcalde se refiere al incidente con mototaxis en El Cerinal
 

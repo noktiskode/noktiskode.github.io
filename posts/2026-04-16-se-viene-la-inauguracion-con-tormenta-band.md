@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡SE VIENE LA INAUGURACIÓN CON TORMENTA BAND!"
 tags: ["San NicolÃ¡s", "Obras pÃºblicas", "Pepe Rueda", "Rubelio Recinos", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 ¡SE VIENE LA INAUGURACIÓN CON TORMENTA BAND!
 

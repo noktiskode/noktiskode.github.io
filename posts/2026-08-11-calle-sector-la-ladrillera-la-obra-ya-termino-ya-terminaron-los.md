@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Calle Sector La Ladrillera: la obra ya terminó"
 tags: ["La Ladrillera", "CODEDE", "Obras pĂºblicas", "FiscalizaciĂ³n ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 Calle Sector La Ladrillera: la obra ya terminó
 

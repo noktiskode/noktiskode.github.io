@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡VENDO, CAMBIO Y COMPRO!"
 tags: ["Jorge Cruz", "Pepe Rueda", "Rubelio Recinos", "Sátira política", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 ¡VENDO, CAMBIO Y COMPRO!
 

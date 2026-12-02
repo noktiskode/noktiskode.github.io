@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "VECINA INDIGNADA POR CEPO DE Q500 QUE LE COLOCÓ LA PMT DE BARBERENA"
 tags: ["PMT", "Denuncia ciudadana", "Servicios municipales", "Transporte"]
+sources: []
+noindex: false
 ---
 VECINA INDIGNADA POR CEPO DE Q500 QUE LE COLOCÓ LA PMT DE BARBERENA
 

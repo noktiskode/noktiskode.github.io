@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La Muni entregó hoy, 8 de octubre, 1,300 metros de calle pavimentada, con cuneta, bordillo, señalización e iluminación, entre Cruce Boquerón y Cruce Mal País y Laguna. Según el proyecto, beneficiará a unas 2,000 personas."
 tags: ["Obras pÃºblicas", "El Cerinal", "Pepe Rueda", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 La Muni entregó hoy, 8 de octubre, 1,300 metros de calle pavimentada, con cuneta, bordillo, señalización e iluminación, entre Cruce Boquerón y Cruce Mal País y Laguna. Según el proyecto, beneficiará a unas 2,000 personas.
 

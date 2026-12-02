@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL DÍA QUE PEPE ATRAPÓ UN THERIAN"
 tags: ["Sátira política", "Pepe Rueda", "Elecciones 2027", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 EL DÍA QUE PEPE ATRAPÓ UN THERIAN
 

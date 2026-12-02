@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Entregan ayuda humanitaria a familias afectadas por la variabilidad climática"
 tags: ["Ayuda humanitaria", "Coe Departamental", "Pepe Rueda", "Gobernación Santa Rosa", "Coe Municipal", "Barberena"]
+sources: []
+noindex: false
 ---
 Gobernación Santa Rosa informa que ya se entregó ayuda humanitaria a familias afectadas por la variabilidad climática, como parte de las gestiones del COE Departamental, en coordinación con el COE Municipal de Barberena. En la actividad estuvo presente el alcalde de Barberena, Pepe Rueda.
 

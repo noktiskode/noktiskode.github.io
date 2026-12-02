@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Lico Cruz denuncia falta de servicios básicos en Barberena"
 tags: ["Lico Cruz", "Barberena", "Agua Potable", "Seguridad", "Carreteras", "Política Local", "Inés Castillo", "Napo Rojas", "Ricardo Alarcón"]
+sources: []
+noindex: false
 ---
 Federico Fulgencio Cruz Suárez, conocido como Lico Cruz, volvió a hablar después de un tiempo. Dijo que se ausentó por problemas serios y que no puede callar mientras, según él, los vecinos de Barberena carecen de servicios básicos.
 

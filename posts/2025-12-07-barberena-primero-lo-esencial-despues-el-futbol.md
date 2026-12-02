@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA:"
 tags: ["El Cerinal", "Nueva Santa Rosa", "Pepe Rueda", "Servicios municipales", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 BARBERENA:
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LETRINA GIGANTE\nUn alien  nos regaló esta postal. Atrás, la pasarela remozada de casi un millón de quetzales que está siendo utilizada como letrina."
 tags: ["Obras públicas", "Denuncia ciudadana", "Sátira política"]
+sources: []
+noindex: false
 ---
 LETRINA GIGANTE
 Un alien  nos regaló esta postal. Atrás, la pasarela remozada de casi un millón de quetzales que está siendo utilizada como letrina.

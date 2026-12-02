@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Sobre percepciones... y realidades"
 tags: ["SĂ¡tira polĂ­tica", "Congreso de Guatemala", "FiscalizaciĂ³n ciudadana"]
+sources: []
+noindex: false
 ---
 Sobre percepciones... y realidades
 

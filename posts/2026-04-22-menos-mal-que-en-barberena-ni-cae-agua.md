@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡Menos mal que en Barberena ni cae agua!  Solo falta que nos quieran quitar el tren de aseo por un servicio que ni recibimos completo."
 tags: ["Agua potable", "Congreso de Guatemala", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 ¡Menos mal que en Barberena ni cae agua!  Solo falta que nos quieran quitar el tren de aseo por un servicio que ni recibimos completo.
 

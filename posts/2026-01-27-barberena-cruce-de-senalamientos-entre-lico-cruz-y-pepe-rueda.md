@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA  Cruce de señalamientos entre Lico Cruz y Pepe Rueda"
 tags: ["Pepe Rueda", "PolÃ­tica local", "Transparencia", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 BARBERENA  Cruce de señalamientos entre Lico Cruz y Pepe Rueda
 

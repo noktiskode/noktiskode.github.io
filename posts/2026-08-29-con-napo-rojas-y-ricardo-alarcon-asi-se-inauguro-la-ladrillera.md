@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "CON NAPO ROJAS Y RICARDO ALARCÓN: ASÍ SE INAUGURÓ LA LADRILLERA"
 tags: ["La Ladrillera", "Napo Rojas", "Ricardo AlarcĂ³n", "CODEDE", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 CON NAPO ROJAS Y RICARDO ALARCÓN: ASÍ SE INAUGURÓ LA LADRILLERA
 

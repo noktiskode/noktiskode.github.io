@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Alcalde Pepe Rueda responde a críticos en acto de pavimentación"
 tags: ["Pepe Rueda", "Municipalidad de Barberena", "El Cerinal", "Política local", "Obras públicas"]
+sources: []
+noindex: false
 ---
 Durante el acto de colocación de la primera piedra del proyecto de pavimentación de la calle Coguasa, en la aldea El Cerinal, el alcalde Pepe Rueda también dedicó parte de su discurso a responder a sus críticos y cuestionar a las anteriores administraciones municipales.
 

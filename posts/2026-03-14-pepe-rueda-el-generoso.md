@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PEPE RUEDA, “EL GENEROSO”"
 tags: ["Pepe Rueda", "Educación", "Agua potable", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 PEPE RUEDA, “EL GENEROSO”
 

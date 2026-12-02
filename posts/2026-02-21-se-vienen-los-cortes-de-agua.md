@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "SE VIENEN LOS CORTES DE AGUA"
 tags: ["Agua potable", "El Cerinal", "Pepe Rueda", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 SE VIENEN LOS CORTES DE AGUA
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡LA INEFICIENCIA DEL GOBIERNO Y DE LOS DIPUTADOS!"
 tags: ["PolĂ­tica nacional", "Congreso de Guatemala"]
+sources: []
+noindex: false
 ---
 ¡LA INEFICIENCIA DEL GOBIERNO Y DE LOS DIPUTADOS!
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿POR QUÉ SEGUIMOS DEPENDIENDO DEL POZO DE MAL PAÍS?"
 tags: ["Agua potable", "El Cerinal", "Guatecompras", "Transparencia", "FiscalizaciÃ³n ciudadana"]
+sources: []
+noindex: false
 ---
 ¿POR QUÉ SEGUIMOS DEPENDIENDO DEL POZO DE MAL PAÍS?
 

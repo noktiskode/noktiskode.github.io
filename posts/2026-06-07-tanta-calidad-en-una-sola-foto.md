@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "TANTA CALIDAD EN UNA SOLA FOTO\nEn la imagen: la futura presidenta de Guatemala, el mejor diputado de Santa Rosa y el mejor alcalde de Barberena."
 tags: ["Sátira política", "Política nacional", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 TANTA CALIDAD EN UNA SOLA FOTO
 En la imagen: la futura presidenta de Guatemala, el mejor diputado de Santa Rosa y el mejor alcalde de Barberena.

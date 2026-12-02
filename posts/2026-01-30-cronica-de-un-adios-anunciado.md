@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "CRÓNICA DE UN ADIÓS ANUNCIADO:\nEl michi que mandó el sillón al basurero"
 tags: ["Servicios municipales", "El Cerinal"]
+sources: []
+noindex: false
 ---
 CRÓNICA DE UN ADIÓS ANUNCIADO:
 El michi que mandó el sillón al basurero

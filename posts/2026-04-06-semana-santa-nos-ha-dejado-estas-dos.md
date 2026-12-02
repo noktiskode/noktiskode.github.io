@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Semana Santa nos ha dejado estas dos postales, una en el sector de panadería La Dulce Abuelita y la otra en La Ladrillera. La falta de señalización, la tubería expuesta y un pozo colapsado son evidentes; días atrás, un tráiler…"
 tags: ["La Ladrillera", "Obras públicas", "Fiscalización ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 Semana Santa nos ha dejado estas dos postales, una en el sector de panadería La Dulce Abuelita y la otra en La Ladrillera. La falta de señalización, la tubería expuesta y un pozo colapsado son evidentes; días atrás, un tráiler se quedó atascado precisamente en este lugar, lo que demuestra que el terreno no tiene la capacidad de carga necesaria.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Durante un recorrido por una comunidad del municipio, Rubelio Recinos conversó con varios vecinos sobre la situación del agua potable en la zona."
 tags: ["Rubelio Recinos", "Agua potable", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 Durante un recorrido por una comunidad del municipio, Rubelio Recinos conversó con varios vecinos sobre la situación del agua potable en la zona.
 

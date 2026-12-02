@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿EL CERINAL SE CONVERTIRÁ EN MUNICIPIO HOY?"
 tags: ["El Cerinal", "Congreso de Guatemala", "Guatecompras", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 ¿EL CERINAL SE CONVERTIRÁ EN MUNICIPIO HOY?
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El diputado por Santa Rosa, Inés Castillo, respondió así hace unas horas al ser cuestionado..."
 tags: ["InÃ©s Castillo", "Congreso de Guatemala", "PolÃ­tica nacional"]
+sources: []
+noindex: false
 ---
 El diputado por Santa Rosa, Inés Castillo, respondió así hace unas horas al ser cuestionado sobre qué pasará con el dinero que reciben las municipalidades por medio del IVA, ante la posible exoneración temporal de impuestos a los combustibles:
 

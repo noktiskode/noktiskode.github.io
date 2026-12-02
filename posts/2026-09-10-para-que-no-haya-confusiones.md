@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PARA QUE NO HAYA CONFUSIONES"
 tags: ["Municipalidad de Barberena", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 PARA QUE NO HAYA CONFUSIONES
 

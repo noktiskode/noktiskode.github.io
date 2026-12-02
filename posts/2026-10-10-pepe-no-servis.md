@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"Pepe, no servís. Mirá, y el otro lado está tapado; los carros pequeños rompen el bómper. Pensá, mano\", comentó un vecino en un grupo de Facebook."
 tags: ["Pepe Rueda", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Publicación original:
 [Grupo de Facebook](https://www.facebook.com/groups/978197339763326/permalink/1825536438362741/)

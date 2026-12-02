@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA CALLE DE SAN NICOLÁS YA ES VÍA ALTERNA HACIA EL CERINAL, EL CASCO URBANO Y FRAIJANES"
 tags: ["San Nicolás", "Obras públicas", "Guatecompras", "Transporte"]
+sources: []
+noindex: false
 ---
 LA CALLE DE SAN NICOLÁS YA ES VÍA ALTERNA HACIA EL CERINAL, EL CASCO URBANO Y FRAIJANES
 

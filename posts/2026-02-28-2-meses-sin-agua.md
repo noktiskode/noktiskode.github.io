@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "2 MESES SIN AGUA"
 tags: ["El Cerinal", "Agua potable", "COCODE", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 2 MESES SIN AGUA
 

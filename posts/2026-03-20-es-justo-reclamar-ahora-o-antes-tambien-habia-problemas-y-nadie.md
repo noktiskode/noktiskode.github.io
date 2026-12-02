@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿ES JUSTO RECLAMAR AHORA O ANTES TAMBIÉN HABÍA PROBLEMAS Y NADIE DECÍA NADA?"
 tags: ["Rubelio Recinos", "Política local", "Obras públicas"]
+sources: []
+noindex: false
 ---
 ¿ES JUSTO RECLAMAR AHORA O ANTES TAMBIÉN HABÍA PROBLEMAS Y NADIE DECÍA NADA?
 

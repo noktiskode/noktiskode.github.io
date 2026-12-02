@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA MUNI FIRMA CONVENIO PARA PROYECTO EN LA CALLE COGUASA, EL CERINAL"
 tags: ["El Cerinal", "Obras públicas", "Guatecompras", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 LA MUNI FIRMA CONVENIO PARA PROYECTO EN LA CALLE COGUASA, EL CERINAL
 

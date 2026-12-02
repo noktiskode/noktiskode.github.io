@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Los amigos del Zuma se quedaron sin su baile de la calle. Algunos comentan que la razón sería que quien organizaba la actividad es seguidor del exalcalde..."
 tags: ["Utzumazate", "COCODE", "Cultura y tradiciones", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 Los amigos del Zuma se quedaron sin su baile de la calle. Algunos comentan que la razón sería que quien organizaba la actividad es seguidor del exalcalde. Pero… ¿qué dice el organizador?
 

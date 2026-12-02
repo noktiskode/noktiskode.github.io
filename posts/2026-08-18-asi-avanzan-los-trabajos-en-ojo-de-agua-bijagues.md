@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Así avanzan los trabajos en Ojo de Agua, Bijagues"
 tags: ["Bijagues", "Guatecompras", "Obras pĂºblicas", "Transparencia", "FiscalizaciĂ³n ciudadana"]
+sources: []
+noindex: false
 ---
 Así avanzan los trabajos en Ojo de Agua, Bijagues
 

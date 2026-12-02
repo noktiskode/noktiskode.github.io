@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El mejor alcalde de Nueva Santa Rosa ya se cansó de que no le agradezcan"
 tags: ["Nueva Santa Rosa", "SĂ¡tira polĂ­tica", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 El mejor alcalde de Nueva Santa Rosa ya se cansó de que no le agradezcan
 

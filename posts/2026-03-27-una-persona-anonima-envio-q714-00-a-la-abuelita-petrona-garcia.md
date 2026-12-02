@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Una persona anónima envió Q714.00 a la abuelita Petrona García, viuda del difunto don Guicho."
 tags: ["Ayuda social", "Municipalidad de Barberena", "Transparencia"]
+sources: []
+noindex: false
 ---
 Una persona anónima envió Q714.00 a la abuelita Petrona García, viuda del difunto don Guicho.
 

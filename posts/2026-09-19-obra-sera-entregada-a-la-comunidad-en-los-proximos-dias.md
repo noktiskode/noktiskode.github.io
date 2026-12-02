@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El alcalde Pepe Rueda anunció un \"avance físico significativo\" en la calle Ojo de Agua, Aldea Los Bijagües, y adelantó que la obra será entregada a la comunidad en los próximos días."
 tags: ["Obras pÃºblicas", "CODEDE", "Bijagues", "Pepe Rueda", "Transparencia"]
+sources: []
+noindex: false
 ---
 El alcalde Pepe Rueda anunció un "avance físico significativo" en la calle Ojo de Agua, Aldea Los Bijagües, y adelantó que la obra será entregada a la comunidad en los próximos días.
 

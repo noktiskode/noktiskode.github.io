@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La gente tiene duda de si se están usando recursos propios o municipales; creo que sería muy bueno aclararlo."
 tags: ["Transparencia", "FiscalizaciĂ³n ciudadana"]
+sources: []
+noindex: false
 ---
 La gente tiene duda de si se están usando recursos propios o municipales; creo que sería muy bueno aclararlo.
 

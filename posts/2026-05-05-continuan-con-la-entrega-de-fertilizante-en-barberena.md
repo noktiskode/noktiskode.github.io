@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "CONTINÚAN CON LA ENTREGA DE FERTILIZANTE EN BARBERENA"
 tags: ["Ayuda social", "San NicolÃ¡s", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 CONTINÚAN CON LA ENTREGA DE FERTILIZANTE EN BARBERENA
 

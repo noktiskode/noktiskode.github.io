@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Aracely Chavarría se pronuncia tras conocerse la sentencia"
 tags: ["PolĂ­tica nacional", "Congreso de Guatemala", "Transparencia"]
+sources: []
+noindex: false
 ---
 Aracely Chavarría se pronuncia tras conocerse la sentencia
 

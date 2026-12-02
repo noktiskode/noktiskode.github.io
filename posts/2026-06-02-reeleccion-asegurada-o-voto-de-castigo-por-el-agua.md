@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿REELECCIÓN ASEGURADA O VOTO DE CASTIGO POR EL AGUA? EL PANORAMA EN BARBERENA"
 tags: ["Pepe Rueda", "Agua potable", "Elecciones 2027", "Política local"]
+sources: []
+noindex: false
 ---
 ¿REELECCIÓN ASEGURADA O VOTO DE CASTIGO POR EL AGUA? EL PANORAMA EN BARBERENA
 

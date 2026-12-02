@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Equipo para siete escuelas de Nueva Santa Rosa ya está listo"
 tags: ["Nueva Santa Rosa", "EducaciĂ³n", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 El mejor alcalde del vecino municipio de Nueva Santa Rosa, José Enrique Arredondo Amaya, informó que el equipo que solicitó en 2024 a la UCEE para siete escuelas ya está listo para recogerse en Cuilapa. Pidió a los alcaldes de Santa Rosa de Lima y Santa Cruz Naranjo que manden a retirarlo.
 

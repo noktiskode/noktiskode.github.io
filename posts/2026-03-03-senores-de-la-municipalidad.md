@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "SEÑORES DE LA MUNICIPALIDAD"
 tags: ["El Cerinal", "Agua potable", "Municipalidad de Barberena", "Elecciones 2027", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 SEÑORES DE LA MUNICIPALIDAD
 

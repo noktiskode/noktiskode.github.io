@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL ÚLTIMO TRUCO DE LICO CRUZ"
 tags: ["Sátira política", "Política local", "Fiscalización ciudadana", "Transparencia", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 EL ÚLTIMO TRUCO DE LICO CRUZ
 

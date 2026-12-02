@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"El pueblo del Cerinal, Barberena, Santa Rosa, ya está cansado de esto que vivimos\", escribió la persona que compartió el video en su cuenta de Facebook."
 tags: ["El Cerinal", "PMT", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 "El pueblo del Cerinal, Barberena, Santa Rosa, ya está cansado de esto que vivimos", escribió la persona que compartió el video en su cuenta de Facebook.
 

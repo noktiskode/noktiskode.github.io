@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La Municipalidad de Barberena ocupó el segundo lugar en servicios públicos y gestión financiera"
 tags: ["Municipalidad de Barberena", "SEGEPLAN", "Barberena", "Gestión Municipal", "Santa Rosa"]
+sources: []
+noindex: false
 ---
 El Ranking de la Gestión Municipal de SEGEPLAN no define cuál es la mejor municipalidad ni el mejor alcalde del departamento. Mide seis áreas por separado y da un puesto en cada una. Es un ranking de la gestión de las municipalidades, no de los municipios ni de sus vecinos. En 2025, los primeros lugares de esas áreas se repartieron entre siete municipalidades: Santa Rosa de Lima, Cuilapa, San Rafael Las Flores, Oratorio, Nueva Santa Rosa, Taxisco y San Juan Tecuaco.
 

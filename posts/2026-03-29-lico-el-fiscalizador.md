@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Lico \"El Fiscalizador\""
 tags: ["La Ladrillera", "Obras públicas", "Fiscalización ciudadana", "Política local", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 Lico "El Fiscalizador"
 

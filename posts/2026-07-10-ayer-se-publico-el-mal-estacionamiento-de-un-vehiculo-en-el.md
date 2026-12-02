@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"Ayer se publicó el 'mal estacionamiento' de un vehículo en el área del mercado."
 tags: ["Mercado y comercio", "Denuncia ciudadana", "Transporte"]
+sources: []
+noindex: false
 ---
 "Ayer se publicó el 'mal estacionamiento' de un vehículo en el área del mercado.
 

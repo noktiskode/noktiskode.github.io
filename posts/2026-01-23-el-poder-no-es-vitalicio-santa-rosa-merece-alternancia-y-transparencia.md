@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL PODER NO ES VITALICIO: Santa Rosa merece alternancia y transparencia"
 tags: ["Congreso de Guatemala", "Napo Rojas", "Ricardo AlarcÃ³n", "InÃ©s Castillo", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 EL PODER NO ES VITALICIO: Santa Rosa merece alternancia y transparencia
 

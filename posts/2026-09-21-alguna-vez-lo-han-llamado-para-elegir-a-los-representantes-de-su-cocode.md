@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿Alguna vez lo han llamado para elegir a los representantes de su COCODE? Quiero leerlos."
 tags: ["COCODE", "FiscalizaciÃ³n ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 ¿Alguna vez lo han llamado para elegir a los representantes de su COCODE? Quiero leerlos.
 

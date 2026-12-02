@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "MUNICIPALIDAD EJECUTA 11 PROYECTOS DE PAVIMENTACIÓN"
 tags: ["El Cerinal", "Obras públicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 MUNICIPALIDAD EJECUTA 11 PROYECTOS DE PAVIMENTACIÓN
 

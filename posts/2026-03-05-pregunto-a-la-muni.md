@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Pregunto a la Muni:\n¿A él también le enviaron 150 sillas plásticas para su velorio, como las del 16 de febrero?"
 tags: ["Municipalidad de Barberena", "Bijagues", "Transparencia"]
+sources: []
+noindex: false
 ---
 Pregunto a la Muni:
 ¿A él también le enviaron 150 sillas plásticas para su velorio, como las del 16 de febrero?

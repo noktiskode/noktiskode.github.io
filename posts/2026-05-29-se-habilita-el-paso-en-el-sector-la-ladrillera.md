@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡Se habilita el paso en el sector La Ladrillera!"
 tags: ["La Ladrillera", "Pepe Rueda", "Obras públicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 ¡Se habilita el paso en el sector La Ladrillera!
 

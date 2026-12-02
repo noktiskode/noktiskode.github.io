@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Rubelio Recinos, \"el amigo de todos\", como le llaman algunas personas, ha estado entregando agua y verduras en estos últimos días. En su más reciente entrega compartió lo siguiente en Facebook:"
 tags: ["Rubelio Recinos", "SÃ¡tira polÃ­tica", "Ayuda social"]
+sources: []
+noindex: false
 ---
 Rubelio Recinos, "el amigo de todos", como le llaman algunas personas, ha estado entregando agua y verduras en estos últimos días. En su más reciente entrega compartió lo siguiente en Facebook:
 

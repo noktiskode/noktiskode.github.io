@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA MUNICIPALIDAD RECIBIÓ Q4.19 MILLONES EN TRANSFERENCIAS DEL GOBIERNO"
 tags: ["Municipalidad de Barberena", "Transparencia"]
+sources: []
+noindex: false
 ---
 LA MUNICIPALIDAD RECIBIÓ Q4.19 MILLONES EN TRANSFERENCIAS DEL GOBIERNO
 

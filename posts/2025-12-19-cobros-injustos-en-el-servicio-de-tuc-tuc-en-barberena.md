@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Cobros injustos en el servicio de tuc tuc en Barberena"
 tags: ["Transporte", "Denuncia ciudadana", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 Cobros injustos en el servicio de tuc tuc en Barberena
 

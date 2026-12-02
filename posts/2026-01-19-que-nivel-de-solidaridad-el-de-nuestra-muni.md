@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "¡Qué nivel de solidaridad el de nuestra Muni! Mientras el resto de nosotros vemos cómo llegar al trabajo con el Estado de Sitio, ellos se sacrifican quedándose en casa para 'resguardarnos'. Qué detalle que se tomen el lunes libre por…"
 tags: ["SÃ¡tira polÃ­tica", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 ¡Qué nivel de solidaridad el de nuestra Muni!  Mientras el resto de nosotros vemos cómo llegar al trabajo con el Estado de Sitio, ellos se sacrifican quedándose en casa para 'resguardarnos'. Qué detalle que se tomen el lunes libre por nuestra seguridad... ¡Eso es eficiencia administrativa y lo demás son cuentos!

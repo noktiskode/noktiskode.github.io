@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Municipalidad informó sobre entrega de adoquinamiento en El Junquillo..."
 tags: ["El Junquillo", "Obras pÃºblicas", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 La Municipalidad de Barberena informó sobre la entrega del proyecto de adoquinamiento del Callejón San Antonio, ubicado en Aldea El Junquillo.
 

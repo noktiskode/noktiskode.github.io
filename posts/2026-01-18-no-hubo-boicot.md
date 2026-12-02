@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "NO HUBO BOICOT.\nHubo publicidad engañosa."
 tags: ["Municipalidad de Barberena", "El Cerinal", "FiscalizaciÃ³n ciudadana", "PolÃ­tica local", "Cerifer"]
+sources: []
+noindex: false
 ---
 NO HUBO BOICOT.
 Hubo publicidad engañosa.

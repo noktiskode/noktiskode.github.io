@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PROYECTO DE PAVIMENTACIÓN SECTOR SAN JORGE 4"
 tags: ["Municipalidad de Barberena", "El Cerinal", "Obras pĂºblicas"]
+sources: []
+noindex: false
 ---
 PROYECTO DE PAVIMENTACIÓN SECTOR SAN JORGE 4
 

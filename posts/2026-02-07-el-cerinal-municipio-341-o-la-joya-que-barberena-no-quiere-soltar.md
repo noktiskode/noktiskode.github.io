@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El Cerinal: ¿Municipio 341 o la joya que Barberena no quiere soltar?"
 tags: ["El Cerinal", "Política local", "Congreso de Guatemala", "Obras públicas"]
+sources: []
+noindex: false
 ---
 El Cerinal: ¿Municipio 341 o la joya que Barberena no quiere soltar?
 

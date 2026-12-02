@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Avances en la entrada a Laguna del Pino en El Cerinal"
 tags: ["El Cerinal", "Municipalidad de Barberena", "Pepe Rueda", "Obras públicas", "Laguna del Pino", "Barberena"]
+sources: []
+noindex: false
 ---
 El 2 de abril de 2025, la página Comercio Barberena publicó que colaboradores de la municipalidad realizaban trabajos de asfaltado en la entrada a Laguna del Pino, en la aldea El Cerinal, presentándolos como obras municipales.
   

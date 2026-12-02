@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "ASÍ QUEDÓ LA CALLE GRAN FAMILIA Y PLATANAR, ALDEA EL CERINAL"
 tags: ["El Cerinal", "Obras públicas", "Guatecompras", "Municipalidad de Barberena", "Transparencia"]
+sources: []
+noindex: false
 ---
 ASÍ QUEDÓ LA CALLE GRAN FAMILIA Y PLATANAR, ALDEA EL CERINAL
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿TRABAJO DEL GOBIERNO O SALUDO CON SOMBRERO AJENO?"
 tags: ["Inés Castillo", "Política nacional", "Fiscalización ciudadana", "Ayuda social"]
+sources: []
+noindex: false
 ---
 ¿TRABAJO DEL GOBIERNO O SALUDO CON SOMBRERO AJENO?
 

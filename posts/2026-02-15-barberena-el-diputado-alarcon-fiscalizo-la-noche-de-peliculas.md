@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Barberena: el diputado Alarcón fiscalizó la noche de películas"
 tags: ["Ricardo Alarcón", "Sátira política", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Barberena: el diputado Alarcón fiscalizó la noche de películas
 

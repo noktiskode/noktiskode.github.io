@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "ARCHIVO HISTÓRICO DE 2022."
 tags: ["SÃ¡tira polÃ­tica", "Napo Rojas", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 ARCHIVO HISTÓRICO DE 2022.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA  Buses fuera de control: caos en cada calle"
 tags: ["PMT", "Transporte", "Denuncia ciudadana", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 BARBERENA  Buses fuera de control: caos en cada calle
 

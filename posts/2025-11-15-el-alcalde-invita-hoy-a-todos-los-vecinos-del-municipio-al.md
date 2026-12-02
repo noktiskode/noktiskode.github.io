@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El alcalde invita hoy a todos los vecinos del municipio al encendido del árbol navideño y de las luces en el Parque Barrios."
 tags: ["Parque Barrios", "Seguridad", "Pepe Rueda", "Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 El alcalde invita hoy a todos los vecinos del municipio al encendido del árbol navideño y de las luces en el Parque Barrios.
 

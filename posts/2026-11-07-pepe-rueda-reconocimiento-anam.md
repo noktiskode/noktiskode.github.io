@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Pepe Rueda recibe reconocimiento por Buenas Prácticas Municipales"
 tags: ["Pepe Rueda", "PolĂ­tica local", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Por tercer año consecutivo, el alcalde Pepe Rueda recibe un reconocimiento de la ANAM por las Buenas Prácticas Municipales.
 

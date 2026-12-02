@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LOS DIPUTADOS \"RESPALDARON Y ACOMPAÑARON\"... ¿QUÉ COSA EXACTAMENTE?"
 tags: ["Napo Rojas", "Ricardo AlarcĂ³n", "Guatecompras", "Transparencia", "FiscalizaciĂ³n ciudadana"]
+sources: []
+noindex: false
 ---
 LOS DIPUTADOS "RESPALDARON Y ACOMPAÑARON"... ¿QUÉ COSA EXACTAMENTE?
 

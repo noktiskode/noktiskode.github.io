@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PRIORIDADES EQUIVOCADAS: ¿QUÉ NECESITA REALMENTE EL MUNICIPIO?"
 tags: ["Agua potable", "Obras pÃºblicas", "FiscalizaciÃ³n ciudadana", "El Cerinal", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 PRIORIDADES EQUIVOCADAS: ¿QUÉ NECESITA REALMENTE EL MUNICIPIO?
 

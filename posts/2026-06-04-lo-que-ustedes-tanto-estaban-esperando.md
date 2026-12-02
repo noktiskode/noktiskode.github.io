@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"¡LO QUE USTEDES TANTO ESTABAN ESPERANDO!\""
 tags: ["Jorge Cruz", "Política local", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 "¡LO QUE USTEDES TANTO ESTABAN ESPERANDO!"
 

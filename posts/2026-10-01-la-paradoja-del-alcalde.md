@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "No se puede querer el crédito por cada foco que se cambia, cada tapadera que se arregla y cada gestión que se hace."
 tags: ["Pepe Rueda", "PolÃ­tica local", "SÃ¡tira polÃ­tica"]
+sources: []
+noindex: false
 ---
 En Barberena hasta cambiar un foco ya es noticia.
 

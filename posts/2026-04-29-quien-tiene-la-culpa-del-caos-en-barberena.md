@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿QUIÉN TIENE LA CULPA DEL CAOS EN BARBERENA?"
 tags: ["PMT", "Transporte", "Denuncia ciudadana", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 ¿QUIÉN TIENE LA CULPA DEL CAOS EN BARBERENA?
 

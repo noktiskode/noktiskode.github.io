@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Rubelio Recinos apareció nuevamente entregando bolsas, pero esta vez no eran verduras, sino víveres."
 tags: ["Rubelio Recinos", "Ayuda social", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 Rubelio Recinos apareció nuevamente entregando bolsas, pero esta vez no eran verduras, sino víveres.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Fallece hombre conocido como “Yoyo” en colonia Las Gardenias"
 tags: ["Seguridad", "Salud"]
+sources: []
+noindex: false
 ---
 Fallece hombre conocido como “Yoyo” en colonia Las Gardenias
 

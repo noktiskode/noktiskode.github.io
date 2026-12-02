@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL MEJOR ALCALDE DE BARBERENA"
 tags: ["Pepe Rueda", "Sátira política", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 EL MEJOR ALCALDE DE BARBERENA
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Persona denuncia acoso en el parque de Barberena"
 tags: ["Seguridad", "Denuncia ciudadana", "Pepe Rueda", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Persona denuncia acoso en el parque de Barberena
 

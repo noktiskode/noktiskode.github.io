@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA  Los Hornitos: indiferencia y descontento ciudadano"
 tags: ["Los Hornitos", "Pepe Rueda", "PolÃ­tica local", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 BARBERENA  Los Hornitos: indiferencia y descontento ciudadano
 

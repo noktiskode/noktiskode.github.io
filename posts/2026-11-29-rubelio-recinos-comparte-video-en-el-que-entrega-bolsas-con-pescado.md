@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Rubelio Recinos entrega bolsas con pescado en Barberena"
 tags: ["Rubelio Recinos", "Barberena", "Ayuda social", "Política local", "María José Recinos"]
+sources: []
+noindex: false
 ---
 El exalcalde Rubelio Recinos publicó este domingo en Facebook un mensaje sobre una actividad que, según indicó, realizó ayer sábado: "Tuvimos la alegría de encontrarnos con muchos amigos y compartir este pequeño gesto con mucho cariño. Hay detalles que se entregan con las manos, pero se comparten con el corazón".
 

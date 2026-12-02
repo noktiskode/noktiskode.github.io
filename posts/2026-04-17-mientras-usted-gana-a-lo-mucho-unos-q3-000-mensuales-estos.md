@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Mientras usted gana, a lo mucho, unos Q3,000 mensuales, estos personajes se embolsan Q66 mil sin hacer absolutamente nada. Asisten al Congreso solo ocho días al mes, y a veces ni se asoman."
 tags: ["Napo Rojas", "Ricardo AlarcÃ³n", "InÃ©s Castillo", "Elecciones 2027", "SÃ¡tira polÃ­tica"]
+sources: []
+noindex: false
 ---
 Mientras usted gana, a lo mucho, unos Q3,000 mensuales, estos personajes se embolsan Q66 mil sin hacer absolutamente nada. Asisten al Congreso solo ocho días al mes, y a veces ni se asoman.
 

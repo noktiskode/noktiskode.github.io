@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Municipalidad de Barberena paga Q11,000 por divulgación en octubre"
 tags: ["Guatecompras", "Municipalidad de Barberena", "Transparencia", "FiscalizaciÃ³n ciudadana"]
+sources: []
+noindex: false
 ---
 A Barbe TV Canal 9, Q6,000.00 por "divulgación del apoyo y fomento del deporte en el municipio de Barberena durante el mes de octubre del 2026."
 (NPG E593452488)

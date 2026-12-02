@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Aclaración sobre la presentación de “Los Caminantes” en El Cerinal"
 tags: ["El Cerinal", "Cultura y tradiciones", "Municipalidad de Barberena", "Cerifer"]
+sources: []
+noindex: false
 ---
 Aclaración sobre la presentación de “Los Caminantes” en El Cerinal
 

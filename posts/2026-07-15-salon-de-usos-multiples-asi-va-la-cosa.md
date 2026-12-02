@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "SALÓN DE USOS MÚLTIPLES, ASÍ VA LA COSA"
 tags: ["Guatecompras", "CODEDE", "Obras pĂºblicas", "FiscalizaciĂ³n ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 SALÓN DE USOS MÚLTIPLES, ASÍ VA LA COSA
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Ex diputada Aracely Chavarría da declaraciones sobre su situación legal"
 tags: ["PolĂ­tica nacional", "Congreso de Guatemala", "Transparencia"]
+sources: []
+noindex: false
 ---
 Ex diputada Aracely Chavarría da declaraciones sobre su situación legal
 

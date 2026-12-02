@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "En la finca no recibieron abono, señor alcalde."
 tags: ["Ayuda social", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 En la finca no recibieron abono, señor alcalde.

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "ROBO DE MOTO ESTA NOCHE EN EL CERINAL"
 tags: ["El Cerinal", "Seguridad", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 ROBO DE MOTO ESTA NOCHE EN EL CERINAL
 

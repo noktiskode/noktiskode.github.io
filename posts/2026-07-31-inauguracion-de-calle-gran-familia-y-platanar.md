@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "INAUGURACIÓN DE CALLE GRAN FAMILIA Y PLATANAR"
 tags: ["Municipalidad de Barberena", "El Cerinal", "Obras pĂºblicas", "Guatecompras", "Transparencia"]
+sources: []
+noindex: false
 ---
 INAUGURACIÓN DE CALLE GRAN FAMILIA Y PLATANAR
 

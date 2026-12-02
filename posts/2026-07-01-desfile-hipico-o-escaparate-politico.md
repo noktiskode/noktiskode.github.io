@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿DESFILE HÍPICO O ESCAPARATE POLÍTICO?"
 tags: ["Napo Rojas", "Ricardo Alarcón", "Pepe Rueda", "Elecciones 2027", "Sátira política"]
+sources: []
+noindex: false
 ---
 ¿DESFILE HÍPICO O ESCAPARATE POLÍTICO?
 

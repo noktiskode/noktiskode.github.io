@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "NOS CHOCARON UN CAMIÓN MUNICIPAL EN “LAS PEÑONAS” Y BELLA VISTA (Km 52.3)"
 tags: ["Seguridad", "PMT", "Transporte", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 NOS CHOCARON UN CAMIÓN MUNICIPAL EN “LAS PEÑONAS” Y BELLA VISTA (Km 52.3)
 

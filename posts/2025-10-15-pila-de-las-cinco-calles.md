@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Pila de las Cinco Calles"
 tags: ["Historia local", "Cultura y tradiciones", "Parque Barrios"]
+sources: []
+noindex: false
 ---
 Escuchemos este relato sobre uno de los lugares más queridos de nuestro municipio.
 Un espacio que, en su momento, fue punto de encuentro para muchas personas, donde se compartían historias, risas y momentos que hoy forman parte de nuestra memoria colectiva.

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "ADIÓS AL IUSI PARA LA CASA"
 tags: ["PolĂ­tica nacional", "Congreso de Guatemala", "Municipalidad de Barberena", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 ADIÓS AL IUSI PARA LA CASA
 

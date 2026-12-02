@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA LADRILLERA CASI FINALIZADA"
 tags: ["La Ladrillera", "Municipalidad de Barberena", "Guatecompras", "Obras públicas", "Transparencia"]
+sources: []
+noindex: false
 ---
 LA LADRILLERA CASI FINALIZADA
 

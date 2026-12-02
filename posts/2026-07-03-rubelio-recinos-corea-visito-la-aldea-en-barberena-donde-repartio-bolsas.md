@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "RUBELIO RECINOS COREA visitó la aldea ElPino, en Barberena, donde repartió bolsas de verduras frescas entre varias familias. Los vecinos agradecieron el gesto y Recinos reiteró su compromiso de seguir visitando comunidades para escuchar sus necesidades."
 tags: ["Rubelio Recinos", "El Pino", "Ayuda social", "Política local"]
+sources: []
+noindex: false
 ---
 RUBELIO RECINOS COREA visitó la aldea ElPino, en Barberena, donde repartió bolsas de verduras frescas entre varias familias. Los vecinos agradecieron el gesto y Recinos reiteró su compromiso de seguir visitando comunidades para escuchar sus necesidades.
 

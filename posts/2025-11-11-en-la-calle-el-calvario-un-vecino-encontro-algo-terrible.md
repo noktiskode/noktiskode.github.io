@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "En la calle El Calvario, un vecino encontró algo terrible: perros y gatos estaban siendo envenenados.\n  Colocó un rótulo para advertir a todos... pero alguien lo arrancó.\n¿Quién está haciendo esto? ¿Y por qué?"
 tags: ["Denuncia ciudadana", "Seguridad", "Servicios municipales", "Bienestar animal"]
+sources: []
+noindex: false
 ---
 En la calle El Calvario, un vecino encontró algo terrible: perros y gatos estaban siendo envenenados.
   Colocó un rótulo para advertir a todos... pero alguien lo arrancó.

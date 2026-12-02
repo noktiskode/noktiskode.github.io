@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La Municipalidad compartió avances del Salón Municipal y el alcalde expresó: \"Sigamos adelante que en unos días, primeramente Dios, este proyecto va a ser entregado a nuestros vecinos\"."
 tags: ["Obras pÃºblicas", "CODEDE", "Transparencia", "FiscalizaciÃ³n ciudadana", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 La Municipalidad compartió avances del Salón Municipal y el alcalde expresó: "Sigamos adelante que en unos días, primeramente Dios, este proyecto va a ser entregado a nuestros vecinos".
 

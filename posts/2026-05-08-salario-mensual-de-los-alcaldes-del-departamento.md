@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "SALARIO MENSUAL DE LOS ALCALDES DEL DEPARTAMENTO DE SANTA ROSA"
 tags: ["Transparencia", "PolÃ­tica local"]
+sources: []
+noindex: false
 ---
 SALARIO MENSUAL DE LOS ALCALDES DEL DEPARTAMENTO DE SANTA ROSA

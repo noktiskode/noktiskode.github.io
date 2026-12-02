@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "BARBERENA SIN AGUA"
 tags: ["Agua potable", "Guatecompras", "Transparencia", "FiscalizaciÃ³n ciudadana", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 BARBERENA SIN AGUA
 

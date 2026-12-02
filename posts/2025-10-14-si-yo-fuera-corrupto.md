@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "Si yo fuera corrupto no podría hacer esto."
 tags: ["SĂ¡tira polĂ­tica", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 Si yo fuera corrupto no podría hacer esto. 😬

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "24 años sin progreso real...\n2 años de Don Chepe: casi 3 pozos listos."
 tags: ["Pepe Rueda", "Agua potable", "El Cerinal", "Sátira política"]
+sources: []
+noindex: false
 ---
 24 años sin progreso real...
 2 años de Don Chepe: casi 3 pozos listos.

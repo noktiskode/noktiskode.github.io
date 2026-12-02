@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Rubelio Recinos publicó ayer un video en el que se le ve entregando bolsas de verduras, aunque no menciona dónde estuvo."
 tags: ["Rubelio Recinos", "PolĂ­tica local", "Ayuda social"]
+sources: []
+noindex: false
 ---
 Rubelio Recinos publicó ayer un video en el que se le ve entregando bolsas de verduras, aunque no menciona dónde estuvo.
 

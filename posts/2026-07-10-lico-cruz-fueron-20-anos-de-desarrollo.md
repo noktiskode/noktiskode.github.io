@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LICO CRUZ: \"FUERON 20 AÑOS DE DESARROLLO\""
 tags: ["Política local", "Obras públicas", "Elecciones 2027", "El Cerinal", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 LICO CRUZ: "FUERON 20 AÑOS DE DESARROLLO"
 

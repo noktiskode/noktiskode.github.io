@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Aforo de pozo en el sector Calle Vieja"
 tags: ["Agua potable", "Sátira política"]
+sources: []
+noindex: false
 ---
 Aforo de pozo en el sector Calle Vieja
 

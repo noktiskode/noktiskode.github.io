@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El futuro alcalde, el licenciado Jorge Cruz, compartió ayer con varias comunidades, llevando y disfrutando unas deliciosas mojarras."
 tags: ["Jorge Cruz", "Elecciones 2027", "Política local"]
+sources: []
+noindex: false
 ---
 El futuro alcalde, el licenciado Jorge Cruz, compartió ayer con varias comunidades, llevando y disfrutando unas deliciosas mojarras.
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Esta semana varias colonias del municipio —San Antonio, Las Estrellas, entre otras— recibieron abastecimiento de agua por medio de pipas municipales, según publicaciones difundidas en redes sociales."
 tags: ["Agua potable", "Servicios municipales", "COCODE", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Esta semana varias colonias del municipio —San Antonio, Las Estrellas, entre otras— recibieron abastecimiento de agua por medio de pipas municipales, según publicaciones difundidas en redes sociales.
 

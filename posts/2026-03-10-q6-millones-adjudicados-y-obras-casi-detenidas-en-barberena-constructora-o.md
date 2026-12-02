@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Q6 MILLONES ADJUDICADOS Y OBRAS CASI DETENIDAS EN BARBERENA"
 tags: ["Obras públicas", "Fiscalización ciudadana", "Guatecompras", "La Ladrillera", "El Cerinal"]
+sources: []
+noindex: false
 ---
 Q6 MILLONES ADJUDICADOS Y OBRAS CASI DETENIDAS EN BARBERENA
 

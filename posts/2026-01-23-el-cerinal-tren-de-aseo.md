@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El Cerinal  Tren de aseo"
 tags: ["El Cerinal", "Servicios municipales", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 El Cerinal  Tren de aseo
 

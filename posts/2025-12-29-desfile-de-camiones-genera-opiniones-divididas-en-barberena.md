@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "DESFILE DE CAMIONES GENERA OPINIONES DIVIDIDAS EN BARBERENA"
 tags: ["Cultura y tradiciones", "Transporte", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 DESFILE DE CAMIONES GENERA OPINIONES DIVIDIDAS EN BARBERENA
 

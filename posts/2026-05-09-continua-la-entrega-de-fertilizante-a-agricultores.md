@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "CONTINÚA LA ENTREGA DE FERTILIZANTE A AGRICULTORES"
 tags: ["Ayuda social", "Monterroso", "Los Hornitos", "Guatecompras", "Transparencia"]
+sources: []
+noindex: false
 ---
 CONTINÚA LA ENTREGA DE FERTILIZANTE A AGRICULTORES
 

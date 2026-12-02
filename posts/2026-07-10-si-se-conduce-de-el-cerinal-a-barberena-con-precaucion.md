@@ -10,5 +10,7 @@ featured: false
 published: true
 excerpt: "Si se conduce de El Cerinal a Barberena, con precaución: hay un bus con desperfectos en la vuelta de Las Peñonas, sin ninguna señalización. Información compartida por un vecino, quien comenta también que casi le pega."
 tags: ["El Cerinal", "Seguridad", "Transporte"]
+sources: []
+noindex: false
 ---
 Si se conduce de El Cerinal a Barberena, con precaución: hay un bus con desperfectos en la vuelta de Las Peñonas, sin ninguna señalización. Información compartida por un vecino, quien comenta también que casi le pega.

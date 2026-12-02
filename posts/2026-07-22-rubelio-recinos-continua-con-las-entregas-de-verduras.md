@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "RUBELIO RECINOS CONTINÚA CON LAS ENTREGAS DE VERDURAS"
 tags: ["Rubelio Recinos", "Las Astas", "Ayuda social", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 RUBELIO RECINOS CONTINÚA CON LAS ENTREGAS DE VERDURAS
 

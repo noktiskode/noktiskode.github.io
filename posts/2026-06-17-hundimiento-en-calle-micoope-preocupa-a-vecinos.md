@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Hundimiento en Calle Micoope preocupa a vecinos"
 tags: ["Servicios municipales", "Obras públicas", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 Hundimiento en Calle Micoope preocupa a vecinos
 

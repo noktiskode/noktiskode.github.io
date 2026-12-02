@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "NOTA DE SEGUIMIENTO\nReglamentos heredados mantienen sin mototaxis a Buena Vista y Bijagües"
 tags: ["Buena Vista", "Bijagues", "Transporte", "Pepe Rueda", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 NOTA DE SEGUIMIENTO
 Reglamentos heredados mantienen sin mototaxis a Buena Vista y Bijagües

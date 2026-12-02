@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LICO CRUZ FISCALIZA EL LIBRAMIENTO BARBERENA - ELCERINAL"
 tags: ["Napo Rojas", "Ricardo AlarcÃ³n", "InÃ©s Castillo", "FiscalizaciÃ³n ciudadana", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 LICO CRUZ FISCALIZA EL LIBRAMIENTO BARBERENA - ELCERINAL
 

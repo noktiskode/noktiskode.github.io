@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "TUBERÍAS DAÑADAS  EL CERINAL"
 tags: ["El Cerinal", "Agua potable", "Municipalidad de Barberena", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 TUBERÍAS DAÑADAS  EL CERINAL
 

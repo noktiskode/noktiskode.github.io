@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "FALLECE DON CLEMENTINO HERNÁNDEZ; LA COMUNIDAD DESPIDE CON PESAR A LA PAREJA DE ESPOSOS"
 tags: ["Seguridad", "Cuilapa"]
+sources: []
+noindex: false
 ---
 FALLECE DON CLEMENTINO HERNÁNDEZ; LA COMUNIDAD DESPIDE CON PESAR A LA PAREJA DE ESPOSOS
 

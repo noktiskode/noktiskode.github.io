@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "PAVIMENTACIÓN CALLE GRAN FAMILIA Y PLATANAR"
 tags: ["El Cerinal", "CODEDE", "Obras públicas", "Napo Rojas", "Ricardo Alarcón"]
+sources: []
+noindex: false
 ---
 PAVIMENTACIÓN CALLE GRAN FAMILIA Y PLATANAR
 

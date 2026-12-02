@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El día del niño, el día más incómodo..."
 tags: ["Pepe Rueda", "PolĂ­tica local", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Si bien, el alcalde no tenía ninguna obligación de celebrar el día del niño,  también nos queda claro que lo hicieron de manera incorrecta, el vídeo es corto, pero provoca bastante incomodidad.
 

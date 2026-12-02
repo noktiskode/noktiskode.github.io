@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Barrio Los Hornitos estrena nueva calle con pavimento y servicios básicos"
 tags: ["Barberena", "Los Hornitos", "Municipalidad de Barberena", "Obras Públicas", "Codede", "Guatecompras"]
+sources: []
+noindex: false
 ---
 Terminaron los trabajos en el sector de Los Hornitos. Según los informes de supervisión del Codede (5 de noviembre) y de la Muni (11 de noviembre), el proyecto llegó al 100% de avance físico.
 

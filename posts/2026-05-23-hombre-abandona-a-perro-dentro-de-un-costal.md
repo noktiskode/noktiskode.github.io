@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "HOMBRE ABANDONA A PERRO DENTRO DE UN COSTAL"
 tags: ["Denuncia ciudadana", "Servicios municipales"]
+sources: []
+noindex: false
 ---
 HOMBRE ABANDONA A PERRO DENTRO DE UN COSTAL
 

@@ -10,6 +10,8 @@ featured: true
 published: true
 excerpt: "Según orden de compra No. 53433920, publicada en Guatecompras el 10 de septiembre de 2026, la Muni pagó Q3,740.00 a Distribuidora de Materiales La Pintura, Limitada, por pintura para el mantenimiento de la Pila 5 Calles, casco urbano de Barberena."
 tags: ["Guatecompras", "Transparencia", "FiscalizaciÃ³n ciudadana", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 Según orden de compra No. 53433920, publicada en Guatecompras el 10 de septiembre de 2026, la Muni pagó Q3,740.00 a Distribuidora de Materiales La Pintura, Limitada, por pintura para el mantenimiento de la Pila 5 Calles, casco urbano de Barberena.
 

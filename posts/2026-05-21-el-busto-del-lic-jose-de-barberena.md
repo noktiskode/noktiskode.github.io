@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL BUSTO DEL LIC. JOSÉ DE BARBERENA"
 tags: ["Historia local", "Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 EL BUSTO DEL LIC. JOSÉ DE BARBERENA
 

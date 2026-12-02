@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Rubelio Recinos Corea: Un Historial de Cuatro Décadas en Barberena..."
 tags: ["Rubelio Recinos", "Transparencia", "FiscalizaciĂ³n ciudadana", "Municipalidad de Barberena", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 Rubelio Recinos Corea: Un Historial de Cuatro Décadas en Barberena
 

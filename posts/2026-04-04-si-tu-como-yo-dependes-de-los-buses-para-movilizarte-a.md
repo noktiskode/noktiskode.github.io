@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Si tú, como yo, dependes de los buses para movilizarte a tu destino por trabajo o cualquier otra necesidad, no dudes en denunciar los pasajes excesivos y las faltas de respeto de los choferes. Ellos brindan un servicio y tú…"
 tags: ["Transporte", "Denuncia ciudadana", "El Cerinal"]
+sources: []
+noindex: false
 ---
 Si tú, como yo, dependes de los buses para movilizarte a tu destino por trabajo o cualquier otra necesidad, no dudes en denunciar los pasajes excesivos y las faltas de respeto de los choferes. Ellos brindan un servicio y tú lo pagas; no es un favor.
 

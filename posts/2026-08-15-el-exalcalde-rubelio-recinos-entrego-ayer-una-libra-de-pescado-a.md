@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El exalcalde Rubelio Recinos entregó ayer una libra de pescado a vecinos de Utzumazate, acompañado de su hija y del exalcalde de Taxisco y diputado por Santa Rosa Inés Castillo."
 tags: ["Rubelio Recinos", "InĂ©s Castillo", "Utzumazate", "Ayuda social", "Elecciones 2027"]
+sources: []
+noindex: false
 ---
 El exalcalde Rubelio Recinos entregó ayer una libra de pescado a vecinos de Utzumazate, acompañado de su hija y del exalcalde de Taxisco y diputado por Santa Rosa Inés Castillo.
 

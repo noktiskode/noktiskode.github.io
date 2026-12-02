@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Llega maíz del MAGA a Barberena para beneficiar a 7,000 familias"
 tags: ["Maga", "Barberena", "Pepe Rueda", "Ayuda Social", "Política Local"]
+sources: []
+noindex: false
 ---
 La Muni de Barberena recibió maíz que, según el alcalde Pepe Rueda, proviene del Gobierno central a través del MAGA. En un video, el alcalde informó que se estaban descargando casi 7,000 quintales de maíz para beneficiar a alrededor de 7,000 familias del municipio.
 

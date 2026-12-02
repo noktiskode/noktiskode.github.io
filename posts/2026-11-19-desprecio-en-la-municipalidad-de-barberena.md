@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Vecina denuncia desprecio en la Municipalidad de Barberena"
 tags: ["Rubelio Recinos", "Municipalidad de Barberena", "El Cerinal", "Barberena", "Agua Potable"]
+sources: []
+noindex: false
 ---
 Rubelio Recinos compartió en sus redes un video en el que aparece entregando verduras a vecinos, sin indicar dónde. En la publicación escribió que estuvo "escuchando sus inquietudes y agradeciendo siempre sus muestras de cariño y el bonito recibimiento", y agregó: "Lo más importante es seguir cerca de nuestra gente".
 

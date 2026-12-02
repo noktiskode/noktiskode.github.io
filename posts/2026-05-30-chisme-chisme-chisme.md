@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¡CHISME, CHISME, CHISME!"
 tags: ["Municipalidad de Barberena", "Política local"]
+sources: []
+noindex: false
 ---
 ¡CHISME, CHISME, CHISME!
 

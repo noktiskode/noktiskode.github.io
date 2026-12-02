@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "LA MEJOR ESTAMPITA DEL ÁLBUM PANINI"
 tags: ["Jorge Cruz", "Rubelio Recinos", "Pepe Rueda", "Elecciones 2027", "Sátira política"]
+sources: []
+noindex: false
 ---
 LA MEJOR ESTAMPITA DEL ÁLBUM PANINI
 

@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "\"Señor alcalde, necesitamos que ponga atención a la situación del agua acá en El Cerinal. Su fontanero no la está enviando con suficiente presión y no está llegando a las viviendas."
 tags: ["El Cerinal", "Agua potable", "Denuncia ciudadana", "Municipalidad de Barberena"]
+sources: []
+noindex: false
 ---
 "Señor alcalde, necesitamos que ponga atención a la situación del agua acá en El Cerinal. Su fontanero no la está enviando con suficiente presión y no está llegando a las viviendas.
 

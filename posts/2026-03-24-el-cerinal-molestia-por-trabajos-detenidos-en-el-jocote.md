@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "EL CERINAL  MOLESTIA POR TRABAJOS DETENIDOS EN EL JOCOTE"
 tags: ["El Cerinal", "Agua potable", "Obras públicas", "Denuncia ciudadana"]
+sources: []
+noindex: false
 ---
 EL CERINAL  MOLESTIA POR TRABAJOS DETENIDOS EN EL JOCOTE
 

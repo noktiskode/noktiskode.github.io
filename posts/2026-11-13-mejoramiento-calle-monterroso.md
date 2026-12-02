@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Pepe Rueda firma convenio para mejorar calle en Monterroso"
 tags: ["Obras pĂºblicas", "CODEDE", "Monterroso", "Pepe Rueda"]
+sources: []
+noindex: false
 ---
 El Consejo Departamental de Desarrollo (Codede) de Santa Rosa continúa con la firma de convenios de proyectos extraordinarios, en esta ocasión se trata del proyecto: 
 

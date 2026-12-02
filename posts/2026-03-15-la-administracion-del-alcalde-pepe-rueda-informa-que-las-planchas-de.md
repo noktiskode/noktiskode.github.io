@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "La administración del ALCALDE PEPE RUEDA informa que las planchas de pavimento que estaban agrietadas YA FUERON RESTAURADAS."
 tags: ["Obras públicas", "Fiscalización ciudadana", "Transparencia", "SCEP", "El Cerinal"]
+sources: []
+noindex: false
 ---
 La administración del ALCALDE PEPE RUEDA informa que las planchas de pavimento que estaban agrietadas YA FUERON RESTAURADAS.
 

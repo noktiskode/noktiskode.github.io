@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Este muchacho trabaja para la Muni de Barberena como auxiliar de logística en la Dirección de Relaciones Públicas y, al mismo tiempo, también colabora con Visor Suroriente."
 tags: ["Transparencia", "Municipalidad de Barberena", "Fiscalización ciudadana"]
+sources: []
+noindex: false
 ---
 Este muchacho trabaja para la Muni de Barberena como auxiliar de logística en la Dirección de Relaciones Públicas y, al mismo tiempo, también colabora con Visor Suroriente.
 

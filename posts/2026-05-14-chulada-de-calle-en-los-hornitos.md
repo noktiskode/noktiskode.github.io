@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "CHULADA DE CALLE EN LOS HORNITOS"
 tags: ["Los Hornitos", "Napo Rojas", "Ricardo Alarcón", "Pepe Rueda", "Obras públicas"]
+sources: []
+noindex: false
 ---
 CHULADA DE CALLE EN LOS HORNITOS
 

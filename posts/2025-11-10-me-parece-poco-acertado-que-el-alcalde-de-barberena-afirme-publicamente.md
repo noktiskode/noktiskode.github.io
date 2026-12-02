@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Me parece poco acertado que el alcalde de Barberena afirme públicamente que los diputados por el departamento de Santa Rosa están trabajando y gestionando, cuando esa percepción no coincide con la realidad que vive la población."
 tags: ["Pepe Rueda", "Congreso de Guatemala", "PolĂ­tica local", "FiscalizaciĂ³n ciudadana"]
+sources: []
+noindex: false
 ---
 Me parece poco acertado que el alcalde de Barberena afirme públicamente que los diputados por el departamento de Santa Rosa están trabajando y gestionando, cuando esa percepción no coincide con la realidad que vive la población.
 

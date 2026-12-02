@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Los Hornitos: los trabajos van a un ritmo lento"
 tags: ["Los Hornitos", "CODEDE", "Obras pĂºblicas", "FiscalizaciĂ³n ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 A mes y medio del vencimiento del contrato, el supervisor advierte que "los trabajos de ejecución no han tenido mayor avance, van a un ritmo lento y se sugiere a la empresa poner más gente a trabajar para no tener problemas con los tiempos de contrato."
 

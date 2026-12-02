@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El licenciado Federico \"Lico\" Cruz Suárez se paró hoy en el libramiento Barberena–El Cerinal para denunciar, una vez más, el socavón que lleva meses ahí y que nadie ha venido a arreglar."
 tags: ["Obras pĂºblicas", "InĂ©s Castillo", "Napo Rojas", "Ricardo AlarcĂ³n", "Lico Cruz"]
+sources: []
+noindex: false
 ---
 El licenciado Federico "Lico" Cruz Suárez se paró hoy en el libramiento Barberena–El Cerinal para denunciar, una vez más, el socavón que lleva meses ahí y que nadie ha venido a arreglar.
 

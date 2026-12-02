@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "El alcalde Pepe Rueda dijo que \"hoy estamos iniciando la ejecución\" y que se cumplió \"todo el procedimiento administrativo y legal\". Anunció 14 aulas equipadas, y una cancha techada con escenario, graderíos e iluminación. También habrá área de juegos, picnic,…"
 tags: ["Obras pÃºblicas", "CODEDE", "Guatecompras", "Pepe Rueda", "EducaciÃ³n"]
+sources: []
+noindex: false
 ---
 El alcalde Pepe Rueda dijo que "hoy estamos iniciando la ejecución" y que se cumplió "todo el procedimiento administrativo y legal". Anunció 14 aulas equipadas, y una cancha techada con escenario, graderíos e iluminación. También habrá área de juegos, picnic, cocina y sanitarios. Sobre la obra afirmó: "aquí no andamos haciendo chambonadas".
 

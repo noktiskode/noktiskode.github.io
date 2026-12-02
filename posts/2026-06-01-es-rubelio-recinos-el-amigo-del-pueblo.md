@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿ES RUBELIO RECINOS EL AMIGO DEL PUEBLO?"
 tags: ["Rubelio Recinos", "Política local", "Sátira política"]
+sources: []
+noindex: false
 ---
 ¿ES RUBELIO RECINOS EL AMIGO DEL PUEBLO?
 

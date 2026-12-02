@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "ASÍ DICEN QUE AVANZAN LOS TRABAJOS DE PAVIMENTACIÓN EN EL SECTOR DE LA LADRILLERA"
 tags: ["La Ladrillera", "Obras pÃºblicas", "FiscalizaciÃ³n ciudadana", "Transparencia"]
+sources: []
+noindex: false
 ---
 ASÍ DICEN QUE AVANZAN LOS TRABAJOS DE PAVIMENTACIÓN EN EL SECTOR DE LA LADRILLERA
 

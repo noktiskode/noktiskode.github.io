@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Mañana cumple años el alcalde Pepe Rueda"
 tags: ["Pepe Rueda", "PolĂ­tica local"]
+sources: []
+noindex: false
 ---
 Nos adelantamos con el saludo al alcalde de Barberena, Pepe Rueda, quien cumple años este 12 de noviembre.
 

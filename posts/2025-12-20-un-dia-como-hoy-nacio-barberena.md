@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Un día como hoy nació Barberena"
 tags: ["Historia local", "Cultura y tradiciones"]
+sources: []
+noindex: false
 ---
 Un día como hoy nació Barberena
 

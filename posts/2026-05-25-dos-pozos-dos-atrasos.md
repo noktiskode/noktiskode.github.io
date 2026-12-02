@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "DOS POZOS, DOS ATRASOS"
 tags: ["Guatecompras", "Agua potable", "Municipalidad de Barberena", "Las Astas", "Transparencia"]
+sources: []
+noindex: false
 ---
 DOS POZOS, DOS ATRASOS
 

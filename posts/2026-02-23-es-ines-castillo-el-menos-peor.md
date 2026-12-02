@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "¿Es Inés Castillo el “menos peor” de nuestros diputados? (Reflexión)"
 tags: ["Inés Castillo", "Congreso de Guatemala", "Fiscalización ciudadana", "Salud"]
+sources: []
+noindex: false
 ---
 Vamos al grano.
 

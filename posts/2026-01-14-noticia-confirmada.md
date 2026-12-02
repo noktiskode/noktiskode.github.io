@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "NOTICIA CONFIRMADA"
 tags: ["El Cerinal", "Cultura y tradiciones", "Municipalidad de Barberena", "FiscalizaciÃ³n ciudadana", "Cerifer"]
+sources: []
+noindex: false
 ---
 NOTICIA CONFIRMADA
 

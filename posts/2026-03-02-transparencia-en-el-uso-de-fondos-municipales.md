@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Transparencia en el uso de fondos municipales"
 tags: ["Guatecompras", "Transparencia", "Municipalidad de Barberena", "Fiscalización ciudadana"]
+sources: []
+noindex: false
 ---
 Transparencia en el uso de fondos municipales
 

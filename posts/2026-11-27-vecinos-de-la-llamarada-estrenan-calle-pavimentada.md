@@ -10,6 +10,8 @@ featured: false
 published: true
 excerpt: "Vecinos de La Llamarada estrenan calle pavimentada en El Cerinal"
 tags: ["La Llamarada", "El Cerinal", "Municipalidad de Barberena", "Pepe Rueda", "Obras públicas", "Barberena"]
+sources: []
+noindex: false
 ---
 Este viernes 27 de noviembre se inauguró la pavimentación de la calle La Llamarada, en la aldea El Cerinal. La obra se ejecutó con materiales proporcionados por la municipalidad y mano de obra de vecinos organizados.
 
