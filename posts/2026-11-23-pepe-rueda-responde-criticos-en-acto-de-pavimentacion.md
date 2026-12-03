@@ -2,9 +2,9 @@
 title: "\"Como yo soy Pistolita, díganle a escopetón viejo, que deje de molestar\""
 slug: "pepe-rueda-responde-criticos-en-acto-de-pavimentacion"
 date: "2026-11-23T22:00:00.000Z"
-updated_at: "2026-11-24T03:25:20.676Z"
+updated_at: "2026-12-02T19:50:30.965Z"
 category: "barberena"
-image: "https://img.barberenamimunicipio.top/1795490639669-kk4k03.webp"
+image: "https://img.barberenamimunicipio.top/1796241025865-0t1oab.webp"
 video_url: "https://www.facebook.com/reel/1004537512149777/"
 featured: true
 published: true

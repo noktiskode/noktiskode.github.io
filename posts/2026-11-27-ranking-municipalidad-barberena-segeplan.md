@@ -2,7 +2,7 @@
 title: "Así quedó la Muni de Barberena en el ranking de SEGEPLAN"
 slug: "ranking-municipalidad-barberena-segeplan"
 date: "2026-11-27T16:00:00.000Z"
-updated_at: "2026-11-29T22:06:12.686Z"
+updated_at: "2026-12-02T06:14:15.099Z"
 category: "barberena"
 image: "https://img.barberenamimunicipio.top/1795989903110-y1eh1q.webp"
 video_url: null
@@ -10,7 +10,7 @@ featured: false
 published: true
 excerpt: "La Municipalidad de Barberena ocupó el segundo lugar en servicios públicos y gestión financiera"
 tags: ["Municipalidad de Barberena", "SEGEPLAN", "Barberena", "Gestión Municipal", "Santa Rosa"]
-sources: []
+sources: [{"t": "Fuente: SEGEPLAN, Ranking de la Gestión Municipal, medición 2025.", "u": ""}]
 noindex: false
 ---
 El Ranking de la Gestión Municipal de SEGEPLAN no define cuál es la mejor municipalidad ni el mejor alcalde del departamento. Mide seis áreas por separado y da un puesto en cada una. Es un ranking de la gestión de las municipalidades, no de los municipios ni de sus vecinos. En 2025, los primeros lugares de esas áreas se repartieron entre siete municipalidades: Santa Rosa de Lima, Cuilapa, San Rafael Las Flores, Oratorio, Nueva Santa Rosa, Taxisco y San Juan Tecuaco.
@@ -24,5 +24,3 @@ Los puestos altos tienen matices. En servicios públicos la Muni quedó en la ca
 En gestión estratégica quedó por debajo del promedio departamental y del nacional, con cuatro indicadores en cero: planificación estratégica, planificación operativa, uso del catastro e ingresos por servicios ambientales.
 
 SEGEPLAN aclara que un cero puede significar que la Muni no cargó respuestas, que no hubo medios de verificación, o que el valor reportado fue cero. Es decir, no consta si falta hacer o solo falta documentar.
-
-Fuente: SEGEPLAN, Ranking de la Gestión Municipal, medición 2025.
