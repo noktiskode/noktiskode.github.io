@@ -7,44 +7,11 @@ description: "Blog personal sobre Barberena y El Cerinal. Opiniones, historias, 
 {% assign featured_post = site.posts | where: "featured", true | first %}
 {% unless featured_post %}{% assign featured_post = site.posts.first %}{% endunless %}
 
-<main class="cb-page">
-  <div class="cb-container">
-    <section class="hero">
-      <div>
-        <div class="eyebrow mono"><i class="dot"></i> Un espacio para mirar de cerca</div>
-        <h1>Lo que pasa.<br>Lo que pensamos.<br><em>Lo que importa.</em></h1>
-      </div>
-      <aside class="hero-note"><b>Esto no es un noticiero.</b><p>Un blog independiente para compartir opiniones, acontecimientos, historias y esas cosas de Barberena que vale la pena comentar.</p></aside>
-    </section>
-
-    {% if featured_post %}
-    <div class="sectionline"><h2>Para empezar</h2><span>01 — Destacados</span></div>
-    <section class="feature-layout feature-layout--single">
-      <a class="feature" href="{{ featured_post.url | relative_url }}">
-        <img src="{{ featured_post.image | default: '/images/portada.webp' | relative_url }}" alt="" fetchpriority="high">
-        <div class="feature-content">
-          <span class="tag">● Publicación destacada</span>
-          <h2>{{ featured_post.title }}</h2>
-          <p>{{ featured_post.excerpt | default: site.description | strip_html | truncatewords: 35 }}</p>
-          <span class="byline">{{ featured_post.date | date: "%d %b %Y" }}</span>
-        </div>
-      </a>
-    </section>
-    {% endif %}
-
-    <div class="sectionline" id="publicaciones"><h2>En el blog</h2><span>02 — Publicaciones</span></div>
-    <div class="filterbar">
-      <nav class="filters" aria-label="Secciones">
-        <a class="filter" aria-current="page" href="/">Todas</a>
-        <a class="filter" href="/barberena/">Barberena</a>
-        <a class="filter" href="/santa-rosa/">Santa Rosa</a>
-        <a class="filter" href="/opiniones/">Opiniones</a>
-        <a class="filter" href="/historias/">Historias</a>
-      </nav>
-      <form class="searchbox" action="/buscar/" method="get" role="search"><input type="search" name="q" placeholder="Buscar en el blog…" aria-label="Buscar en el blog" autocomplete="off"></form>
-    </div>
-
+{% include masthead.html titulo="Barberena Mi Municipio" subtitulo="Lo que pasa. Lo que pensamos. Lo que importa." tipo="sitio" %}
+<main class="cb-page" id="publicaciones">
+  <div class="cb-container cb-narrow">
     <div class="cb-post-list">
+      {% if featured_post %}{% include post-card.html post=featured_post %}{% endif %}
       {% for post in site.posts %}
         {% if post.url != featured_post.url %}
           {% include post-card.html post=post %}
@@ -52,15 +19,5 @@ description: "Blog personal sobre Barberena y El Cerinal. Opiniones, historias, 
       {% endfor %}
       {% if site.posts.size == 0 %}<p class="cb-empty">Todavía no hay más publicaciones.</p>{% endif %}
     </div>
-
-    <section class="split-feature" id="acerca">
-      <div class="visual"><img src="/images/portada.webp" alt="" loading="lazy"></div>
-      <div>
-        <span class="tag">Acerca del blog</span>
-        <h2>Un espacio independiente. Una mirada local.</h2>
-        <p>Barberena Mi Municipio es un blog personal. No es un medio oficial ni habla en nombre de la Municipalidad o de ningún político. Aquí caben las opiniones, las historias y los mensajes que ayudan a poner temas sobre la mesa.</p>
-        <a class="readlink" href="/acerca/">Conocer el blog ↗</a>
-      </div>
-    </section>
   </div>
 </main>
