@@ -153,11 +153,50 @@ function conSeguridad(resp, pathname) {
 // false = el sitio funciona normal. Cambia el valor y sube el cambio a GitHub.
 const MANTENIMIENTO = true;
 
+// Acceso privado para ti mientras el sitio está cerrado:
+// entra una vez a  https://tudominio.top/?ver=TU_CLAVE  y el navegador queda autorizado
+// por 7 días. La clave NO va en este archivo (el repo puede ser público): se guarda en
+// Cloudflare, en Settings > Variables and Secrets, con el nombre CLAVE_VER.
+// Si esa variable no existe, el acceso privado queda desactivado.
+const COOKIE_VER = 'bmm_ver';
+const DIAS_VER = 7;
+
+function leerCookie(request, nombre) {
+  const todas = request.headers.get('cookie') || '';
+  for (const par of todas.split(';')) {
+    const i = par.indexOf('=');
+    if (i > 0 && par.slice(0, i).trim() === nombre) return decodeURIComponent(par.slice(i + 1).trim());
+  }
+  return '';
+}
+
 export async function onRequest(context) {
-  const pathname = new URL(context.request.url).pathname;
+  const url = new URL(context.request.url);
+  const pathname = url.pathname;
 
   if (MANTENIMIENTO && !esPrivada(pathname) && !RUTAS_LIBRES.test(pathname)) {
-    return paginaMantenimiento();
+    const clave = context.env && context.env.CLAVE_VER;
+    let autorizado = false;
+
+    if (clave) {
+      // Entró con la clave en la dirección: se guarda en una cookie y se limpia la URL.
+      if (url.searchParams.get('ver') === clave) {
+        url.searchParams.delete('ver');
+        const destino = url.pathname + (url.search || '');
+        return new Response(null, {
+          status: 302,
+          headers: {
+            Location: destino,
+            'Set-Cookie': COOKIE_VER + '=' + encodeURIComponent(clave) +
+              '; Path=/; Max-Age=' + (DIAS_VER * 86400) + '; HttpOnly; Secure; SameSite=Lax',
+            'Cache-Control': 'no-store'
+          }
+        });
+      }
+      autorizado = leerCookie(context.request, COOKIE_VER) === clave;
+    }
+
+    if (!autorizado) return paginaMantenimiento();
   }
 
   const resp = await manejar(context);
