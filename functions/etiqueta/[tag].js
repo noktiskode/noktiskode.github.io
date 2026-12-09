@@ -12,6 +12,7 @@ import { headerHtml } from '../_header.js';
 import { footerHtml } from '../_footer.js';
 import { conEtiquetas } from '../_db.js';
 import { postCardHtml } from '../_cards.js';
+import { mastheadHtml } from '../_masthead.js';
 
 export async function onRequestGet({ params, next, env }) {
   const tagSlug = slugify(params.tag || '');
@@ -78,8 +79,8 @@ function renderTag(nombre, tagSlug, posts) {
   <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&display=swap"></noscript>
   <link rel="alternate" type="application/rss+xml" title="Barberena Mi Municipio" href="/feed.xml">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
@@ -91,15 +92,11 @@ function renderTag(nombre, tagSlug, posts) {
 </head>
 <body>
 ${headerHtml()}
+${mastheadHtml({ titulo: nombre, subtitulo: conteo })}
 <main class="cb-page cb-tag-page">
-  <div class="cb-container">
-    <header class="category-masthead">
-      <div class="eyebrow mono"><i class="dot"></i> Etiqueta</div>
-      <h1>${escapeHtml(nombre)}</h1>
-      <p class="category-intro">${conteo}</p>
-    </header>
+  <div class="cb-container cb-narrow">
     <div class="cb-post-list">
-    ${posts.map(postCardHtml).join('\n    ')}
+    ${posts.map((p) => postCardHtml(p)).join('\n    ')}
     </div>
   </div>
 </main>
