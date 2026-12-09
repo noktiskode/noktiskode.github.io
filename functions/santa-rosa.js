@@ -2,7 +2,8 @@
 import { ultimos } from './_db.js';
 import { headerHtml } from './_header.js';
 import { footerHtml } from './_footer.js';
-import { postCardHtml, chipsHtml } from './_cards.js';
+import { postCardHtml } from './_cards.js';
+import { mastheadHtml } from './_masthead.js';
 const SITE_URL = 'https://barberenamimunicipio.top';
 const CATEGORY = 'santa-rosa';
 const LABEL = 'Santa Rosa';
@@ -46,22 +47,17 @@ function renderCategoryPage(posts) {
   <meta property="og:image" content="${SITE_URL}/images/portada.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&display=swap"></noscript>
   <link rel="alternate" type="application/rss+xml" title="Barberena Mi Municipio" href="/feed.xml">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
 </head>
 <body>
 ${headerHtml()}
+${mastheadHtml({ titulo: LABEL, subtitulo: DESCRIPTION })}
 <main class="category-page">
-  <div class="cb-container">
-    <header class="category-masthead">
-      <div class="eyebrow mono"><i class="dot"></i> Sección</div>
-      <h1>${LABEL}</h1>
-      <p class="category-intro">${escapeHtml(DESCRIPTION)}</p>
-    </header>
-    ${chipsHtml(PATH)}
+  <div class="cb-container cb-narrow">
     ${listHtml}
   </div>
 </main>

@@ -10,6 +10,7 @@ import { SITE_URL, escapeHtml, slugify, tagUrl } from './_shared.js';
 import { headerHtml } from './_header.js';
 import { footerHtml } from './_footer.js';
 import { postPorSlug, relacionados } from './_db.js';
+import { mastheadHtml } from './_masthead.js';
 
 const CATEGORY_LABELS = { opiniones: 'Opiniones', barberena: 'Barberena', historias: 'Historias', 'santa-rosa': 'Santa Rosa' };
 
@@ -215,9 +216,9 @@ ${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.sl
   // "<" escapado para que el contenido nunca pueda cerrar la etiqueta <script>.
   const jsonLdHtml = `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>`;
 
-  const mediaHtml = post.video_url
-    ? `<div class="cb-container article-video">${videoEmbed(post.video_url)}</div>`
-    : (post.image_url ? `<figure class="article-hero cb-article-image"><img src="${image}" alt="${title}" fetchpriority="high" decoding="async"></figure>` : '');
+  // La imagen de la publicación es ahora el fondo de la cabecera (como en Clean Blog); el video, si lo hay, va arriba del texto.
+  const mediaHtml = post.video_url ? `<div class="article-video">${videoEmbed(post.video_url)}</div>` : '';
+  const mastheadMeta = `Publicado en <a href="/${post.category}/">${categoryLabel}</a> el ${fecha} · ${minutes} min de lectura`;
 
   return `<!DOCTYPE html>
 <html lang="es">
@@ -245,8 +246,8 @@ ${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.sl
   ${jsonLdHtml}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&display=swap"></noscript>
   <link rel="alternate" type="application/rss+xml" title="Barberena Mi Municipio" href="/feed.xml">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
@@ -258,20 +259,11 @@ ${related.slice(0, 3).map((r) => `      <a class="cb-related-card" href="/${r.sl
 </head>
 <body>
 ${headerHtml()}
+${mastheadHtml({ titulo: post.title, subtitulo: post.excerpt || '', imagen: post.image_url ? image : '/images/portada.webp', tipo: 'post', meta: mastheadMeta })}
 <main class="cb-post-page">
-  <section class="article-top">
-    <div class="cb-container">
-      <a class="back" href="/">← Volver al blog</a>
-      <header class="article-head${title.length > 70 ? ' is-long' : ''}">
-        <span class="tag"><a href="/${post.category}/">${categoryLabel}</a></span>
-        <h1>${title}</h1>
-        ${post.excerpt ? `<p class="article-deck">${escapeHtml(post.excerpt)}</p>` : ''}
-        <div class="article-meta"><span>${fecha}</span><span>·</span><span>${minutes} min de lectura</span><span>·</span><span>Barberena, Guatemala</span></div>
-      </header>
-    </div>
-  </section>
   ${mediaHtml}
-  <div class="cb-container article-body">
+  <div class="cb-container cb-narrow article-body">
+    <a class="back" href="/">← Volver al blog</a>
     <aside class="article-tools">
       <div class="cb-share" data-share data-url="${escapeHtml(canonical)}" data-title="${title}">
         <span class="cb-share-label">Compartir:</span>

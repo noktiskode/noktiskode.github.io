@@ -46,16 +46,18 @@ function mediaBlock(post, title) {
   return `<a class="cb-post-image${post.video_url ? ' has-video-overlay' : ''}" href="/${post.slug}/">${bg}${overlay}</a>`;
 }
 
-// Tarjeta de la lista: imagen, sección, título, resumen y fecha · lectura
-export function postCardHtml(post) {
+// Tarjeta de la lista (estilo Clean Blog): título, resumen y una línea con sección · fecha · lectura.
+// La imagen sigue en el HTML, pero el CSS la oculta; para mostrarla otra vez, ver styles.css (.cb-post-image).
+// `destacada` marca las publicaciones que van arriba en la portada.
+export function postCardHtml(post, { destacada = false } = {}) {
   const title = escapeHtml(post.title);
   const cat = categoriaDe(post);
-  return `<article class="cb-post cb-post--${cat}">
+  const etiqueta = destacada ? `Destacada · ${CATEGORY_LABELS[cat]}` : CATEGORY_LABELS[cat];
+  return `<article class="cb-post cb-post--${cat}${destacada ? ' cb-post--destacada' : ''}">
   ${mediaBlock(post, title)}
-  <span class="cb-post-tag">${CATEGORY_LABELS[cat]}</span>
   <h2><a href="/${post.slug}/">${title}</a></h2>
   ${post.excerpt ? `<p class="cb-post-excerpt">${escapeHtml(post.excerpt)}</p>` : ''}
-  <div class="cb-post-meta"><span>${fechaCorta(post.published_at)}</span><span>${readingMinutes(post.body)} min de lectura</span></div>
+  <div class="cb-post-meta"><span class="cb-post-tag">${etiqueta}</span><span>${fechaCorta(post.published_at)}</span><span>${readingMinutes(post.body)} min de lectura</span></div>
 </article>`;
 }
 

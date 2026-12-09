@@ -48,7 +48,6 @@ export function headerHtml() {
     </div>
   </div>
 </header>
-<div class="cb-topline"><div class="cb-container"><span class="mono"><strong>Independiente</strong> · Blog personal</span><span class="mono">Barberena, Santa Rosa · Guatemala</span></div></div>
 <script>
 (function(){
   var b=document.querySelector('.cb-menu-toggle'),n=document.getElementById('mainNav');
@@ -83,6 +82,16 @@ export function headerHtml() {
   function updateLabel(dark){btn.setAttribute('aria-pressed',dark?'true':'false');btn.setAttribute('aria-label',dark?'Cambiar a modo claro':'Cambiar a modo oscuro');}
   updateLabel(isDarkNow());
   btn.addEventListener('click',function(){var next=isDarkNow()?'light':'dark';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem(STORAGE_KEY,next);}catch(e){}updateLabel(next==='dark');});
+})();
+(function(){
+  var nav=document.querySelector('.cb-navbar');if(!nav)return;
+  var last=0;
+  window.addEventListener('scroll',function(){
+    var y=window.pageYOffset||document.documentElement.scrollTop,h=nav.offsetHeight||82;
+    if(y<last){if(y>0&&nav.classList.contains('is-fixed'))nav.classList.add('is-visible');else nav.classList.remove('is-visible','is-fixed');}
+    else{nav.classList.remove('is-visible');if(y>h&&!nav.classList.contains('is-fixed'))nav.classList.add('is-fixed');}
+    last=y;
+  },{passive:true});
 })();
 </script>`;
 }
