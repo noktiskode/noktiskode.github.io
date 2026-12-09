@@ -6,7 +6,8 @@
 import { buscar } from '../_db.js';
 import { headerHtml } from '../_header.js';
 import { footerHtml } from '../_footer.js';
-import { postCardHtml, chipsHtml } from '../_cards.js';
+import { postCardHtml } from '../_cards.js';
+import { mastheadHtml } from '../_masthead.js';
 
 const SITE_URL = 'https://barberenamimunicipio.top';
 
@@ -65,25 +66,22 @@ function renderSearch(q, posts, failed) {
   <link rel="canonical" href="${SITE_URL}/buscar/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&display=swap"></noscript>
   <link rel="alternate" type="application/rss+xml" title="Barberena Mi Municipio" href="/feed.xml">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
 </head>
 <body>
 ${headerHtml()}
+${mastheadHtml({ titulo: 'Buscar', subtitulo: 'Busca en todas las publicaciones del blog.' })}
 <main class="cb-page">
-  <div class="cb-container">
-    <header class="cb-page-header">
-      <div class="eyebrow mono"><i class="dot"></i> Buscador</div>
-      <h1>Buscar</h1>
-      <form class="cb-search-form" action="/buscar/" method="get" role="search">
-        <input type="search" name="q" value="${escapeHtml(q)}" placeholder="Buscar publicaciones…" aria-label="Buscar publicaciones" autocomplete="off" ${q ? '' : 'autofocus'}>
-        <button type="submit">Buscar</button>
-      </form>
-      <p class="cb-search-status">${status}</p>
-    </header>
+  <div class="cb-container cb-narrow">
+    <form class="cb-search-form" action="/buscar/" method="get" role="search">
+      <input type="search" name="q" value="${escapeHtml(q)}" placeholder="Buscar publicaciones…" aria-label="Buscar publicaciones" autocomplete="off" ${q ? '' : 'autofocus'}>
+      <button type="submit">Buscar</button>
+    </form>
+    <p class="cb-search-status">${status}</p>
     ${listHtml}
   </div>
 </main>
