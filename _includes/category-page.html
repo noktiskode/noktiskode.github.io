@@ -1,18 +1,7 @@
 {% assign cat = include.category %}
+{% include masthead.html titulo=include.label subtitulo=include.description %}
 <main class="category-page">
-  <div class="cb-container">
-    <header class="category-masthead">
-      <div class="eyebrow mono"><i class="dot"></i> Sección</div>
-      <h1>{{ include.label }}</h1>
-      <p class="category-intro">{{ include.description }}</p>
-    </header>
-    <nav class="filters" aria-label="Secciones">
-      <a class="filter" href="/">Todas</a>
-      <a class="filter"{% if cat == 'barberena' %} aria-current="page"{% endif %} href="/barberena/">Barberena</a>
-      <a class="filter"{% if cat == 'santa-rosa' %} aria-current="page"{% endif %} href="/santa-rosa/">Santa Rosa</a>
-      <a class="filter"{% if cat == 'opiniones' %} aria-current="page"{% endif %} href="/opiniones/">Opiniones</a>
-      <a class="filter"{% if cat == 'historias' %} aria-current="page"{% endif %} href="/historias/">Historias</a>
-    </nav>
+  <div class="cb-container cb-narrow">
     {% assign category_posts=site.posts | where:'category',cat %}
     {% if category_posts.size == 0 %}<p class="category-empty">Todavía no hay publicaciones en esta sección.</p>{% else %}
     <div class="category-list">{% for post in category_posts %}{% include post-card.html post=post %}{% endfor %}</div>

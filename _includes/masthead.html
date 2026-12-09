@@ -1,0 +1,11 @@
+{%- comment -%} Gemelo de functions/_masthead.js, para las páginas fijas de Jekyll. Uso: {% include masthead.html titulo="..." subtitulo="..." %} {%- endcomment -%}
+<header class="cb-masthead cb-masthead--{{ include.tipo | default: 'pagina' }}">
+  <img src="{{ include.imagen | default: '/images/portada.webp' }}" alt="" fetchpriority="high" decoding="async">
+  <div class="cb-container">
+    <div class="cb-heading cb-heading--{{ include.tipo | default: 'pagina' }}">
+      {% if include.kicker %}<p class="cb-heading-kicker">{{ include.kicker }}</p>{% endif %}
+      <h1>{{ include.titulo }}</h1>
+      {% if include.subtitulo %}<p class="cb-subheading">{{ include.subtitulo }}</p>{% endif %}
+    </div>
+  </div>
+</header>
