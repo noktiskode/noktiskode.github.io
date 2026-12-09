@@ -1,4 +1,5 @@
 // functions/_middleware.js
+import { paginaMantenimiento, RUTAS_LIBRES } from './_mantenimiento.js';
 //
 // Hace dos cosas con cada respuesta del sitio:
 //   1) Cabeceras de seguridad (al final del archivo: conSeguridad). Se ponen aquí y no en un
@@ -147,10 +148,21 @@ function conSeguridad(resp, pathname) {
   return r;
 }
 
+// ---------- Modo mantenimiento ----------
+// true  = el sitio muestra "Volvemos pronto" (503) a todo el mundo, menos al panel.
+// false = el sitio funciona normal. Cambia el valor y sube el cambio a GitHub.
+const MANTENIMIENTO = true;
+
 export async function onRequest(context) {
+  const pathname = new URL(context.request.url).pathname;
+
+  if (MANTENIMIENTO && !esPrivada(pathname) && !RUTAS_LIBRES.test(pathname)) {
+    return paginaMantenimiento();
+  }
+
   const resp = await manejar(context);
   try {
-    return conSeguridad(resp, new URL(context.request.url).pathname);
+    return conSeguridad(resp, pathname);
   } catch (e) {
     return resp; // si algo falla al agregar cabeceras, igual se responde la página
   }
